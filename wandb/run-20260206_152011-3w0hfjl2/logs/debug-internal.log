@@ -1,0 +1,18 @@
+{"time":"2026-02-06T15:20:11.91251822+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-06T15:20:12.420146053+09:00","level":"INFO","msg":"stream: created new stream","id":"3w0hfjl2"}
+{"time":"2026-02-06T15:20:12.420523527+09:00","level":"INFO","msg":"handler: started","stream_id":"3w0hfjl2"}
+{"time":"2026-02-06T15:20:12.42083073+09:00","level":"INFO","msg":"stream: started","id":"3w0hfjl2"}
+{"time":"2026-02-06T15:20:12.420993795+09:00","level":"INFO","msg":"writer: started","stream_id":"3w0hfjl2"}
+{"time":"2026-02-06T15:20:12.421069698+09:00","level":"INFO","msg":"sender: started","stream_id":"3w0hfjl2"}
+{"time":"2026-02-06T15:20:23.887813474+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-06T15:20:23.887963037+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/3w0hfjl2/PPO_1\")","namespace":""}
+{"time":"2026-02-06T15:20:23.88831106+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/3w0hfjl2/PPO_1/events.out.tfevents.1770358813.DESKTOP-7L3D35J.81977.0","runPath":"HumanoidStandup/Humanoid_SB3_PPO/3w0hfjl2/PPO_1/events.out.tfevents.1770358813.DESKTOP-7L3D35J.81977.0"}
+{"time":"2026-02-06T15:21:13.897255535+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":650}
+{"time":"2026-02-06T15:21:13.89742579+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":392347,"InitialNumber":650,"Count":2}}
+{"time":"2026-02-06T15:21:13.897709356+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":392537,"InitialNumber":652,"Count":4}}
+{"time":"2026-02-06T15:21:13.89771825+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2026-02-06T15:27:08.370045226+09:00","level":"INFO","msg":"stream: closing","id":"3w0hfjl2"}
+{"time":"2026-02-06T15:27:09.051930031+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-06T15:27:09.343799859+09:00","level":"INFO","msg":"handler: closed","stream_id":"3w0hfjl2"}
+{"time":"2026-02-06T15:27:09.343884192+09:00","level":"INFO","msg":"sender: closed","stream_id":"3w0hfjl2"}
+{"time":"2026-02-06T15:27:09.343892004+09:00","level":"INFO","msg":"stream: closed","id":"3w0hfjl2"}

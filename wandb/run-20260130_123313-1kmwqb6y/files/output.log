@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 231, in <module>
+    while n_steps <= total_timesteps:
+NameError: name 'total_timesteps' is not defined
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 231, in <module>
+    while n_steps <= total_timesteps:
+NameError: name 'total_timesteps' is not defined

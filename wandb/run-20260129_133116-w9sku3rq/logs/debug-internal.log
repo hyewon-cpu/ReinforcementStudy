@@ -1,0 +1,18 @@
+{"time":"2026-01-29T13:31:16.848864155+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-29T13:31:17.604063715+09:00","level":"INFO","msg":"stream: created new stream","id":"w9sku3rq"}
+{"time":"2026-01-29T13:31:17.604125748+09:00","level":"INFO","msg":"handler: started","stream_id":"w9sku3rq"}
+{"time":"2026-01-29T13:31:17.604186581+09:00","level":"INFO","msg":"stream: started","id":"w9sku3rq"}
+{"time":"2026-01-29T13:31:17.604200974+09:00","level":"INFO","msg":"writer: started","stream_id":"w9sku3rq"}
+{"time":"2026-01-29T13:31:17.60421172+09:00","level":"INFO","msg":"sender: started","stream_id":"w9sku3rq"}
+{"time":"2026-01-29T13:31:29.075444614+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-29T13:31:29.075546432+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/{run.id}/PPO_3\")","namespace":""}
+{"time":"2026-01-29T13:31:29.076083593+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/{run.id}/PPO_3/events.out.tfevents.1769661079.DESKTOP-7L3D35J.37151.0","runPath":"runs/{run.id}/PPO_3/events.out.tfevents.1769661079.DESKTOP-7L3D35J.37151.0"}
+{"time":"2026-01-29T13:31:29.076632781+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":154}
+{"time":"2026-01-29T13:31:29.076730371+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":72618,"InitialNumber":154,"Count":11}}
+{"time":"2026-01-29T13:31:29.077022392+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2026-01-29T13:47:12.975379205+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-29T13:47:13.505045152+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-29T13:47:13.509452966+09:00","level":"INFO","msg":"stream: closing","id":"w9sku3rq"}
+{"time":"2026-01-29T13:47:13.509483931+09:00","level":"INFO","msg":"handler: closed","stream_id":"w9sku3rq"}
+{"time":"2026-01-29T13:47:13.509539945+09:00","level":"INFO","msg":"sender: closed","stream_id":"w9sku3rq"}
+{"time":"2026-01-29T13:47:13.50956173+09:00","level":"INFO","msg":"stream: closed","id":"w9sku3rq"}

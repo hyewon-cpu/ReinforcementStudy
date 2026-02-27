@@ -1,0 +1,141 @@
+---saving models---
+episode 1 return -296.3 average return-296.3 best return-296.3 time_steps 1000 learning_steps 0
+episode 2 return -401.5 average return-348.9 best return-296.3 time_steps 2000 learning_steps 0
+episode 3 return -424.9 average return-374.3 best return-296.3 time_steps 3000 learning_steps 1
+episode 4 return -422.1 average return-386.2 best return-296.3 time_steps 4000 learning_steps 1
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 3 that is less than the current step 2048. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 4 that is less than the current step 2048. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 5 return -283.3 average return-365.6 best return-296.3 time_steps 5000 learning_steps 2
+episode 6 return -349.7 average return-363.0 best return-296.3 time_steps 6000 learning_steps 2
+episode 7 return -209.4 average return-341.0 best return-296.3 time_steps 7000 learning_steps 3
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 5 that is less than the current step 4096. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 6 that is less than the current step 4096. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 7 that is less than the current step 6144. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 8 return -287.1 average return-334.3 best return-296.3 time_steps 8000 learning_steps 3
+episode 9 return -333.9 average return-334.2 best return-296.3 time_steps 9000 learning_steps 4
+episode 10 return -353.3 average return-336.2 best return-296.3 time_steps 10000 learning_steps 4
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 8 that is less than the current step 6144. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 9 that is less than the current step 8192. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 10 that is less than the current step 8192. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 11 return -261.6 average return-329.4 best return-296.3 time_steps 11000 learning_steps 5
+episode 12 return -308.0 average return-327.6 best return-296.3 time_steps 12000 learning_steps 5
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 11 that is less than the current step 10240. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 12 that is less than the current step 10240. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 13 return -227.2 average return-319.9 best return-296.3 time_steps 13000 learning_steps 6
+episode 14 return -442.3 average return-328.6 best return-296.3 time_steps 14000 learning_steps 6
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 13 that is less than the current step 12288. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 14 that is less than the current step 12288. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 15 return -267.9 average return-324.6 best return-296.3 time_steps 15000 learning_steps 7
+episode 16 return -282.7 average return-322.0 best return-296.3 time_steps 16000 learning_steps 7
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 15 that is less than the current step 14336. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 16 that is less than the current step 14336. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 17 return -349.6 average return-323.6 best return-296.3 time_steps 17000 learning_steps 8
+episode 18 return -110.1 average return-311.7 best return-296.3 time_steps 18000 learning_steps 8
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 17 that is less than the current step 16384. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 18 that is less than the current step 16384. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 19 return -204.4 average return-306.1 best return-296.3 time_steps 19000 learning_steps 9
+episode 20 return -330.5 average return-307.3 best return-296.3 time_steps 20000 learning_steps 9
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 19 that is less than the current step 18432. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 20 that is less than the current step 18432. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 21 return -329.7 average return-308.4 best return-296.3 time_steps 21000 learning_steps 10
+episode 22 return -248.8 average return-305.7 best return-296.3 time_steps 22000 learning_steps 10
+episode 23 return -293.6 average return-305.1 best return-296.3 time_steps 23000 learning_steps 11
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 21 that is less than the current step 20480. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 22 that is less than the current step 20480. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 23 that is less than the current step 22528. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 24 return -224.8 average return-301.8 best return-296.3 time_steps 24000 learning_steps 11
+---saving models---
+episode 25 return -101.2 average return-293.8 best return-293.8 time_steps 25000 learning_steps 12
+---saving models---
+episode 26 return -244.1 average return-291.9 best return-291.9 time_steps 26000 learning_steps 12
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 24 that is less than the current step 22528. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 25 that is less than the current step 24576. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 26 that is less than the current step 24576. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 27 return -218.7 average return-289.1 best return-289.1 time_steps 27000 learning_steps 13
+---saving models---
+episode 28 return -265.4 average return-288.3 best return-288.3 time_steps 28000 learning_steps 13
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 27 that is less than the current step 26624. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 28 that is less than the current step 26624. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 29 return -229.3 average return-286.3 best return-286.3 time_steps 29000 learning_steps 14
+episode 30 return -286.5 average return-286.3 best return-286.3 time_steps 30000 learning_steps 14
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 29 that is less than the current step 28672. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 30 that is less than the current step 28672. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 31 return -222.7 average return-284.2 best return-284.2 time_steps 31000 learning_steps 15
+---saving models---
+episode 32 return -280.7 average return-284.1 best return-284.1 time_steps 32000 learning_steps 15
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 31 that is less than the current step 30720. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 32 that is less than the current step 30720. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 33 return -258.0 average return-283.3 best return-283.3 time_steps 33000 learning_steps 16
+episode 34 return -320.8 average return-284.4 best return-283.3 time_steps 34000 learning_steps 16
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 33 that is less than the current step 32768. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 34 that is less than the current step 32768. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 35 return -236.3 average return-283.1 best return-283.1 time_steps 35000 learning_steps 17
+---saving models---
+episode 36 return -216.4 average return-281.2 best return-281.2 time_steps 36000 learning_steps 17
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 35 that is less than the current step 34816. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 36 that is less than the current step 34816. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 37 return -275.3 average return-281.0 best return-281.0 time_steps 37000 learning_steps 18
+---saving models---
+episode 38 return -266.2 average return-280.6 best return-280.6 time_steps 38000 learning_steps 18
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 37 that is less than the current step 36864. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 38 that is less than the current step 36864. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 39 return -242.4 average return-279.7 best return-279.7 time_steps 39000 learning_steps 19
+---saving models---
+episode 40 return -128.5 average return-275.9 best return-275.9 time_steps 40000 learning_steps 19
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 39 that is less than the current step 38912. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 40 that is less than the current step 38912. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 41 return -241.7 average return-275.1 best return-275.1 time_steps 41000 learning_steps 20
+---saving models---
+episode 42 return -18.3 average return-268.9 best return-268.9 time_steps 42000 learning_steps 20
+episode 43 return -335.2 average return-270.5 best return-268.9 time_steps 43000 learning_steps 20
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 41 that is less than the current step 40960. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 42 that is less than the current step 40960. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 43 that is less than the current step 40960. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 44 return -241.2 average return-269.8 best return-268.9 time_steps 44000 learning_steps 21
+---saving models---
+episode 45 return -225.3 average return-268.8 best return-268.8 time_steps 45000 learning_steps 21
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 44 that is less than the current step 43008. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 45 that is less than the current step 43008. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 46 return -125.5 average return-265.7 best return-265.7 time_steps 46000 learning_steps 22
+---saving models---
+episode 47 return -243.1 average return-265.2 best return-265.2 time_steps 47000 learning_steps 22
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 46 that is less than the current step 45056. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 47 that is less than the current step 45056. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+---saving models---
+episode 48 return -220.9 average return-264.3 best return-264.3 time_steps 48000 learning_steps 23
+---saving models---
+episode 49 return -153.0 average return-262.0 best return-262.0 time_steps 49000 learning_steps 23
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 48 that is less than the current step 47104. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 49 that is less than the current step 47104. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 50 return -322.8 average return-263.3 best return-262.0 time_steps 50000 learning_steps 24
+episode 51 return -217.5 average return-262.4 best return-262.0 time_steps 51000 learning_steps 24
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 50 that is less than the current step 49152. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 51 that is less than the current step 49152. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 52 return -269.8 average return-262.5 best return-262.0 time_steps 52000 learning_steps 25
+---saving models---
+episode 53 return -20.0 average return-257.9 best return-257.9 time_steps 53000 learning_steps 25
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 52 that is less than the current step 51200. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+[34m[1mwandb[0m: [33mWARNING[0m Tried to log to step 53 that is less than the current step 51200. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
+episode 54 return -315.8 average return-259.0 best return-257.9 time_steps 54000 learning_steps 26
+episode 55 return -253.4 average return-258.9 best return-257.9 time_steps 55000 learning_steps 26
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt

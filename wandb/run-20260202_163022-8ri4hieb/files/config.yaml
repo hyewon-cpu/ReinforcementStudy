@@ -1,0 +1,272 @@
+_current_progress_remaining:
+    value: 1
+_custom_logger:
+    value: "False"
+_episode_num:
+    value: 0
+_last_episode_starts:
+    value: |-
+        [ True  True  True  True  True  True  True  True  True  True  True  True
+          True  True  True  True]
+_last_obs:
+    value: |-
+        [[-7.84425067e-02 -4.21759217e-02 -6.64468444e-02  2.90281819e-02
+          -2.67871543e-02 -9.81736676e-02  7.17903697e-02  5.57643323e-02
+           5.39402470e-02 -7.22024983e-02  2.27199622e-01 -5.23639999e-02
+          -6.54645330e-02  3.47155548e-03  6.12722498e-02  9.41399401e-02
+          -1.58337905e-01]
+         [ 3.77220341e-03  5.85600702e-02  3.70867873e-02  1.74215653e-02
+           5.73907180e-02 -4.21769193e-02 -1.76325438e-02  3.17334933e-02
+          -7.52220611e-02 -8.45506715e-03 -6.32540680e-02 -1.59737559e-01
+          -4.19700077e-02 -6.46496549e-03 -1.54297292e-01 -1.76548424e-01
+           1.19447134e-01]
+         [-7.29071287e-02  1.21967821e-02 -1.58415628e-03 -8.38528012e-02
+           1.20635084e-02  9.69849008e-02 -1.94001578e-02  1.66341778e-03
+          -1.55035838e-01  2.57311325e-02  1.32147098e-01  1.04221485e-01
+          -1.40411835e-01 -6.36213273e-02  8.08598809e-02 -1.31788287e-01
+          -1.92594196e-01]
+         [ 4.52782323e-03 -8.36339459e-02  8.45317942e-02 -2.01807527e-02
+           1.78416740e-02 -7.88822014e-02 -6.25287074e-02  4.45461820e-02
+           1.73274216e-01  1.86107479e-02  1.25788757e-01 -8.46751627e-02
+           1.82437383e-02  4.19169629e-02 -3.72536440e-03  8.42993638e-02
+          -5.13618549e-02]
+         [ 7.77729257e-02  2.48705232e-02  5.85395449e-02 -5.09756010e-02
+          -2.85482656e-02  5.42825324e-02  3.84992396e-02  4.54432909e-02
+          -4.68433093e-02  5.24305759e-02 -1.25276648e-01 -6.46836189e-02
+           9.41621217e-02  1.80933966e-01  4.74195832e-02 -3.45955513e-02
+          -3.56559961e-02]
+         [-6.63974667e-02 -4.96570408e-03 -1.43384319e-02 -7.00283191e-02
+          -2.91836288e-03  3.09948873e-02 -3.34122029e-02 -7.40606130e-02
+          -3.69027953e-02 -6.85863215e-02  8.65312374e-03  1.89748390e-01
+          -1.02211869e-01  7.31115152e-02  3.88299766e-02  1.46624727e-01
+           5.73207127e-03]
+         [-3.16418644e-02  9.34765914e-02  2.91329080e-02  3.67153334e-02
+           4.35310046e-02 -9.03015410e-02 -8.67201445e-02  5.98152408e-02
+           6.66687589e-02 -1.56316862e-01  7.78141072e-02 -1.07105587e-01
+          -5.48706081e-02 -6.22941956e-02 -5.96571220e-02  8.29129462e-02
+           3.12934568e-02]
+         [-2.70226015e-02  6.04949477e-02  2.66978665e-02  4.52654759e-02
+           5.76681956e-02 -6.25430447e-02  5.37638047e-02 -4.55835964e-02
+          -2.84230511e-02  5.67077713e-02 -1.54754592e-01  2.58149887e-02
+          -7.72477521e-02  6.89987161e-02 -3.27754325e-02 -2.70868916e-02
+           1.15431734e-01]
+         [-7.87068485e-02 -2.06362882e-02 -7.52408815e-02  2.15370593e-02
+           5.18183743e-02  3.33091820e-02 -4.05551927e-02  9.31718856e-03
+          -7.31340593e-02  1.61452169e-01 -2.07446346e-01 -1.34338774e-02
+          -5.01272094e-02 -1.48188268e-01  3.27423435e-02 -5.63950636e-02
+          -4.75252146e-02]
+         [ 4.29070967e-03  6.54846370e-02  5.32787131e-02 -2.28343813e-02
+          -6.07708452e-02  5.16662591e-02 -9.70406245e-03 -8.01956294e-02
+           6.63729078e-03  5.80359156e-02  4.20851933e-02 -1.05995472e-01
+           8.25554079e-02 -7.41992084e-02 -1.90611498e-01 -7.61637971e-02
+          -2.21281785e-01]
+         [-1.15403306e-03 -4.85393619e-02  7.21920533e-02 -4.46016624e-02
+           7.37246195e-02  6.96977517e-02  4.39764533e-02 -8.70154271e-02
+           2.30906670e-01  9.40152197e-02  1.40426373e-01  1.94689062e-01
+           2.53520930e-01 -2.15453853e-02 -1.77979121e-01 -4.05590684e-02
+           1.14729010e-01]
+         [ 9.09420984e-02 -6.16045959e-02 -1.72977546e-02 -4.74061088e-02
+           1.72704358e-02 -9.51643494e-02  4.97935206e-02  7.54783833e-02
+          -1.36955811e-01 -6.70702370e-02 -7.85584641e-02 -1.04663887e-01
+          -4.54027508e-02  1.49527817e-01 -2.78528930e-02 -1.80288657e-02
+           8.30532830e-02]
+         [-5.15607735e-02  7.45395411e-02 -3.07818926e-02 -1.12989899e-02
+           9.43450597e-02 -8.39590698e-02  6.27136124e-02 -4.48504128e-04
+          -1.28853297e-01  5.42935064e-02 -3.39406184e-02 -3.28829951e-02
+           7.12639830e-03  1.16185615e-01  4.67060892e-02  3.44373217e-03
+           1.26382800e-01]
+         [-7.85803030e-02 -7.04947985e-02  9.26770714e-02  1.11832355e-02
+          -3.66010468e-02 -4.50279277e-02 -1.30484786e-02 -3.86340614e-02
+          -3.94225538e-04  3.57737097e-03  5.94307979e-02 -3.09723909e-02
+           1.65871062e-01  4.52802816e-02  1.82828697e-02 -1.40912981e-02
+          -8.66673661e-02]
+         [ 7.27641505e-02 -1.86478785e-02  6.36996159e-02  2.13137334e-02
+           1.02149392e-02 -4.62385771e-02  6.87139306e-02 -5.74045774e-02
+           5.70869795e-02 -1.43924601e-01  5.03072337e-02  7.66684032e-02
+           5.94403051e-02  1.81914087e-02  3.18607918e-02 -2.41936063e-02
+           1.58958264e-01]
+         [-9.16499901e-03  5.87708703e-02 -7.47163453e-02 -1.87737115e-02
+          -4.78279380e-02 -1.40821285e-02  8.99765150e-02 -3.91292401e-02
+          -2.87675874e-03 -5.03589169e-02 -7.37055181e-05 -9.81031271e-02
+          -7.99009983e-03 -7.78764150e-02 -8.88877024e-02 -7.08051635e-02
+           1.31864780e-01]]
+_last_original_obs:
+    value: None
+_logger:
+    value: <stable_baselines3.common.logger.Logger object at 0x7af4c3ef8e80>
+_n_updates:
+    value: 0
+_num_timesteps_at_start:
+    value: 0
+_stats_window_size:
+    value: 50
+_total_timesteps:
+    value: 2e+06
+_vec_normalize_env:
+    value: None
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            6oxcu9o0cqt8ggg66fmwes8b610zhtbj:
+                codePath: HalfCheetah_stable-baseline3.py
+                codePathLocal: HalfCheetah_stable-baseline3.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "54148489216"
+                email: hyewon@tonedio.io
+                executable: /home/hyewon/.pyenv/versions/3.10.14/bin/python
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-8a0efd8e-9f5f-32a3-ca7b-8c83f15efe80
+                host: DESKTOP-7L3D35J
+                memory:
+                    total: "16609562624"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31
+                program: /home/hyewon/RL/HalfCheetah_stable-baseline3.py
+                python: CPython 3.10.14
+                root: /home/hyewon/RL
+                startedAt: "2026-02-02T07:30:22.788818Z"
+                writerId: 6oxcu9o0cqt8ggg66fmwes8b610zhtbj
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 16
+                - 22
+                - 35
+            "4": 3.10.14
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+action_noise:
+    value: None
+action_space:
+    value: Box(-1.0, 1.0, (6,), float32)
+algo:
+    value: PPO
+batch_size:
+    value: 128
+clip_range:
+    value: 0.4
+clip_range_vf:
+    value: null
+ctrl_cost_weight:
+    value: 0.1
+device:
+    value: cuda
+ent_coef:
+    value: 0
+env:
+    value: <stable_baselines3.common.vec_env.dummy_vec_env.DummyVecEnv object at 0x7af4eebf28f0>
+ep_info_buffer:
+    value: deque([], maxlen=50)
+ep_success_buffer:
+    value: deque([], maxlen=50)
+forward_reward_weight:
+    value: 1
+gae_lambda:
+    value: 0.9
+gamma:
+    value: 0.99
+learning_rate:
+    value: 3e-05
+lr_schedule:
+    value: FloatSchedule(ConstantSchedule(val=3e-05))
+max_grad_norm:
+    value: 0.5
+n_envs:
+    value: 16
+n_epochs:
+    value: 20
+n_steps:
+    value: 512
+normalize_advantage:
+    value: true
+num_timesteps:
+    value: 0
+observation_space:
+    value: Box(-inf, inf, (17,), float64)
+policy:
+    value: |-
+        ActorCriticPolicy(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (pi_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (vf_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (mlp_extractor): MlpExtractor(
+            (policy_net): Sequential(
+              (0): Linear(in_features=17, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+            )
+            (value_net): Sequential(
+              (0): Linear(in_features=17, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+            )
+          )
+          (action_net): Linear(in_features=256, out_features=6, bias=True)
+          (value_net): Linear(in_features=256, out_features=1, bias=True)
+        )
+policy_class:
+    value: <class 'stable_baselines3.common.policies.ActorCriticPolicy'>
+policy_kwargs:
+    value:
+        activation_fn: torch.nn.modules.activation.ReLU
+        log_std_init: 2
+        net_arch:
+            pi:
+                - 256
+                - 256
+            vf:
+                - 256
+                - 256
+        ortho_init: false
+rollout_buffer:
+    value: <stable_baselines3.common.buffers.RolloutBuffer object at 0x7af4ec97b280>
+rollout_buffer_class:
+    value: <class 'stable_baselines3.common.buffers.RolloutBuffer'>
+rollout_buffer_kwargs:
+    value: '{}'
+sde_sample_freq:
+    value: 4
+seed:
+    value: None
+start_time:
+    value: 1770017425596226424
+stats_window_size:
+    value: 50
+target_kl:
+    value: None
+tensorboard_log:
+    value: runs/{run.id}
+total_timesteps:
+    value: 2e+06
+use_sde:
+    value: true
+verbose:
+    value: 1
+vf_coef:
+    value: 0.5

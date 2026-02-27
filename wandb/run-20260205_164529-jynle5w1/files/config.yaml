@@ -1,0 +1,368 @@
+_current_progress_remaining:
+    value: 1
+_custom_logger:
+    value: "False"
+_episode_num:
+    value: 0
+_last_episode_starts:
+    value: '[ True]'
+_last_obs:
+    value: |-
+        [[ 1.00411742e-01  9.97464487e-01  3.41221946e-03  5.44769147e-03
+           8.82572946e-03  2.84434423e-03 -7.36382760e-03 -4.64296750e-03
+          -5.31349956e-03  7.13997606e-03 -7.66600948e-03 -3.33488854e-03
+           1.67281902e-04  3.43883319e-03 -1.73891059e-03  2.81998045e-03
+          -1.05100259e-03  5.23957363e-03  1.78915188e-04  2.05320912e-03
+           4.55299998e-05  5.62663810e-03 -6.76770769e-03 -7.42084748e-03
+           5.39046657e-03 -7.64893549e-04  4.58931797e-03  6.56961201e-03
+           1.61763699e-03 -2.05125233e-03  1.72258049e-03  9.04298013e-03
+          -2.53579852e-03 -2.36764212e-04 -1.33101427e-03  4.86813437e-04
+           2.14352798e-03  6.39389854e-03  1.11740841e-03  4.53123589e-03
+          -8.39670541e-03  6.98208792e-03 -4.56542752e-03 -9.56984592e-03
+          -5.31439867e-03  4.18166273e-02  1.90103610e+00  1.92098914e+00
+          -3.63459127e-02  1.06612179e-02  7.32728519e-05 -3.99092820e+00
+          -7.82751981e-02  2.15803725e-02  8.90746237e+00  9.89915228e-03
+           1.07458675e-01  1.13611393e-01 -2.12102881e-03 -5.47149935e-05
+          -4.36826984e-05 -4.84341297e-01 -1.04901007e-02 -2.59595160e-04
+           2.26194671e+00  5.23363270e-02  5.59678717e-02  8.39815568e-02
+          -4.00822488e-04 -5.41422157e-05 -6.64829265e-05 -4.57487628e-01
+          -1.40868268e-02 -8.02194982e-04  6.61619413e+00  4.86911379e-02
+           1.46267504e-01  1.86681286e-01  4.98365306e-02 -1.84805065e-03
+           7.36987794e-04  5.82951994e-01 -4.37177950e-01  8.50948511e-03
+           4.75175093e+00  1.94078746e-02  7.36310428e-01  7.52329736e-01
+           1.05610271e-01 -8.52303256e-03  1.24264050e-03  1.39247422e+00
+          -2.10609233e-01  1.63530969e-02  2.75569617e+00  1.29647110e-02
+           8.82953522e-01  8.91732578e-01  8.83615741e-02 -9.59665400e-03
+           9.64844507e-04  1.24623280e+00 -1.25295845e-01  1.36079611e-02
+           1.76714587e+00  5.21807598e-02  1.42078160e-01  1.86011463e-01
+          -5.34808879e-02 -1.12036523e-03 -5.67317712e-04  5.64784516e-01
+           4.56901674e-01  5.95319976e-03  4.75175093e+00  2.95375700e-02
+           7.26907534e-01  7.53159504e-01 -1.35604543e-01 -5.88314892e-03
+          -1.09747548e-03  1.38317635e+00  2.69166937e-01  1.11893000e-02
+           2.75569617e+00  2.20925583e-02  8.74636454e-01  8.92630944e-01
+          -1.25375811e-01 -7.28713187e-03 -1.04942651e-03  1.24035321e+00
+           1.78624398e-01  1.03820628e-02  1.76714587e+00  1.20909491e-01
+           2.03743642e-01  3.12036202e-01 -1.40006320e-01 -6.30628636e-03
+          -1.33414128e-02 -5.64417303e-01 -4.26184047e-01 -3.32857784e-02
+           1.66108048e+00  8.19760382e-02  3.02589489e-02  1.02585785e-01
+          -4.32389441e-02 -6.16632317e-03 -7.91560785e-03 -1.60308274e-01
+          -2.98280798e-01 -1.44459634e-02  1.22954019e+00  1.10136551e-01
+           2.13807111e-01  3.11951469e-01  1.36296606e-01 -4.98650982e-03
+           1.17871195e-02 -5.80077362e-01  4.04206384e-01 -2.78480330e-02
+           1.66108048e+00  7.83438378e-02  3.36466019e-02  1.02731989e-01
+           4.52865090e-02 -5.90603560e-03  6.84996159e-03 -1.72413026e-01
+           2.91500605e-01 -1.09339132e-02  1.22954019e+00 -7.73611602e-04
+           4.53062167e-03  6.60921295e-03 -6.83285465e-03 -4.61652348e-03
+           3.46047436e-03 -7.20263585e-04  2.46882556e-03  8.21250218e-03
+          -6.70723925e-03 -4.26971686e-03  3.90228061e-03  1.00193837e-03
+           2.50408581e-03  8.22029124e-03 -6.71077942e-03 -4.09716563e-03
+           3.90390795e-03  1.00610840e-02  2.44514837e-03  5.72613777e-03
+          -6.45714317e-03 -4.21702345e-03  4.82798572e-03  1.00243563e-02
+           3.77564970e-03  5.72210291e-03 -6.48956027e-03 -4.21649413e-03
+           5.29761264e-03  1.00243563e-02  3.77564970e-03  5.72210291e-03
+          -6.48956027e-03 -4.21649413e-03  5.29761264e-03  4.15868983e-04
+           8.89187567e-03  6.08841557e-03 -6.92153685e-03 -4.20643320e-03
+           3.63444580e-03  4.34910866e-04  7.77463213e-03  6.08599919e-03
+          -6.89640674e-03 -4.20515094e-03  3.23961058e-03  4.34910866e-04
+           7.77463213e-03  6.08599919e-03 -6.89640674e-03 -4.20515094e-03
+           3.23961058e-03  2.74806701e-03  1.24046537e-02  2.53071332e-03
+          -6.58402648e-03 -6.11839413e-03  7.75789848e-04  2.88519667e-03
+           7.43929820e-03  7.43744254e-03 -8.92265879e-03 -4.96525205e-03
+           2.00806821e-03 -4.49765719e-03 -3.67825548e-04 -2.02570329e-03
+          -7.91447080e-03 -8.53867274e-03  6.15192247e-03 -4.52885708e-03
+           3.35754063e-03  1.76421842e-03 -6.16758497e-03 -7.57954517e-03
+           5.22351311e-03  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+           0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00]]
+_last_original_obs:
+    value: None
+_logger:
+    value: <stable_baselines3.common.logger.Logger object at 0x7def317a0880>
+_n_updates:
+    value: 0
+_num_timesteps_at_start:
+    value: 0
+_stats_window_size:
+    value: 100
+_total_timesteps:
+    value: 500000
+_vec_normalize_env:
+    value: None
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            ggjpxwpiefmnbtc73k8uj9ifuz6cecj7:
+                codePath: HumanoidStandup/humanoid.py
+                codePathLocal: HumanoidStandup/humanoid.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "55081000960"
+                email: hyewon@tonedio.io
+                executable: /home/hyewon/.pyenv/versions/3.10.14/bin/python
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-8a0efd8e-9f5f-32a3-ca7b-8c83f15efe80
+                host: DESKTOP-7L3D35J
+                memory:
+                    total: "16609566720"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31
+                program: /home/hyewon/RL/HumanoidStandup/humanoid.py
+                python: CPython 3.10.14
+                root: /home/hyewon/RL
+                startedAt: "2026-02-05T07:45:29.871058Z"
+                writerId: ggjpxwpiefmnbtc73k8uj9ifuz6cecj7
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 22
+                - 35
+            "4": 3.10.14
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+action_noise:
+    value: None
+action_space:
+    value: Box(-0.4, 0.4, (17,), float32)
+actor:
+    value: |-
+        Actor(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (latent_pi): Sequential(
+            (0): Linear(in_features=348, out_features=256, bias=True)
+            (1): ReLU()
+            (2): Linear(in_features=256, out_features=256, bias=True)
+            (3): ReLU()
+          )
+          (mu): Sequential(
+            (0): Linear(in_features=256, out_features=17, bias=True)
+            (1): Hardtanh(min_val=-2.0, max_val=2.0)
+          )
+        )
+algo:
+    value: SAC
+batch_norm_stats:
+    value: '[]'
+batch_norm_stats_target:
+    value: '[]'
+batch_size:
+    value: 256
+buffer_size:
+    value: 1000000
+critic:
+    value: |-
+        ContinuousCritic(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (qf0): Sequential(
+            (0): Linear(in_features=365, out_features=256, bias=True)
+            (1): ReLU()
+            (2): Linear(in_features=256, out_features=256, bias=True)
+            (3): ReLU()
+            (4): Linear(in_features=256, out_features=1, bias=True)
+          )
+          (qf1): Sequential(
+            (0): Linear(in_features=365, out_features=256, bias=True)
+            (1): ReLU()
+            (2): Linear(in_features=256, out_features=256, bias=True)
+            (3): ReLU()
+            (4): Linear(in_features=256, out_features=1, bias=True)
+          )
+        )
+critic_target:
+    value: |-
+        ContinuousCritic(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (qf0): Sequential(
+            (0): Linear(in_features=365, out_features=256, bias=True)
+            (1): ReLU()
+            (2): Linear(in_features=256, out_features=256, bias=True)
+            (3): ReLU()
+            (4): Linear(in_features=256, out_features=1, bias=True)
+          )
+          (qf1): Sequential(
+            (0): Linear(in_features=365, out_features=256, bias=True)
+            (1): ReLU()
+            (2): Linear(in_features=256, out_features=256, bias=True)
+            (3): ReLU()
+            (4): Linear(in_features=256, out_features=1, bias=True)
+          )
+        )
+device:
+    value: cuda
+ent_coef:
+    value: auto
+ent_coef_optimizer:
+    value: |-
+        Adam (
+        Parameter Group 0
+            amsgrad: False
+            betas: (0.9, 0.999)
+            capturable: False
+            decoupled_weight_decay: False
+            differentiable: False
+            eps: 1e-08
+            foreach: None
+            fused: None
+            lr: 0.0003
+            maximize: False
+            weight_decay: 0
+        )
+env:
+    value: <stable_baselines3.common.vec_env.dummy_vec_env.DummyVecEnv object at 0x7df0a915bac0>
+ep_info_buffer:
+    value: deque([], maxlen=100)
+ep_success_buffer:
+    value: deque([], maxlen=100)
+gamma:
+    value: 0.99
+gradient_steps:
+    value: 2
+learning_rate:
+    value: 0.0003
+learning_starts:
+    value: 20000
+log_ent_coef:
+    value: tensor([0.], device='cuda:0', requires_grad=True)
+lr_schedule:
+    value: FloatSchedule(ConstantSchedule(val=0.0003))
+n_envs:
+    value: 1
+n_steps:
+    value: 1
+num_timesteps:
+    value: 0
+observation_space:
+    value: Box(-inf, inf, (348,), float64)
+optimize_memory_usage:
+    value: "False"
+policy:
+    value: |-
+        SACPolicy(
+          (actor): Actor(
+            (features_extractor): FlattenExtractor(
+              (flatten): Flatten(start_dim=1, end_dim=-1)
+            )
+            (latent_pi): Sequential(
+              (0): Linear(in_features=348, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+            )
+            (mu): Sequential(
+              (0): Linear(in_features=256, out_features=17, bias=True)
+              (1): Hardtanh(min_val=-2.0, max_val=2.0)
+            )
+          )
+          (critic): ContinuousCritic(
+            (features_extractor): FlattenExtractor(
+              (flatten): Flatten(start_dim=1, end_dim=-1)
+            )
+            (qf0): Sequential(
+              (0): Linear(in_features=365, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=1, bias=True)
+            )
+            (qf1): Sequential(
+              (0): Linear(in_features=365, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=1, bias=True)
+            )
+          )
+          (critic_target): ContinuousCritic(
+            (features_extractor): FlattenExtractor(
+              (flatten): Flatten(start_dim=1, end_dim=-1)
+            )
+            (qf0): Sequential(
+              (0): Linear(in_features=365, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=1, bias=True)
+            )
+            (qf1): Sequential(
+              (0): Linear(in_features=365, out_features=256, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=256, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=1, bias=True)
+            )
+          )
+        )
+policy_class:
+    value: <class 'stable_baselines3.sac.policies.SACPolicy'>
+policy_kwargs:
+    value: '{''use_sde'': True}'
+replay_buffer:
+    value: <stable_baselines3.common.buffers.ReplayBuffer object at 0x7df0a915bbb0>
+replay_buffer_class:
+    value: <class 'stable_baselines3.common.buffers.ReplayBuffer'>
+replay_buffer_kwargs:
+    value: '{}'
+sde_sample_freq:
+    value: 4
+seed:
+    value: None
+start_time:
+    value: 1770277532184673314
+target_entropy:
+    value: -25
+target_update_interval:
+    value: 1
+tau:
+    value: 0.005
+tensorboard_log:
+    value: /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_SAC/jynle5w1
+train_freq:
+    value: 'TrainFreq(frequency=1, unit=<TrainFrequencyUnit.STEP: ''step''>)'
+use_sde:
+    value: "True"
+use_sde_at_warmup:
+    value: "False"
+verbose:
+    value: 1

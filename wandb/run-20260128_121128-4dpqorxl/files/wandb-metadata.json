@@ -1,0 +1,13 @@
+{
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+  "python": "CPython 3.10.14",
+  "startedAt": "2026-01-28T03:11:28.446976Z",
+  "program": "/home/hyewon/RL/LunarLander_stable-baseline3.py",
+  "codePath": "LunarLander_stable-baseline3.py",
+  "codePathLocal": "LunarLander_stable-baseline3.py",
+  "email": "hyewon@tonedio.io",
+  "root": "/home/hyewon/RL",
+  "host": "DESKTOP-7L3D35J",
+  "executable": "/home/hyewon/.pyenv/versions/3.10.14/bin/python",
+  "writerId": "uvofkow6utshj38omv869pv894ulo88f"
+}

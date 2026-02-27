@@ -1,0 +1,33 @@
+{"time":"2026-01-28T13:57:50.644131452+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T13:57:51.0364002+09:00","level":"INFO","msg":"stream: created new stream","id":"dk807mwv"}
+{"time":"2026-01-28T13:57:51.036467186+09:00","level":"INFO","msg":"handler: started","stream_id":"dk807mwv"}
+{"time":"2026-01-28T13:57:51.036669247+09:00","level":"INFO","msg":"stream: started","id":"dk807mwv"}
+{"time":"2026-01-28T13:57:51.036755076+09:00","level":"INFO","msg":"writer: started","stream_id":"dk807mwv"}
+{"time":"2026-01-28T13:57:51.036761325+09:00","level":"INFO","msg":"sender: started","stream_id":"dk807mwv"}
+{"time":"2026-01-28T13:58:02.40597063+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-28T13:58:02.406098173+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/dk807mwv/DQN_1\")","namespace":""}
+{"time":"2026-01-28T13:58:02.406640275+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/dk807mwv/DQN_1/events.out.tfevents.1769576272.DESKTOP-7L3D35J.61302.0","runPath":"runs/dk807mwv/DQN_1/events.out.tfevents.1769576272.DESKTOP-7L3D35J.61302.0"}
+{"time":"2026-01-28T13:58:02.40816107+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":146}
+{"time":"2026-01-28T13:58:02.411582027+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":457}
+{"time":"2026-01-28T13:58:07.411980069+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":687}
+{"time":"2026-01-28T13:58:07.412121967+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2026-01-28T13:58:12.414740265+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":992}
+{"time":"2026-01-28T13:58:12.414925398+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":10}
+{"time":"2026-01-28T13:58:12.415000937+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1071}
+{"time":"2026-01-28T13:58:12.41513175+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":10}
+{"time":"2026-01-28T13:58:17.415845538+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1163}
+{"time":"2026-01-28T13:58:17.416058642+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":21}
+{"time":"2026-01-28T14:09:32.543052569+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":9889}
+{"time":"2026-01-28T14:09:32.54341523+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2026-01-28T14:10:12.552369423+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":10466}
+{"time":"2026-01-28T14:10:12.552567468+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":21}
+{"time":"2026-01-28T14:12:37.579965276+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":12428}
+{"time":"2026-01-28T14:12:37.580020258+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2026-01-28T14:12:42.580864334+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":12512}
+{"time":"2026-01-28T14:12:42.581222878+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2026-01-28T14:13:34.998591802+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-28T14:13:35.313925319+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-28T14:13:35.317500613+09:00","level":"INFO","msg":"stream: closing","id":"dk807mwv"}
+{"time":"2026-01-28T14:13:35.317522567+09:00","level":"INFO","msg":"handler: closed","stream_id":"dk807mwv"}
+{"time":"2026-01-28T14:13:35.317564184+09:00","level":"INFO","msg":"sender: closed","stream_id":"dk807mwv"}
+{"time":"2026-01-28T14:13:35.317567522+09:00","level":"INFO","msg":"stream: closed","id":"dk807mwv"}

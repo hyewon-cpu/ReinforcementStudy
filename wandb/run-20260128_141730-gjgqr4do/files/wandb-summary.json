@@ -1,0 +1,1 @@
+{"train/learning_rate":0.01,"rollout/ep_rew_mean":75.96568,"_runtime":464,"_timestamp":1.7695779154046714e+09,"rollout/exploration_rate":0.05,"test/mean_reward":-102.5911063,"rollout/ep_len_mean":232.94,"train/loss":1.045492,"global_step":299576,"_step":1376,"_wandb":{"runtime":464},"time/fps":666}

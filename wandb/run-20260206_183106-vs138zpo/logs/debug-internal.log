@@ -1,0 +1,18 @@
+{"time":"2026-02-06T18:31:06.925980197+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-06T18:31:07.521862334+09:00","level":"INFO","msg":"stream: created new stream","id":"vs138zpo"}
+{"time":"2026-02-06T18:31:07.522258418+09:00","level":"INFO","msg":"stream: started","id":"vs138zpo"}
+{"time":"2026-02-06T18:31:07.522386005+09:00","level":"INFO","msg":"sender: started","stream_id":"vs138zpo"}
+{"time":"2026-02-06T18:31:07.52247053+09:00","level":"INFO","msg":"writer: started","stream_id":"vs138zpo"}
+{"time":"2026-02-06T18:31:07.523220533+09:00","level":"INFO","msg":"handler: started","stream_id":"vs138zpo"}
+{"time":"2026-02-06T18:31:19.344449875+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-06T18:31:19.344517449+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/vs138zpo/PPO_1\")","namespace":""}
+{"time":"2026-02-06T18:31:19.345044856+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/vs138zpo/PPO_1/events.out.tfevents.1770370269.DESKTOP-7L3D35J.235272.0","runPath":"HumanoidStandup/Humanoid_SB3_PPO/vs138zpo/PPO_1/events.out.tfevents.1770370269.DESKTOP-7L3D35J.235272.0"}
+{"time":"2026-02-06T18:33:54.371706468+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1729}
+{"time":"2026-02-06T18:33:54.371949984+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":1067837,"InitialNumber":1729,"Count":6}}
+{"time":"2026-02-06T18:33:54.372413527+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2026-02-06T18:51:13.961497518+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-06T18:51:14.200767361+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-06T18:51:14.223376373+09:00","level":"INFO","msg":"stream: closing","id":"vs138zpo"}
+{"time":"2026-02-06T18:51:14.22341385+09:00","level":"INFO","msg":"handler: closed","stream_id":"vs138zpo"}
+{"time":"2026-02-06T18:51:14.223467485+09:00","level":"INFO","msg":"sender: closed","stream_id":"vs138zpo"}
+{"time":"2026-02-06T18:51:14.223472229+09:00","level":"INFO","msg":"stream: closed","id":"vs138zpo"}

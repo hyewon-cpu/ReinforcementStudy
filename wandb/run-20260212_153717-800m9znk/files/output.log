@@ -1,0 +1,196 @@
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/sbyglp1y/PPO_8
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 5.18e+05   |
+| time/                   |            |
+|    fps                  | 4216       |
+|    iterations           | 4          |
+|    time_elapsed         | 15         |
+|    total_timesteps      | 65536      |
+| train/                  |            |
+|    approx_kl            | 0.24697366 |
+|    clip_fraction        | 0.763      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.36      |
+|    explained_variance   | 0.988      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0464    |
+|    n_updates            | 6140       |
+|    policy_gradient_loss | -0.0319    |
+|    std                  | 0.43       |
+|    value_loss           | 0.00791    |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 5.07e+05   |
+| time/                   |            |
+|    fps                  | 4013       |
+|    iterations           | 8          |
+|    time_elapsed         | 32         |
+|    total_timesteps      | 131072     |
+| train/                  |            |
+|    approx_kl            | 0.20763415 |
+|    clip_fraction        | 0.77       |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.24      |
+|    explained_variance   | 0.991      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0497    |
+|    n_updates            | 6180       |
+|    policy_gradient_loss | -0.0321    |
+|    std                  | 0.426      |
+|    value_loss           | 0.00736    |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 5.04e+05   |
+| time/                   |            |
+|    fps                  | 3853       |
+|    iterations           | 12         |
+|    time_elapsed         | 51         |
+|    total_timesteps      | 196608     |
+| train/                  |            |
+|    approx_kl            | 0.21493708 |
+|    clip_fraction        | 0.776      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.1       |
+|    explained_variance   | 0.991      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0476    |
+|    n_updates            | 6220       |
+|    policy_gradient_loss | -0.0321    |
+|    std                  | 0.423      |
+|    value_loss           | 0.00711    |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.99e+05   |
+| time/                   |            |
+|    fps                  | 3816       |
+|    iterations           | 16         |
+|    time_elapsed         | 68         |
+|    total_timesteps      | 262144     |
+| train/                  |            |
+|    approx_kl            | 0.24120161 |
+|    clip_fraction        | 0.773      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.02      |
+|    explained_variance   | 0.991      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0488    |
+|    n_updates            | 6260       |
+|    policy_gradient_loss | -0.0336    |
+|    std                  | 0.422      |
+|    value_loss           | 0.008      |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.93e+05   |
+| time/                   |            |
+|    fps                  | 3766       |
+|    iterations           | 20         |
+|    time_elapsed         | 86         |
+|    total_timesteps      | 327680     |
+| train/                  |            |
+|    approx_kl            | 0.22401023 |
+|    clip_fraction        | 0.788      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -8.9       |
+|    explained_variance   | 0.995      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0489    |
+|    n_updates            | 6300       |
+|    policy_gradient_loss | -0.031     |
+|    std                  | 0.419      |
+|    value_loss           | 0.00564    |
+----------------------------------------
+[35m   3%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m336,896/10,000,000 [39m [ [33m0:01:30[39m < [36m0:44:19[39m , [31m3,635 it/s[39m ]
+[35m   3%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m343,872/10,000,000 [39m [ [33m0:01:32[39m < [36m0:43:15[39m , [31m3,721 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m351,040/10,000,000 [39m [ [33m0:01:33[39m < [36m0:44:49[39m , [31m3,588 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m360,448/10,000,000 [39m [ [33m0:01:36[39m < [36m0:43:26[39m , [31m3,699 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m366,848/10,000,000 [39m [ [33m0:01:38[39m < [36m0:44:52[39m , [31m3,579 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m376,384/10,000,000 [39m [ [33m0:01:40[39m < [36m0:43:11[39m , [31m3,714 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m382,688/10,000,000 [39m [ [33m0:01:42[39m < [36m0:44:28[39m , [31m3,606 it/s[39m ]
+[35m   4%[39m [38m━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m392,800/10,000,000 [39m [ [33m0:01:44[39m < [36m0:42:12[39m , [31m3,795 it/s[39m ]
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 40, in step_waitrainselines3/common/vec_env/subproc_vec_env.py", line 137, in step_wait
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 40, in step_waitrainselines3/common/vec_env/subproc_vec_env.py", line 137, in step_wait

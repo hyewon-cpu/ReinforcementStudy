@@ -1,0 +1,1 @@
+{"_runtime":928,"time/fps":887,"_wandb":{"runtime":928},"rollout/ep_len_mean":872.99,"_timestamp":1.7695823063730414e+09,"rollout/ep_rew_mean":-178.27339,"test/mean_reward":-140.61003150000002,"global_step":802245,"_step":3202,"train/loss":0.8896507,"rollout/exploration_rate":0.05,"train/learning_rate":0.001}

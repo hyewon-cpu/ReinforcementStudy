@@ -1,0 +1,153 @@
+2026-02-06 15:30:43,893 INFO    MainThread:89604 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-06 15:30:43,893 INFO    MainThread:89604 [wandb_setup.py:_flush():81] Configure stats pid to 89604
+2026-02-06 15:30:43,893 INFO    MainThread:89604 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-06 15:30:43,893 INFO    MainThread:89604 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/hyewon/RL/wandb/run-20260206_153043-4upahxsr/logs/debug.log
+2026-02-06 15:30:43,893 INFO    MainThread:89604 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/hyewon/RL/wandb/run-20260206_153043-4upahxsr/logs/debug-internal.log
+2026-02-06 15:30:43,895 INFO    MainThread:89604 [wandb_init.py:init():844] calling init triggers
+2026-02-06 15:30:43,895 INFO    MainThread:89604 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-02-06 15:30:43,895 INFO    MainThread:89604 [wandb_init.py:init():892] starting backend
+2026-02-06 15:30:44,137 INFO    MainThread:89604 [wandb_init.py:init():895] sending inform_init request
+2026-02-06 15:30:44,153 INFO    MainThread:89604 [wandb_init.py:init():903] backend started and connected
+2026-02-06 15:30:44,165 INFO    MainThread:89604 [wandb_init.py:init():973] updated telemetry
+2026-02-06 15:30:44,165 INFO    MainThread:89604 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-06 15:30:45,001 INFO    MainThread:89604 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-06 15:30:45,102 INFO    MainThread:89604 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-06 15:30:45,102 INFO    MainThread:89604 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-06 15:30:45,102 INFO    MainThread:89604 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-06 15:30:45,102 INFO    MainThread:89604 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-06 15:30:45,104 INFO    MainThread:89604 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-06 15:30:45,888 INFO    MainThread:89604 [wandb_run.py:_tensorboard_callback():1615] tensorboard callback: /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/4upahxsr/PPO_1, True
+2026-02-06 15:30:45,890 INFO    MainThread:89604 [wandb_run.py:_config_callback():1404] config_cb None None {'algo': 'PPO', 'policy_class': "<class 'stable_baselines3.common.policies.ActorCriticPolicy'>", 'device': 'cuda', 'verbose': 1, 'policy_kwargs': "{'net_arch': [512, 256, 128], 'activation_fn': <class 'torch.nn.modules.activation.ReLU'>}", 'num_timesteps': 0, '_total_timesteps': 3000000, '_num_timesteps_at_start': 0, 'seed': 'None', 'action_noise': 'None', 'start_time': 1770359445886112898, 'learning_rate': 0.0003, 'tensorboard_log': '/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/4upahxsr', '_last_obs': '[[-0.50481457 -0.99409384  0.32744434 ...  0.          0.\n   0.        ]\n [-0.72284037 -0.97551    -0.6547584  ...  0.          0.\n   0.        ]\n [-0.7065701  -0.12295453  0.05326398 ...  0.          0.\n   0.        ]\n ...\n [ 0.6532254   0.1650818  -0.16352488 ...  0.          0.\n   0.        ]\n [ 1.0242559   0.80960834 -0.03461334 ...  0.          0.\n   0.        ]\n [-0.04062639  0.9801452   1.3630288  ...  0.          0.\n   0.        ]]', '_last_episode_starts': '[ True  True  True  True  True  True  True  True]', '_last_original_obs': '[[ 1.02432001e-01  9.92195934e-01  2.88920067e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 1.01399317e-01  9.92356659e-01 -2.90711456e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 1.01476382e-01  9.99730100e-01  1.27116821e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n ...\n [ 1.07917083e-01  1.00222122e+00 -8.17721670e-06 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 1.09674477e-01  1.00779550e+00  7.52573978e-04 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 1.04630639e-01  1.00927041e+00  9.00053961e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]]', '_episode_num': 0, 'use_sde': 'False', 'sde_sample_freq': -1, '_current_progress_remaining': 1.0, '_stats_window_size': 100, 'ep_info_buffer': 'deque([], maxlen=100)', 'ep_success_buffer': 'deque([], maxlen=100)', '_n_updates': 0, '_custom_logger': 'False', 'env': '<stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7e81e8f4a260>', '_vec_normalize_env': '<stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7e81e8f4a260>', 'observation_space': 'Box(-inf, inf, (348,), float64)', 'action_space': 'Box(-0.4, 0.4, (17,), float32)', 'n_envs': 8, 'n_steps': 2048, 'gamma': 0.99, 'gae_lambda': 0.95, 'ent_coef': 0.01, 'vf_coef': 0.5, 'max_grad_norm': 0.5, 'rollout_buffer_class': "<class 'stable_baselines3.common.buffers.RolloutBuffer'>", 'rollout_buffer_kwargs': '{}', 'batch_size': 64, 'n_epochs': 10, 'clip_range': 'FloatSchedule(ConstantSchedule(val=0.2))', 'clip_range_vf': 'None', 'normalize_advantage': 'True', 'target_kl': 'None', 'lr_schedule': 'FloatSchedule(ConstantSchedule(val=0.0003))', 'rollout_buffer': '<stable_baselines3.common.buffers.RolloutBuffer object at 0x7e81e54ce680>', 'policy': 'ActorCriticPolicy(\n  (features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (pi_features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (vf_features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (mlp_extractor): MlpExtractor(\n    (policy_net): Sequential(\n      (0): Linear(in_features=348, out_features=512, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=512, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=128, bias=True)\n      (5): ReLU()\n    )\n    (value_net): Sequential(\n      (0): Linear(in_features=348, out_features=512, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=512, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=128, bias=True)\n      (5): ReLU()\n    )\n  )\n  (action_net): Linear(in_features=128, out_features=17, bias=True)\n  (value_net): Linear(in_features=128, out_features=1, bias=True)\n)', '_logger': '<stable_baselines3.common.logger.Logger object at 0x7e81a7e533d0>'}
+2026-02-06 15:31:35,910 INFO    wandb-AsyncioManager-main:89604 [service_client.py:_forward_responses():80] Reached EOF.
+2026-02-06 15:31:35,911 INFO    wandb-AsyncioManager-main:89604 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2026-02-06 15:31:35,975 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,078 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,189 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,293 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,391 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,496 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,614 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,722 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,821 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-06 15:31:36,928 ERROR   wandb-AsyncioManager-main:89604 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost

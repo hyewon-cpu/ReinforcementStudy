@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 174, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 157, in main
+    policy_kwargs = param["policy_akwargs"])
+KeyError: 'policy_akwargs'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 174, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 157, in main
+    policy_kwargs = param["policy_akwargs"])
+KeyError: 'policy_akwargs'

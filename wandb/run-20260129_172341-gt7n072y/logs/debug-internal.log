@@ -1,0 +1,20 @@
+{"time":"2026-01-29T17:23:41.522657156+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-29T17:23:41.877462164+09:00","level":"INFO","msg":"stream: created new stream","id":"gt7n072y"}
+{"time":"2026-01-29T17:23:41.87769594+09:00","level":"INFO","msg":"handler: started","stream_id":"gt7n072y"}
+{"time":"2026-01-29T17:23:41.877978441+09:00","level":"INFO","msg":"stream: started","id":"gt7n072y"}
+{"time":"2026-01-29T17:23:41.878297765+09:00","level":"INFO","msg":"writer: started","stream_id":"gt7n072y"}
+{"time":"2026-01-29T17:23:41.878350412+09:00","level":"INFO","msg":"sender: started","stream_id":"gt7n072y"}
+{"time":"2026-01-29T17:23:53.090993717+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-29T17:23:53.091078679+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/{run.id}/PPO_10\")","namespace":""}
+{"time":"2026-01-29T17:23:53.091363243+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/{run.id}/PPO_10/events.out.tfevents.1769675023.DESKTOP-7L3D35J.87047.0","runPath":"runs/{run.id}/PPO_10/events.out.tfevents.1769675023.DESKTOP-7L3D35J.87047.0"}
+{"time":"2026-01-29T17:23:53.092677068+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":154}
+{"time":"2026-01-29T17:23:53.092767292+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":74171,"InitialNumber":154,"Count":2}}
+{"time":"2026-01-29T17:23:53.093046478+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":74365,"InitialNumber":156,"Count":49}}
+{"time":"2026-01-29T17:23:53.093054327+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":51}
+{"time":"2026-01-29T17:33:12.641547424+09:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/hyewon-wandb-tonedio/HalfCheeatah_stable-baseline3/gt7n072y/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2026-01-29T17:38:02.260001168+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-29T17:38:02.544122285+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-29T17:38:02.551093828+09:00","level":"INFO","msg":"stream: closing","id":"gt7n072y"}
+{"time":"2026-01-29T17:38:02.551125682+09:00","level":"INFO","msg":"handler: closed","stream_id":"gt7n072y"}
+{"time":"2026-01-29T17:38:02.551168584+09:00","level":"INFO","msg":"sender: closed","stream_id":"gt7n072y"}
+{"time":"2026-01-29T17:38:02.551183634+09:00","level":"INFO","msg":"stream: closed","id":"gt7n072y"}

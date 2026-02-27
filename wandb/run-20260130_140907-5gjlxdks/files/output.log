@@ -1,0 +1,471 @@
+---saving models---
+episode 1 return -287.1 average return-287.1 best return-287.1 time_steps 1000 learning_steps 0
+episode 2 return -340.8 average return-314.0 best return-287.1 time_steps 2000 learning_steps 0
+---saving models---
+episode 3 return -165.2 average return-264.4 best return-264.4 time_steps 3000 learning_steps 1
+---saving models---
+episode 4 return -256.2 average return-262.4 best return-262.4 time_steps 4000 learning_steps 1
+---saving models---
+episode 5 return -243.8 average return-258.6 best return-258.6 time_steps 5000 learning_steps 2
+episode 6 return -354.6 average return-274.6 best return-258.6 time_steps 6000 learning_steps 2
+episode 7 return -256.8 average return-272.1 best return-258.6 time_steps 7000 learning_steps 3
+episode 8 return -332.2 average return-279.6 best return-258.6 time_steps 8000 learning_steps 3
+episode 9 return -273.7 average return-279.0 best return-258.6 time_steps 9000 learning_steps 4
+episode 10 return -221.0 average return-273.2 best return-258.6 time_steps 10000 learning_steps 4
+episode 11 return -228.0 average return-269.1 best return-258.6 time_steps 11000 learning_steps 5
+episode 12 return -265.4 average return-268.8 best return-258.6 time_steps 12000 learning_steps 5
+---saving models---
+episode 13 return -100.4 average return-255.8 best return-255.8 time_steps 13000 learning_steps 6
+episode 14 return -308.4 average return-259.6 best return-255.8 time_steps 14000 learning_steps 6
+---saving models---
+episode 15 return -198.7 average return-255.5 best return-255.5 time_steps 15000 learning_steps 7
+---saving models---
+episode 16 return -74.0 average return-244.2 best return-244.2 time_steps 16000 learning_steps 7
+---saving models---
+episode 17 return -179.2 average return-240.3 best return-240.3 time_steps 17000 learning_steps 8
+episode 18 return -316.2 average return-244.6 best return-240.3 time_steps 18000 learning_steps 8
+---saving models---
+episode 19 return -74.5 average return-235.6 best return-235.6 time_steps 19000 learning_steps 9
+---saving models---
+episode 20 return -210.7 average return-234.4 best return-234.4 time_steps 20000 learning_steps 9
+---saving models---
+episode 21 return -120.0 average return-228.9 best return-228.9 time_steps 21000 learning_steps 10
+---saving models---
+episode 22 return -142.6 average return-225.0 best return-225.0 time_steps 22000 learning_steps 10
+---saving models---
+episode 23 return -129.2 average return-220.8 best return-220.8 time_steps 23000 learning_steps 11
+---saving models---
+episode 24 return -129.2 average return-217.0 best return-217.0 time_steps 24000 learning_steps 11
+---saving models---
+episode 25 return -171.9 average return-215.2 best return-215.2 time_steps 25000 learning_steps 12
+---saving models---
+episode 26 return -149.9 average return-212.7 best return-212.7 time_steps 26000 learning_steps 12
+---saving models---
+episode 27 return -95.2 average return-208.3 best return-208.3 time_steps 27000 learning_steps 13
+---saving models---
+episode 28 return -126.6 average return-205.4 best return-205.4 time_steps 28000 learning_steps 13
+episode 29 return -278.6 average return-207.9 best return-205.4 time_steps 29000 learning_steps 14
+---saving models---
+episode 30 return -33.5 average return-202.1 best return-202.1 time_steps 30000 learning_steps 14
+---saving models---
+episode 31 return -162.3 average return-200.8 best return-200.8 time_steps 31000 learning_steps 15
+---saving models---
+episode 32 return -175.7 average return-200.1 best return-200.1 time_steps 32000 learning_steps 15
+---saving models---
+episode 33 return -135.0 average return-198.1 best return-198.1 time_steps 33000 learning_steps 16
+---saving models---
+episode 34 return -164.9 average return-197.1 best return-197.1 time_steps 34000 learning_steps 16
+---saving models---
+episode 35 return -46.1 average return-192.8 best return-192.8 time_steps 35000 learning_steps 17
+---saving models---
+episode 36 return 8.3 average return-187.2 best return-187.2 time_steps 36000 learning_steps 17
+---saving models---
+episode 37 return -99.5 average return-184.8 best return-184.8 time_steps 37000 learning_steps 18
+episode 38 return -222.6 average return-185.8 best return-184.8 time_steps 38000 learning_steps 18
+---saving models---
+episode 39 return -58.3 average return-182.6 best return-182.6 time_steps 39000 learning_steps 19
+---saving models---
+episode 40 return -91.3 average return-180.3 best return-180.3 time_steps 40000 learning_steps 19
+---saving models---
+episode 41 return -76.8 average return-177.8 best return-177.8 time_steps 41000 learning_steps 20
+---saving models---
+episode 42 return 32.7 average return-172.7 best return-172.7 time_steps 42000 learning_steps 20
+---saving models---
+episode 43 return 18.4 average return-168.3 best return-168.3 time_steps 43000 learning_steps 20
+---saving models---
+episode 44 return -146.2 average return-167.8 best return-167.8 time_steps 44000 learning_steps 21
+---saving models---
+episode 45 return -44.9 average return-165.1 best return-165.1 time_steps 45000 learning_steps 21
+---saving models---
+episode 46 return -93.7 average return-163.5 best return-163.5 time_steps 46000 learning_steps 22
+---saving models---
+episode 47 return -47.9 average return-161.1 best return-161.1 time_steps 47000 learning_steps 22
+---saving models---
+episode 48 return -36.8 average return-158.5 best return-158.5 time_steps 48000 learning_steps 23
+---saving models---
+episode 49 return 123.2 average return-152.7 best return-152.7 time_steps 49000 learning_steps 23
+---saving models---
+episode 50 return -116.1 average return-152.0 best return-152.0 time_steps 50000 learning_steps 24
+---saving models---
+episode 51 return -67.6 average return-150.3 best return-150.3 time_steps 51000 learning_steps 24
+---saving models---
+episode 52 return 100.1 average return-145.5 best return-145.5 time_steps 52000 learning_steps 25
+---saving models---
+episode 53 return 13.1 average return-142.5 best return-142.5 time_steps 53000 learning_steps 25
+---saving models---
+episode 54 return 24.5 average return-139.4 best return-139.4 time_steps 54000 learning_steps 26
+---saving models---
+episode 55 return 12.0 average return-136.7 best return-136.7 time_steps 55000 learning_steps 26
+---saving models---
+episode 56 return 25.7 average return-133.8 best return-133.8 time_steps 56000 learning_steps 27
+---saving models---
+episode 57 return 51.1 average return-130.5 best return-130.5 time_steps 57000 learning_steps 27
+---saving models---
+episode 58 return -17.1 average return-128.6 best return-128.6 time_steps 58000 learning_steps 28
+---saving models---
+episode 59 return -13.8 average return-126.6 best return-126.6 time_steps 59000 learning_steps 28
+---saving models---
+episode 60 return 78.8 average return-123.2 best return-123.2 time_steps 60000 learning_steps 29
+episode 61 return -131.2 average return-123.3 best return-123.2 time_steps 61000 learning_steps 29
+episode 62 return -201.7 average return-124.6 best return-123.2 time_steps 62000 learning_steps 30
+---saving models---
+episode 63 return 6.1 average return-122.5 best return-122.5 time_steps 63000 learning_steps 30
+---saving models---
+episode 64 return 30.9 average return-120.1 best return-120.1 time_steps 64000 learning_steps 31
+---saving models---
+episode 65 return 60.0 average return-117.4 best return-117.4 time_steps 65000 learning_steps 31
+---saving models---
+episode 66 return 16.7 average return-115.3 best return-115.3 time_steps 66000 learning_steps 32
+---saving models---
+episode 67 return 14.0 average return-113.4 best return-113.4 time_steps 67000 learning_steps 32
+---saving models---
+episode 68 return 115.5 average return-110.0 best return-110.0 time_steps 68000 learning_steps 33
+episode 69 return -146.8 average return-110.6 best return-110.0 time_steps 69000 learning_steps 33
+---saving models---
+episode 70 return 180.7 average return-106.4 best return-106.4 time_steps 70000 learning_steps 34
+---saving models---
+episode 71 return 89.3 average return-103.6 best return-103.6 time_steps 71000 learning_steps 34
+---saving models---
+episode 72 return -77.1 average return-103.3 best return-103.3 time_steps 72000 learning_steps 35
+episode 73 return -211.1 average return-104.8 best return-103.3 time_steps 73000 learning_steps 35
+---saving models---
+episode 74 return 149.7 average return-101.3 best return-101.3 time_steps 74000 learning_steps 36
+---saving models---
+episode 75 return 56.9 average return-99.2 best return-99.2 time_steps 75000 learning_steps 36
+episode 76 return -127.1 average return-99.6 best return-99.2 time_steps 76000 learning_steps 37
+---saving models---
+episode 77 return 217.5 average return-95.5 best return-95.5 time_steps 77000 learning_steps 37
+---saving models---
+episode 78 return -11.8 average return-94.4 best return-94.4 time_steps 78000 learning_steps 38
+episode 79 return -145.1 average return-95.0 best return-94.4 time_steps 79000 learning_steps 38
+episode 80 return -78.1 average return-94.8 best return-94.4 time_steps 80000 learning_steps 39
+---saving models---
+episode 81 return 89.4 average return-92.5 best return-92.5 time_steps 81000 learning_steps 39
+---saving models---
+episode 82 return 45.2 average return-90.9 best return-90.9 time_steps 82000 learning_steps 40
+episode 83 return -290.8 average return-93.3 best return-90.9 time_steps 83000 learning_steps 40
+---saving models---
+episode 84 return 192.1 average return-89.9 best return-89.9 time_steps 84000 learning_steps 41
+---saving models---
+episode 85 return 107.0 average return-87.6 best return-87.6 time_steps 85000 learning_steps 41
+---saving models---
+episode 86 return 53.6 average return-85.9 best return-85.9 time_steps 86000 learning_steps 41
+---saving models---
+episode 87 return 328.9 average return-81.1 best return-81.1 time_steps 87000 learning_steps 42
+---saving models---
+episode 88 return 155.4 average return-78.5 best return-78.5 time_steps 88000 learning_steps 42
+---saving models---
+episode 89 return 115.5 average return-76.3 best return-76.3 time_steps 89000 learning_steps 43
+---saving models---
+episode 90 return 286.2 average return-72.3 best return-72.3 time_steps 90000 learning_steps 43
+episode 91 return -175.2 average return-73.4 best return-72.3 time_steps 91000 learning_steps 44
+episode 92 return -50.3 average return-73.1 best return-72.3 time_steps 92000 learning_steps 44
+episode 93 return -45.8 average return-72.8 best return-72.3 time_steps 93000 learning_steps 45
+episode 94 return -43.3 average return-72.5 best return-72.3 time_steps 94000 learning_steps 45
+---saving models---
+episode 95 return -27.7 average return-72.1 best return-72.1 time_steps 95000 learning_steps 46
+---saving models---
+episode 96 return 122.3 average return-70.0 best return-70.0 time_steps 96000 learning_steps 46
+episode 97 return -90.0 average return-70.2 best return-70.0 time_steps 97000 learning_steps 47
+---saving models---
+episode 98 return 147.0 average return-68.0 best return-68.0 time_steps 98000 learning_steps 47
+---saving models---
+episode 99 return 160.2 average return-65.7 best return-65.7 time_steps 99000 learning_steps 48
+---saving models---
+episode 100 return 194.9 average return-63.1 best return-63.1 time_steps 100000 learning_steps 48
+---saving models---
+episode 101 return 272.2 average return-57.5 best return-57.5 time_steps 101000 learning_steps 49
+---saving models---
+episode 102 return 1.4 average return-54.1 best return-54.1 time_steps 102000 learning_steps 49
+---saving models---
+episode 103 return 76.7 average return-51.7 best return-51.7 time_steps 103000 learning_steps 50
+---saving models---
+episode 104 return 202.0 average return-47.1 best return-47.1 time_steps 104000 learning_steps 50
+---saving models---
+episode 105 return -97.7 average return-45.6 best return-45.6 time_steps 105000 learning_steps 51
+---saving models---
+episode 106 return 196.4 average return-40.1 best return-40.1 time_steps 106000 learning_steps 51
+---saving models---
+episode 107 return 250.6 average return-35.0 best return-35.0 time_steps 107000 learning_steps 52
+---saving models---
+episode 108 return -152.5 average return-33.2 best return-33.2 time_steps 108000 learning_steps 52
+---saving models---
+episode 109 return 50.5 average return-30.0 best return-30.0 time_steps 109000 learning_steps 53
+---saving models---
+episode 110 return 305.3 average return-24.7 best return-24.7 time_steps 110000 learning_steps 53
+---saving models---
+episode 111 return 183.3 average return-20.6 best return-20.6 time_steps 111000 learning_steps 54
+---saving models---
+episode 112 return 266.5 average return-15.3 best return-15.3 time_steps 112000 learning_steps 54
+---saving models---
+episode 113 return -5.7 average return-14.4 best return-14.4 time_steps 113000 learning_steps 55
+---saving models---
+episode 114 return -94.2 average return-12.2 best return-12.2 time_steps 114000 learning_steps 55
+episode 115 return -246.8 average return-12.7 best return-12.2 time_steps 115000 learning_steps 56
+---saving models---
+episode 116 return 237.1 average return-9.6 best return-9.6 time_steps 116000 learning_steps 56
+---saving models---
+episode 117 return 213.3 average return-5.7 best return-5.7 time_steps 117000 learning_steps 57
+---saving models---
+episode 118 return 45.8 average return-2.0 best return-2.0 time_steps 118000 learning_steps 57
+---saving models---
+episode 119 return 62.2 average return-0.7 best return-0.7 time_steps 119000 learning_steps 58
+---saving models---
+episode 120 return 220.8 average return3.6 best return3.6 time_steps 120000 learning_steps 58
+---saving models---
+episode 121 return 382.9 average return8.7 best return8.7 time_steps 121000 learning_steps 59
+---saving models---
+episode 122 return -66.1 average return9.4 best return9.4 time_steps 122000 learning_steps 59
+---saving models---
+episode 123 return 110.0 average return11.8 best return11.8 time_steps 123000 learning_steps 60
+---saving models---
+episode 124 return 10.9 average return13.2 best return13.2 time_steps 124000 learning_steps 60
+---saving models---
+episode 125 return -95.6 average return14.0 best return14.0 time_steps 125000 learning_steps 61
+---saving models---
+episode 126 return -52.4 average return15.0 best return15.0 time_steps 126000 learning_steps 61
+episode 127 return -180.5 average return14.1 best return15.0 time_steps 127000 learning_steps 62
+---saving models---
+episode 128 return -13.8 average return15.2 best return15.2 time_steps 128000 learning_steps 62
+---saving models---
+episode 129 return -52.2 average return17.5 best return17.5 time_steps 129000 learning_steps 62
+---saving models---
+episode 130 return 304.8 average return20.9 best return20.9 time_steps 130000 learning_steps 63
+---saving models---
+episode 131 return -132.7 average return21.2 best return21.2 time_steps 131000 learning_steps 63
+---saving models---
+episode 132 return 40.9 average return23.3 best return23.3 time_steps 132000 learning_steps 64
+---saving models---
+episode 133 return -34.4 average return24.4 best return24.4 time_steps 133000 learning_steps 64
+---saving models---
+episode 134 return -132.9 average return24.7 best return24.7 time_steps 134000 learning_steps 65
+---saving models---
+episode 135 return 200.9 average return27.1 best return27.1 time_steps 135000 learning_steps 65
+---saving models---
+episode 136 return 339.7 average return30.5 best return30.5 time_steps 136000 learning_steps 66
+---saving models---
+episode 137 return -66.6 average return30.8 best return30.8 time_steps 137000 learning_steps 66
+---saving models---
+episode 138 return -108.4 average return31.9 best return31.9 time_steps 138000 learning_steps 67
+episode 139 return -225.8 average return30.3 best return31.9 time_steps 139000 learning_steps 67
+---saving models---
+episode 140 return 290.6 average return34.1 best return34.1 time_steps 140000 learning_steps 68
+---saving models---
+episode 141 return 128.4 average return36.1 best return36.1 time_steps 141000 learning_steps 68
+---saving models---
+episode 142 return 79.2 average return36.6 best return36.6 time_steps 142000 learning_steps 69
+episode 143 return -212.3 average return34.3 best return36.6 time_steps 143000 learning_steps 69
+episode 144 return -82.7 average return34.9 best return36.6 time_steps 144000 learning_steps 70
+episode 145 return -168.4 average return33.7 best return36.6 time_steps 145000 learning_steps 70
+episode 146 return 33.0 average return34.9 best return36.6 time_steps 146000 learning_steps 71
+---saving models---
+episode 147 return 289.2 average return38.3 best return38.3 time_steps 147000 learning_steps 71
+---saving models---
+episode 148 return 364.7 average return42.3 best return42.3 time_steps 148000 learning_steps 72
+episode 149 return -185.7 average return39.2 best return42.3 time_steps 149000 learning_steps 72
+---saving models---
+episode 150 return 407.8 average return44.5 best return44.5 time_steps 150000 learning_steps 73
+episode 151 return -125.0 average return43.9 best return44.5 time_steps 151000 learning_steps 73
+---saving models---
+episode 152 return 242.6 average return45.3 best return45.3 time_steps 152000 learning_steps 74
+---saving models---
+episode 153 return 241.5 average return47.6 best return47.6 time_steps 153000 learning_steps 74
+episode 154 return -187.6 average return45.5 best return47.6 time_steps 154000 learning_steps 75
+episode 155 return 95.0 average return46.3 best return47.6 time_steps 155000 learning_steps 75
+episode 156 return 65.4 average return46.7 best return47.6 time_steps 156000 learning_steps 76
+episode 157 return 129.6 average return47.5 best return47.6 time_steps 157000 learning_steps 76
+---saving models---
+episode 158 return 356.1 average return51.2 best return51.2 time_steps 158000 learning_steps 77
+episode 159 return -53.2 average return50.8 best return51.2 time_steps 159000 learning_steps 77
+---saving models---
+episode 160 return 484.5 average return54.9 best return54.9 time_steps 160000 learning_steps 78
+---saving models---
+episode 161 return 115.0 average return57.4 best return57.4 time_steps 161000 learning_steps 78
+---saving models---
+episode 162 return 386.1 average return63.2 best return63.2 time_steps 162000 learning_steps 79
+episode 163 return -42.2 average return62.8 best return63.2 time_steps 163000 learning_steps 79
+episode 164 return -188.7 average return60.6 best return63.2 time_steps 164000 learning_steps 80
+episode 165 return -75.9 average return59.2 best return63.2 time_steps 165000 learning_steps 80
+episode 166 return -101.8 average return58.0 best return63.2 time_steps 166000 learning_steps 81
+episode 167 return 273.9 average return60.6 best return63.2 time_steps 167000 learning_steps 81
+episode 168 return 231.2 average return61.8 best return63.2 time_steps 168000 learning_steps 82
+---saving models---
+episode 169 return 412.6 average return67.4 best return67.4 time_steps 169000 learning_steps 82
+episode 170 return -142.1 average return64.1 best return67.4 time_steps 170000 learning_steps 83
+---saving models---
+episode 171 return 621.2 average return69.5 best return69.5 time_steps 171000 learning_steps 83
+---saving models---
+episode 172 return 28.1 average return70.5 best return70.5 time_steps 172000 learning_steps 83
+---saving models---
+episode 173 return -83.2 average return71.8 best return71.8 time_steps 173000 learning_steps 84
+---saving models---
+episode 174 return 512.1 average return75.4 best return75.4 time_steps 174000 learning_steps 84
+---saving models---
+episode 175 return 442.6 average return79.3 best return79.3 time_steps 175000 learning_steps 85
+---saving models---
+episode 176 return -99.8 average return79.5 best return79.5 time_steps 176000 learning_steps 85
+episode 177 return -87.8 average return76.5 best return79.5 time_steps 177000 learning_steps 86
+---saving models---
+episode 178 return 364.3 average return80.3 best return80.3 time_steps 178000 learning_steps 86
+---saving models---
+episode 179 return -100.5 average return80.7 best return80.7 time_steps 179000 learning_steps 87
+---saving models---
+episode 180 return 19.6 average return81.7 best return81.7 time_steps 180000 learning_steps 87
+---saving models---
+episode 181 return 467.3 average return85.5 best return85.5 time_steps 181000 learning_steps 88
+episode 182 return 15.9 average return85.2 best return85.5 time_steps 182000 learning_steps 88
+---saving models---
+episode 183 return -63.2 average return87.4 best return87.4 time_steps 183000 learning_steps 89
+---saving models---
+episode 184 return 398.5 average return89.5 best return89.5 time_steps 184000 learning_steps 89
+---saving models---
+episode 185 return 402.5 average return92.5 best return92.5 time_steps 185000 learning_steps 90
+episode 186 return -8.1 average return91.8 best return92.5 time_steps 186000 learning_steps 90
+---saving models---
+episode 187 return 669.3 average return95.2 best return95.2 time_steps 187000 learning_steps 91
+---saving models---
+episode 188 return 308.5 average return96.8 best return96.8 time_steps 188000 learning_steps 91
+---saving models---
+episode 189 return 238.3 average return98.0 best return98.0 time_steps 189000 learning_steps 92
+---saving models---
+episode 190 return 460.8 average return99.8 best return99.8 time_steps 190000 learning_steps 92
+---saving models---
+episode 191 return 711.4 average return108.6 best return108.6 time_steps 191000 learning_steps 93
+episode 192 return -188.3 average return107.2 best return108.6 time_steps 192000 learning_steps 93
+---saving models---
+episode 193 return 188.4 average return109.6 best return109.6 time_steps 193000 learning_steps 94
+---saving models---
+episode 194 return 76.8 average return110.8 best return110.8 time_steps 194000 learning_steps 94
+---saving models---
+episode 195 return 578.8 average return116.8 best return116.8 time_steps 195000 learning_steps 95
+---saving models---
+episode 196 return 735.0 average return123.0 best return123.0 time_steps 196000 learning_steps 95
+---saving models---
+episode 197 return 162.5 average return125.5 best return125.5 time_steps 197000 learning_steps 96
+---saving models---
+episode 198 return 234.0 average return126.4 best return126.4 time_steps 198000 learning_steps 96
+episode 199 return -105.5 average return123.7 best return126.4 time_steps 199000 learning_steps 97
+episode 200 return 200.2 average return123.8 best return126.4 time_steps 200000 learning_steps 97
+episode 201 return -159.8 average return119.4 best return126.4 time_steps 201000 learning_steps 98
+episode 202 return -33.2 average return119.1 best return126.4 time_steps 202000 learning_steps 98
+episode 203 return -177.3 average return116.6 best return126.4 time_steps 203000 learning_steps 99
+episode 204 return -228.0 average return112.3 best return126.4 time_steps 204000 learning_steps 99
+episode 205 return -0.8 average return113.2 best return126.4 time_steps 205000 learning_steps 100
+episode 206 return -103.9 average return110.2 best return126.4 time_steps 206000 learning_steps 100
+episode 207 return 108.7 average return108.8 best return126.4 time_steps 207000 learning_steps 101
+episode 208 return 752.4 average return117.9 best return126.4 time_steps 208000 learning_steps 101
+episode 209 return 205.9 average return119.4 best return126.4 time_steps 209000 learning_steps 102
+episode 210 return 327.9 average return119.6 best return126.4 time_steps 210000 learning_steps 102
+episode 211 return -176.8 average return116.0 best return126.4 time_steps 211000 learning_steps 103
+episode 212 return 748.0 average return120.8 best return126.4 time_steps 212000 learning_steps 103
+episode 213 return -100.3 average return119.9 best return126.4 time_steps 213000 learning_steps 104
+episode 214 return -53.4 average return120.3 best return126.4 time_steps 214000 learning_steps 104
+episode 215 return -78.2 average return122.0 best return126.4 time_steps 215000 learning_steps 104
+episode 216 return -77.6 average return118.9 best return126.4 time_steps 216000 learning_steps 105
+episode 217 return -141.6 average return115.3 best return126.4 time_steps 217000 learning_steps 105
+episode 218 return 541.1 average return120.3 best return126.4 time_steps 218000 learning_steps 106
+episode 219 return 394.3 average return123.6 best return126.4 time_steps 219000 learning_steps 106
+episode 220 return -86.2 average return120.5 best return126.4 time_steps 220000 learning_steps 107
+episode 221 return 858.9 average return125.3 best return126.4 time_steps 221000 learning_steps 107
+episode 222 return -137.5 average return124.6 best return126.4 time_steps 222000 learning_steps 108
+---saving models---
+episode 223 return 308.1 average return126.5 best return126.5 time_steps 223000 learning_steps 108
+---saving models---
+episode 224 return 27.4 average return126.7 best return126.7 time_steps 224000 learning_steps 109
+---saving models---
+episode 225 return 604.6 average return133.7 best return133.7 time_steps 225000 learning_steps 109
+---saving models---
+episode 226 return 12.5 average return134.3 best return134.3 time_steps 226000 learning_steps 110
+---saving models---
+episode 227 return -4.1 average return136.1 best return136.1 time_steps 227000 learning_steps 110
+---saving models---
+episode 228 return 481.4 average return141.1 best return141.1 time_steps 228000 learning_steps 111
+episode 229 return -110.5 average return140.5 best return141.1 time_steps 229000 learning_steps 111
+---saving models---
+episode 230 return 577.5 average return143.2 best return143.2 time_steps 230000 learning_steps 112
+---saving models---
+episode 231 return -21.9 average return144.3 best return144.3 time_steps 231000 learning_steps 112
+---saving models---
+episode 232 return 793.6 average return151.8 best return151.8 time_steps 232000 learning_steps 113
+---saving models---
+episode 233 return -13.0 average return152.1 best return152.1 time_steps 233000 learning_steps 113
+---saving models---
+episode 234 return 279.4 average return156.2 best return156.2 time_steps 234000 learning_steps 114
+---saving models---
+episode 235 return 565.0 average return159.8 best return159.8 time_steps 235000 learning_steps 114
+---saving models---
+episode 236 return 388.4 average return160.3 best return160.3 time_steps 236000 learning_steps 115
+episode 237 return -130.8 average return159.7 best return160.3 time_steps 237000 learning_steps 115
+---saving models---
+episode 238 return 535.1 average return166.1 best return166.1 time_steps 238000 learning_steps 116
+---saving models---
+episode 239 return 906.4 average return177.4 best return177.4 time_steps 239000 learning_steps 116
+episode 240 return 86.8 average return175.4 best return177.4 time_steps 240000 learning_steps 117
+episode 241 return -73.0 average return173.4 best return177.4 time_steps 241000 learning_steps 117
+episode 242 return 402.8 average return176.6 best return177.4 time_steps 242000 learning_steps 118
+---saving models---
+episode 243 return 536.9 average return184.1 best return184.1 time_steps 243000 learning_steps 118
+---saving models---
+episode 244 return 753.1 average return192.5 best return192.5 time_steps 244000 learning_steps 119
+---saving models---
+episode 245 return 335.0 average return197.5 best return197.5 time_steps 245000 learning_steps 119
+---saving models---
+episode 246 return 193.2 average return199.1 best return199.1 time_steps 246000 learning_steps 120
+---saving models---
+episode 247 return 455.6 average return200.8 best return200.8 time_steps 247000 learning_steps 120
+episode 248 return 260.1 average return199.7 best return200.8 time_steps 248000 learning_steps 121
+---saving models---
+episode 249 return 976.5 average return211.3 best return211.3 time_steps 249000 learning_steps 121
+---saving models---
+episode 250 return 664.4 average return213.9 best return213.9 time_steps 250000 learning_steps 122
+---saving models---
+episode 251 return 1051.1 average return225.7 best return225.7 time_steps 251000 learning_steps 122
+---saving models---
+episode 252 return 886.1 average return232.1 best return232.1 time_steps 252000 learning_steps 123
+---saving models---
+episode 253 return 649.3 average return236.2 best return236.2 time_steps 253000 learning_steps 123
+---saving models---
+episode 254 return 87.1 average return238.9 best return238.9 time_steps 254000 learning_steps 124
+---saving models---
+episode 255 return 1065.3 average return248.6 best return248.6 time_steps 255000 learning_steps 124
+---saving models---
+episode 256 return 879.6 average return256.8 best return256.8 time_steps 256000 learning_steps 125
+---saving models---
+episode 257 return 159.4 average return257.1 best return257.1 time_steps 257000 learning_steps 125
+---saving models---
+episode 258 return 849.0 average return262.0 best return262.0 time_steps 258000 learning_steps 125
+---saving models---
+episode 259 return 740.7 average return269.9 best return269.9 time_steps 259000 learning_steps 126
+episode 260 return 474.8 average return269.8 best return269.9 time_steps 260000 learning_steps 126
+---saving models---
+episode 261 return 395.1 average return272.6 best return272.6 time_steps 261000 learning_steps 127
+episode 262 return 137.0 average return270.1 best return272.6 time_steps 262000 learning_steps 127
+---saving models---
+episode 263 return 298.4 average return273.5 best return273.5 time_steps 263000 learning_steps 128
+---saving models---
+episode 264 return -51.7 average return274.9 best return274.9 time_steps 264000 learning_steps 128
+---saving models---
+episode 265 return 350.3 average return279.2 best return279.2 time_steps 265000 learning_steps 129
+episode 266 return -106.1 average return279.1 best return279.2 time_steps 266000 learning_steps 129
+episode 267 return 250.6 average return278.9 best return279.2 time_steps 267000 learning_steps 130
+---saving models---
+episode 268 return 1283.2 average return289.4 best return289.4 time_steps 268000 learning_steps 130
+---saving models---
+episode 269 return 787.3 average return293.2 best return293.2 time_steps 269000 learning_steps 131
+---saving models---
+episode 270 return 293.1 average return297.5 best return297.5 time_steps 270000 learning_steps 131
+episode 271 return 239.9 average return293.7 best return297.5 time_steps 271000 learning_steps 132
+---saving models---
+episode 272 return 776.1 average return301.2 best return301.2 time_steps 272000 learning_steps 132
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 169, in learn
+    (1-int(done_arr[k])) - values[k])
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 169, in learn
+    (1-int(done_arr[k])) - values[k])
+KeyboardInterrupt

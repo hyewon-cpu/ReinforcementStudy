@@ -1,0 +1,11 @@
+-----saving models------
+episode 1 score -302.3 avg_score-302.3
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 389, in <module>
+    action = agent.choose_action(obs, reaparameterize=False)
+TypeError: Agent.choose_action() got an unexpected keyword argument 'reaparameterize'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 389, in <module>
+    action = agent.choose_action(obs, reaparameterize=False)
+TypeError: Agent.choose_action() got an unexpected keyword argument 'reaparameterize'

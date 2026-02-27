@@ -1,0 +1,8 @@
+{"time":"2026-01-28T13:16:10.603659632+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T13:16:10.954887777+09:00","level":"INFO","msg":"stream: created new stream","id":"9kgk5u5h"}
+{"time":"2026-01-28T13:16:10.95576103+09:00","level":"INFO","msg":"stream: started","id":"9kgk5u5h"}
+{"time":"2026-01-28T13:16:10.956320575+09:00","level":"INFO","msg":"handler: started","stream_id":"9kgk5u5h"}
+{"time":"2026-01-28T13:16:10.956401316+09:00","level":"INFO","msg":"writer: started","stream_id":"9kgk5u5h"}
+{"time":"2026-01-28T13:16:10.956426887+09:00","level":"INFO","msg":"sender: started","stream_id":"9kgk5u5h"}
+{"time":"2026-01-28T13:16:42.017828929+09:00","level":"ERROR","msg":"api: HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/hyewon-wandb-tonedio/LunarLander%20Stable-Baseline3%20DQN/9kgk5u5h/file_stream"}
+{"time":"2026-01-28T13:16:42.017896807+09:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found url=https://api.wandb.ai/files/hyewon-wandb-tonedio/LunarLander%20Stable-Baseline3%20DQN/9kgk5u5h/file_stream: {\"error\":\"run LunarLander Stable-Baseline3 DQN/9kgk5u5h not found while streaming file\"}"}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 343, in <module>
+    resume_train(model_id, reward_type = reward_type)
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 260, in resume_train
+    if return_type == "original":
+NameError: name 'return_type' is not defined. Did you mean: 'reward_type'?
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 343, in <module>
+    resume_train(model_id, reward_type = reward_type)
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 260, in resume_train
+    if return_type == "original":
+NameError: name 'return_type' is not defined. Did you mean: 'reward_type'?

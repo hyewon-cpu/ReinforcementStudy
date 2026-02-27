@@ -1,0 +1,41 @@
+---saving models---
+episode 1 return -363.0 average return-363.0 best return-363.0 time_steps 1000 learning_steps 0
+---saving models---
+episode 2 return -334.1 average return-348.6 best return-348.6 time_steps 2000 learning_steps 0
+---saving models---
+episode 3 return -314.0 average return-337.1 best return-337.1 time_steps 3000 learning_steps 1
+---saving models---
+episode 4 return -191.3 average return-300.6 best return-300.6 time_steps 4000 learning_steps 1
+episode 5 return -392.6 average return-319.0 best return-300.6 time_steps 5000 learning_steps 2
+episode 6 return -349.1 average return-324.0 best return-300.6 time_steps 6000 learning_steps 2
+episode 7 return -360.5 average return-329.2 best return-300.6 time_steps 7000 learning_steps 3
+episode 8 return -284.2 average return-323.6 best return-300.6 time_steps 8000 learning_steps 3
+episode 9 return -258.2 average return-316.3 best return-300.6 time_steps 9000 learning_steps 4
+episode 10 return -206.3 average return-305.3 best return-300.6 time_steps 10000 learning_steps 4
+episode 11 return -305.7 average return-305.4 best return-300.6 time_steps 11000 learning_steps 5
+episode 12 return -340.9 average return-308.3 best return-300.6 time_steps 12000 learning_steps 5
+---saving models---
+episode 13 return -201.8 average return-300.1 best return-300.1 time_steps 13000 learning_steps 6
+---saving models---
+episode 14 return -274.8 average return-298.3 best return-298.3 time_steps 14000 learning_steps 6
+episode 15 return -330.1 average return-300.4 best return-298.3 time_steps 15000 learning_steps 7
+episode 16 return -283.6 average return-299.4 best return-298.3 time_steps 16000 learning_steps 7
+---saving models---
+episode 17 return -279.1 average return-298.2 best return-298.2 time_steps 17000 learning_steps 8
+episode 18 return -345.1 average return-300.8 best return-298.2 time_steps 18000 learning_steps 8
+---saving models---
+episode 19 return -94.2 average return-289.9 best return-289.9 time_steps 19000 learning_steps 9
+---saving models---
+episode 20 return -238.7 average return-287.4 best return-287.4 time_steps 20000 learning_steps 9
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 169, in learn
+    (1-int(done_arr[k])) - values[k])
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 169, in learn
+    (1-int(done_arr[k])) - values[k])
+KeyboardInterrupt

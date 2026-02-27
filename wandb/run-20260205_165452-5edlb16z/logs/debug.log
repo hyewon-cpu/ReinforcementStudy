@@ -1,0 +1,166 @@
+2026-02-05 16:54:52,703 INFO    MainThread:168820 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-05 16:54:52,704 INFO    MainThread:168820 [wandb_setup.py:_flush():81] Configure stats pid to 168820
+2026-02-05 16:54:52,704 INFO    MainThread:168820 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-05 16:54:52,704 INFO    MainThread:168820 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/hyewon/RL/wandb/run-20260205_165452-5edlb16z/logs/debug.log
+2026-02-05 16:54:52,704 INFO    MainThread:168820 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/hyewon/RL/wandb/run-20260205_165452-5edlb16z/logs/debug-internal.log
+2026-02-05 16:54:52,706 INFO    MainThread:168820 [wandb_init.py:init():844] calling init triggers
+2026-02-05 16:54:52,706 INFO    MainThread:168820 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-02-05 16:54:52,706 INFO    MainThread:168820 [wandb_init.py:init():892] starting backend
+2026-02-05 16:54:52,946 INFO    MainThread:168820 [wandb_init.py:init():895] sending inform_init request
+2026-02-05 16:54:52,952 INFO    MainThread:168820 [wandb_init.py:init():903] backend started and connected
+2026-02-05 16:54:52,966 INFO    MainThread:168820 [wandb_init.py:init():973] updated telemetry
+2026-02-05 16:54:52,966 INFO    MainThread:168820 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-05 16:54:53,962 INFO    MainThread:168820 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-05 16:54:54,082 INFO    MainThread:168820 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-05 16:54:54,082 INFO    MainThread:168820 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-05 16:54:54,082 INFO    MainThread:168820 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-05 16:54:54,082 INFO    MainThread:168820 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-05 16:54:54,085 INFO    MainThread:168820 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-05 16:54:55,951 INFO    MainThread:168820 [wandb_run.py:_tensorboard_callback():1615] tensorboard callback: /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_SAC/5edlb16z/SAC_1, True
+2026-02-05 16:54:56,015 INFO    MainThread:168820 [wandb_run.py:_config_callback():1404] config_cb None None {'algo': 'SAC', 'policy_class': "<class 'stable_baselines3.sac.policies.SACPolicy'>", 'device': 'cuda', 'verbose': 1, 'policy_kwargs': "{'use_sde': True}", 'num_timesteps': 0, '_total_timesteps': 500000, '_num_timesteps_at_start': 0, 'seed': 'None', 'action_noise': 'None', 'start_time': 1770278095048182090, 'learning_rate': 0.0003, 'tensorboard_log': '/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_SAC/5edlb16z', '_last_obs': '[[ 9.83172435e-02  9.94350296e-01  2.53182437e-03 -4.75859709e-03\n   8.22998055e-03  9.44169078e-03  1.62184348e-03 -4.39923359e-03\n   3.53110545e-03  9.16637481e-03 -9.54480138e-03 -1.37742862e-03\n  -3.41613473e-03 -1.48600907e-03  6.94679780e-04  2.71289404e-04\n  -1.50554519e-04 -6.14773265e-03  4.71639240e-03 -7.83766647e-04\n   4.06444768e-03  7.74545826e-04  7.80636775e-03  4.78790035e-03\n  -9.96122445e-03  5.81069396e-03 -7.94147559e-03  5.04050768e-03\n  -3.92893218e-03  7.43056421e-03 -1.39858292e-03 -3.77832184e-03\n   8.95696059e-03  9.68159534e-03  3.96326469e-03  9.43208362e-03\n   5.11000041e-04  5.81827378e-03  5.95829164e-03 -1.21379098e-03\n  -3.23160957e-03  8.86476534e-03  7.50323081e-03 -7.61553794e-03\n   1.94164566e-03  4.22213675e-02  1.89694449e+00  1.91710937e+00\n  -4.33962008e-02 -1.73148248e-02 -5.00250350e-04 -3.98624573e+00\n  -9.43198794e-02 -3.67366628e-02  8.90746237e+00  9.95944088e-03\n   1.07516932e-01  1.13714288e-01 -3.10282202e-03 -9.10581913e-04\n  -5.84655957e-05 -4.84455387e-01 -1.52287897e-02 -4.25517603e-03\n   2.26194671e+00  5.23763143e-02  5.60450548e-02  8.40985854e-02\n  -8.34995549e-04 -9.90237751e-05 -1.84756003e-05 -4.57993590e-01\n  -2.25516187e-02 -1.43559384e-03  6.61619413e+00  4.87735790e-02\n   1.46687582e-01  1.86959026e-01  4.94361941e-02 -4.30114997e-03\n   1.82363857e-03  5.84588708e-01 -4.36688543e-01  2.10464447e-02\n   4.75175093e+00  1.86658796e-02  7.37186789e-01  7.51539934e-01\n   1.01319255e-01 -2.02856626e-02  2.82033567e-03  1.39291248e+00\n  -2.02485497e-01  3.87231477e-02  2.75569617e+00  1.24143698e-02\n   8.83632998e-01  8.90808840e-01  8.28408861e-02 -2.35555234e-02\n   2.21991285e-03  1.24634130e+00 -1.17457337e-01  3.33985932e-02\n   1.76714587e+00  5.27488656e-02  1.41404832e-01  1.85823868e-01\n  -5.42150409e-02 -2.55634508e-03 -1.25846759e-03  5.61783252e-01\n   4.59684938e-01  1.30295157e-02  4.75175093e+00  3.22329367e-02\n   7.24970295e-01  7.53587404e-01 -1.42016226e-01 -1.23942789e-02\n  -2.44743899e-03  1.38109881e+00  2.81755177e-01  2.38138581e-02\n   2.75569617e+00  2.47293062e-02  8.72796234e-01  8.93060219e-01\n  -1.33466377e-01 -1.45764283e-02 -2.23983177e-03  1.23891068e+00\n   1.90372527e-01  2.07913900e-02  1.76714587e+00  1.23397342e-01\n   2.04687198e-01  3.15029810e-01 -1.41635926e-01 -9.02272463e-03\n  -1.54274565e-02 -5.65432326e-01 -4.30399717e-01 -4.10643404e-02\n   1.66108048e+00  8.45452397e-02  3.07821590e-02  1.05318917e-01\n  -4.42251520e-02 -6.49899451e-03 -8.56979851e-03 -1.61932690e-01\n  -3.03248039e-01 -1.66932323e-02  1.22954019e+00  1.08720297e-01\n   2.13315834e-01  3.09578365e-01  1.34766808e-01 -8.08310757e-03\n   1.38265188e-02 -5.78821285e-01  4.00874999e-01 -3.68507161e-02\n   1.66108048e+00  7.76265841e-02  3.33095523e-02  1.01264150e-01\n   4.45672398e-02 -6.32181858e-03  7.54139592e-03 -1.70754218e-01\n   2.89691780e-01 -1.37672279e-02  1.22954019e+00  5.89324463e-03\n  -7.87031359e-03  5.05625832e-03  7.72410852e-03  6.90894380e-03\n  -6.56384050e-03  5.75308747e-03 -4.21776259e-04  1.16403015e-03\n   7.28152580e-03  6.06346276e-03 -8.16589610e-03  4.35515486e-03\n  -4.58046477e-04  1.14160145e-03  7.28522296e-03  5.92240231e-03\n  -8.16821816e-03  9.55082058e-05  9.07981537e-03  1.00742021e-02\n   6.36592287e-03  6.33876528e-03 -9.05117558e-03  2.34864347e-04\n   5.11903113e-03  1.00588691e-02  6.48758000e-03  6.34844823e-03\n  -1.04467483e-02  2.34864347e-04  5.11903113e-03  1.00588691e-02\n   6.48758000e-03  6.34844823e-03 -1.04467483e-02 -5.22431535e-03\n   5.11558372e-03  5.01969666e-04  7.22228100e-03  5.88779338e-03\n  -7.52714110e-03 -5.06055456e-03 -8.40412251e-04  4.78868365e-04\n   7.37663619e-03  5.90020694e-03 -9.63341941e-03 -5.06055456e-03\n  -8.40412251e-04  4.78868365e-04  7.37663619e-03  5.90020694e-03\n  -9.63341941e-03  4.89948782e-03 -6.08329252e-03  2.27496509e-03\n   8.12736589e-03  5.68093155e-03 -7.49694007e-03  4.94287680e-03\n  -1.23823488e-02  8.51227796e-03  5.11286203e-03  7.16416799e-03\n  -5.97805105e-03  1.21772275e-02 -1.62074852e-02  2.75451579e-03\n   7.83186770e-03  6.28300184e-03 -4.00241485e-03  1.22121953e-02\n  -1.75740276e-02  1.37562959e-03  7.19249045e-03  5.93437808e-03\n  -3.67312624e-03  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00\n   0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00]]', '_last_episode_starts': '[ True]', '_last_original_obs': 'None', '_episode_num': 0, 'use_sde': 'True', 'sde_sample_freq': 4, '_current_progress_remaining': 1.0, '_stats_window_size': 100, 'ep_info_buffer': 'deque([], maxlen=100)', 'ep_success_buffer': 'deque([], maxlen=100)', '_n_updates': 0, '_custom_logger': 'False', 'env': '<stable_baselines3.common.vec_env.dummy_vec_env.DummyVecEnv object at 0x7fd19effcd90>', '_vec_normalize_env': 'None', 'observation_space': 'Box(-inf, inf, (348,), float64)', 'action_space': 'Box(-0.4, 0.4, (17,), float32)', 'n_envs': 1, 'buffer_size': 1000000, 'batch_size': 256, 'learning_starts': 20000, 'tau': 0.005, 'gamma': 0.99, 'gradient_steps': 2, 'optimize_memory_usage': 'False', 'replay_buffer': '<stable_baselines3.common.buffers.ReplayBuffer object at 0x7fd19effcfd0>', 'replay_buffer_class': "<class 'stable_baselines3.common.buffers.ReplayBuffer'>", 'replay_buffer_kwargs': '{}', 'n_steps': 1, 'train_freq': "TrainFreq(frequency=1, unit=<TrainFrequencyUnit.STEP: 'step'>)", 'use_sde_at_warmup': 'False', 'target_entropy': -25.0, 'log_ent_coef': "tensor([0.], device='cuda:0', requires_grad=True)", 'ent_coef': 'auto', 'target_update_interval': 1, 'ent_coef_optimizer': 'Adam (\nParameter Group 0\n    amsgrad: False\n    betas: (0.9, 0.999)\n    capturable: False\n    decoupled_weight_decay: False\n    differentiable: False\n    eps: 1e-08\n    foreach: None\n    fused: None\n    lr: 0.0003\n    maximize: False\n    weight_decay: 0\n)', 'lr_schedule': 'FloatSchedule(ConstantSchedule(val=0.0003))', 'policy': 'SACPolicy(\n  (actor): Actor(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (latent_pi): Sequential(\n      (0): Linear(in_features=348, out_features=256, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=256, out_features=256, bias=True)\n      (3): ReLU()\n    )\n    (mu): Sequential(\n      (0): Linear(in_features=256, out_features=17, bias=True)\n      (1): Hardtanh(min_val=-2.0, max_val=2.0)\n    )\n  )\n  (critic): ContinuousCritic(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (qf0): Sequential(\n      (0): Linear(in_features=365, out_features=256, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=256, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=1, bias=True)\n    )\n    (qf1): Sequential(\n      (0): Linear(in_features=365, out_features=256, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=256, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=1, bias=True)\n    )\n  )\n  (critic_target): ContinuousCritic(\n    (features_extractor): FlattenExtractor(\n      (flatten): Flatten(start_dim=1, end_dim=-1)\n    )\n    (qf0): Sequential(\n      (0): Linear(in_features=365, out_features=256, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=256, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=1, bias=True)\n    )\n    (qf1): Sequential(\n      (0): Linear(in_features=365, out_features=256, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=256, out_features=256, bias=True)\n      (3): ReLU()\n      (4): Linear(in_features=256, out_features=1, bias=True)\n    )\n  )\n)', 'actor': 'Actor(\n  (features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (latent_pi): Sequential(\n    (0): Linear(in_features=348, out_features=256, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=256, out_features=256, bias=True)\n    (3): ReLU()\n  )\n  (mu): Sequential(\n    (0): Linear(in_features=256, out_features=17, bias=True)\n    (1): Hardtanh(min_val=-2.0, max_val=2.0)\n  )\n)', 'critic': 'ContinuousCritic(\n  (features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (qf0): Sequential(\n    (0): Linear(in_features=365, out_features=256, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=256, out_features=256, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=256, out_features=1, bias=True)\n  )\n  (qf1): Sequential(\n    (0): Linear(in_features=365, out_features=256, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=256, out_features=256, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=256, out_features=1, bias=True)\n  )\n)', 'critic_target': 'ContinuousCritic(\n  (features_extractor): FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (qf0): Sequential(\n    (0): Linear(in_features=365, out_features=256, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=256, out_features=256, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=256, out_features=1, bias=True)\n  )\n  (qf1): Sequential(\n    (0): Linear(in_features=365, out_features=256, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=256, out_features=256, bias=True)\n    (3): ReLU()\n    (4): Linear(in_features=256, out_features=1, bias=True)\n  )\n)', 'batch_norm_stats': '[]', 'batch_norm_stats_target': '[]', '_logger': '<stable_baselines3.common.logger.Logger object at 0x7fd02839c970>'}
+2026-02-05 17:35:25,436 INFO    wandb-AsyncioManager-main:168820 [service_client.py:_forward_responses():80] Reached EOF.
+2026-02-05 17:35:25,436 INFO    wandb-AsyncioManager-main:168820 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2026-02-05 17:35:25,499 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:25,603 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:25,713 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:25,815 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:25,919 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,021 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,124 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,226 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,327 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,430 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2026-02-05 17:35:26,532 ERROR   wandb-AsyncioManager-main:168820 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost

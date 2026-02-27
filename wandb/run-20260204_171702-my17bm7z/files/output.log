@@ -1,0 +1,81 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to Humanoid_SAC_SB3/my17bm7z/SAC_1
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+[2K  File "/home/hyewon/RL/humanoid.py", line 26, in <module>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    model.learn(total_timesteps=100000, log_interval = 4,  callback = WandbCallback(), progress_bar = True)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 335, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    rollout = self.collect_rollouts(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 568, in collect_rollouts━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    new_obs, rewards, dones, infos = env.step(actions)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.step_wait()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 59, in step_wait━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(  # type: ignore[assignment]
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/monitor.py", line 94, in step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    observation, reward, terminated, truncated, info = self.env.step(action)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 513, in step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    obs, reward, terminated, truncated, info = super().step(action)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 327, in step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.env.step(action)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 369, in step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    self._capture_frame()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 322, in _capture_frame━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    frame = self.env.render()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.env.render()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 409, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return super().render()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.env.render()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 303, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.env.render()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_env.py", line 158, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return self.mujoco_renderer.render(self.render_mode)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 765, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    return viewer.render(render_mode=render_mode, camera_id=self.camera_id)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 266, in render━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+    mujoco.mjr_render(self.viewport, self.scn, self.con)
+[2KKeyboardInterrupt;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]
+  File "/home/hyewon/RL/humanoid.py", line 26, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,  callback = WandbCallback(), progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 335, in learn
+    rollout = self.collect_rollouts(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 568, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step
+    return self.step_wait()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 59, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(  # type: ignore[assignment]
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 513, in step
+    obs, reward, terminated, truncated, info = super().step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 327, in step
+    return self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 369, in step
+    self._capture_frame()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 322, in _capture_frame
+    frame = self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 409, in render
+    return super().render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 303, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_env.py", line 158, in render
+    return self.mujoco_renderer.render(self.render_mode)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 765, in render
+    return viewer.render(render_mode=render_mode, camera_id=self.camera_id)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 266, in render
+    mujoco.mjr_render(self.viewport, self.scn, self.con)
+KeyboardInterrupt
+[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m148/100,000 [0m [ [33m0:00:08[0m < [36m1:37:05[0m , [31m17 it/s[0m ]

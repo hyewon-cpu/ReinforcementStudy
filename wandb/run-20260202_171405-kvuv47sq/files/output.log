@@ -1,0 +1,39 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 19, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 321, in learn
+    total_timesteps, callback = self._setup_learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 304, in _setup_learn
+    return super()._setup_learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/base_class.py", line 431, in _setup_learn
+    self._logger = utils.configure_logger(self.verbose, self.tensorboard_log, tb_log_name, reset_num_timesteps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 290, in configure_logger
+    latest_run_id = get_latest_run_id(tensorboard_log, tb_log_name)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 259, in get_latest_run_id
+    for path in glob.glob(os.path.join(log_path, f"{glob.escape(log_name)}_[0-9]*")):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/posixpath.py", line 76, in join
+    a = os.fspath(a)
+TypeError: expected str, bytes or os.PathLike object, not bool
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 19, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 321, in learn
+    total_timesteps, callback = self._setup_learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 304, in _setup_learn
+    return super()._setup_learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/base_class.py", line 431, in _setup_learn
+    self._logger = utils.configure_logger(self.verbose, self.tensorboard_log, tb_log_name, reset_num_timesteps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 290, in configure_logger
+    latest_run_id = get_latest_run_id(tensorboard_log, tb_log_name)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 259, in get_latest_run_id
+    for path in glob.glob(os.path.join(log_path, f"{glob.escape(log_name)}_[0-9]*")):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/posixpath.py", line 76, in join
+    a = os.fspath(a)
+TypeError: expected str, bytes or os.PathLike object, not bool

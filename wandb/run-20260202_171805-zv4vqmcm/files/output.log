@@ -1,0 +1,84 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to SAC_halfcheetah_runs/{run.id}/SAC_1
+[2K---------------------------------━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3,992/100,000 [0m [ [33m0:00:40[0m < [36m0:16:03[0m , [31m100 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -296     |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 99       |
+|    time_elapsed    | 40       |
+|    total_timesteps | 4000     |
+| train/             |          |
+|    actor_loss      | -30.9    |
+|    critic_loss     | 2.09     |
+|    ent_coef        | 0.315    |
+|    ent_coef_loss   | -10.5    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 3899     |
+---------------------------------
+[2K---------------------------------━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m7,990/100,000 [0m [ [33m0:01:17[0m < [36m0:14:20[0m , [31m107 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -248     |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 102      |
+|    time_elapsed    | 78       |
+|    total_timesteps | 8000     |
+| train/             |          |
+|    actor_loss      | -26.8    |
+|    critic_loss     | 1.1      |
+|    ent_coef        | 0.101    |
+|    ent_coef_loss   | -16.9    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 7899     |
+---------------------------------
+[2K---------------------------------━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11,988/100,000 [0m [ [33m0:01:56[0m < [36m0:14:07[0m , [31m104 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -226     |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 102      |
+|    time_elapsed    | 116      |
+|    total_timesteps | 12000    |
+| train/             |          |
+|    actor_loss      | -18.2    |
+|    critic_loss     | 1.21     |
+|    ent_coef        | 0.0343   |
+|    ent_coef_loss   | -12.9    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 11899    |
+---------------------------------
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+[2K  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 20, in <module>5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    model.learn(total_timesteps=100000, log_interval = 4,  callback = WandbCallback(), progress_bar = True)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 354, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    self.train(batch_size=self.batch_size, gradient_steps=gradient_steps)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 260, in train━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    target_q_values = replay_data.rewards + (1 - replay_data.dones) * discounts * next_q_values
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 47, in wrapped━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    return f(self, *args, **kwargs)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 1116, in __rsub__━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+    return _C._VariableFunctions.rsub(self, other)
+[2KKeyboardInterrupt;249;38;114m━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]
+  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 20, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,  callback = WandbCallback(), progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 354, in learn
+    self.train(batch_size=self.batch_size, gradient_steps=gradient_steps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/sac/sac.py", line 260, in train
+    target_q_values = replay_data.rewards + (1 - replay_data.dones) * discounts * next_q_values
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 47, in wrapped
+    return f(self, *args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 1116, in __rsub__
+    return _C._VariableFunctions.rsub(self, other)
+KeyboardInterrupt
+[35m  15%[0m [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14,582/100,000 [0m [ [33m0:02:23[0m < [36m0:14:42[0m , [31m97 it/s[0m ]

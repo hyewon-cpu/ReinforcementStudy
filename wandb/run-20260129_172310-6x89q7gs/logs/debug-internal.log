@@ -1,0 +1,14 @@
+{"time":"2026-01-29T17:23:10.852865579+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-29T17:23:11.197344672+09:00","level":"INFO","msg":"stream: created new stream","id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:11.197402107+09:00","level":"INFO","msg":"handler: started","stream_id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:11.197534038+09:00","level":"INFO","msg":"stream: started","id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:11.197624655+09:00","level":"INFO","msg":"writer: started","stream_id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:11.197631974+09:00","level":"INFO","msg":"sender: started","stream_id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:14.498172765+09:00","level":"INFO","msg":"stream: closing","id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:22.468378347+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-29T17:23:22.468559966+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/{run.id}/PPO_9\")","namespace":""}
+{"time":"2026-01-29T17:23:22.469200172+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/{run.id}/PPO_9/events.out.tfevents.1769674992.DESKTOP-7L3D35J.86734.0","runPath":"runs/{run.id}/PPO_9/events.out.tfevents.1769674992.DESKTOP-7L3D35J.86734.0"}
+{"time":"2026-01-29T17:23:23.040144156+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-29T17:23:23.302911049+09:00","level":"INFO","msg":"handler: closed","stream_id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:23.302997644+09:00","level":"INFO","msg":"sender: closed","stream_id":"6x89q7gs"}
+{"time":"2026-01-29T17:23:23.303003263+09:00","level":"INFO","msg":"stream: closed","id":"6x89q7gs"}

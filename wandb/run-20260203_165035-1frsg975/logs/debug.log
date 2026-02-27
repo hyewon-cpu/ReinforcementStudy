@@ -1,0 +1,21 @@
+2026-02-03 16:50:35,614 INFO    MainThread:87493 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-03 16:50:35,614 INFO    MainThread:87493 [wandb_setup.py:_flush():81] Configure stats pid to 87493
+2026-02-03 16:50:35,614 INFO    MainThread:87493 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-03 16:50:35,615 INFO    MainThread:87493 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/hyewon/RL/wandb/run-20260203_165035-1frsg975/logs/debug.log
+2026-02-03 16:50:35,615 INFO    MainThread:87493 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/hyewon/RL/wandb/run-20260203_165035-1frsg975/logs/debug-internal.log
+2026-02-03 16:50:35,615 INFO    MainThread:87493 [wandb_init.py:init():844] calling init triggers
+2026-02-03 16:50:35,615 INFO    MainThread:87493 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'alpha': 0.0003, 'beta': 0.0003, 'env': None, 'gamma': 0.99, 'max_size': 1000000, 'tau': 0.005, 'layer1_size': 256, 'layer2_size': 256, 'batch_size': 256, 'reward_scale': 2, 'total_timesteps': 100000, '_wandb': {}}
+2026-02-03 16:50:35,615 INFO    MainThread:87493 [wandb_init.py:init():892] starting backend
+2026-02-03 16:50:35,854 INFO    MainThread:87493 [wandb_init.py:init():895] sending inform_init request
+2026-02-03 16:50:35,859 INFO    MainThread:87493 [wandb_init.py:init():903] backend started and connected
+2026-02-03 16:50:35,870 INFO    MainThread:87493 [wandb_init.py:init():973] updated telemetry
+2026-02-03 16:50:35,870 INFO    MainThread:87493 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-03 16:50:36,918 INFO    MainThread:87493 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-03 16:50:37,020 INFO    MainThread:87493 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-03 16:50:37,021 INFO    MainThread:87493 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-03 16:50:37,021 INFO    MainThread:87493 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-03 16:50:37,021 INFO    MainThread:87493 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-03 16:50:37,023 INFO    MainThread:87493 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-03 16:51:06,472 INFO    wandb-AsyncioManager-main:87493 [service_client.py:_forward_responses():80] Reached EOF.
+2026-02-03 16:51:06,472 INFO    wandb-AsyncioManager-main:87493 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

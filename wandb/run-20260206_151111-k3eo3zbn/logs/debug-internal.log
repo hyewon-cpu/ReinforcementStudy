@@ -1,0 +1,19 @@
+{"time":"2026-02-06T15:11:12.079314144+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-06T15:11:12.437910432+09:00","level":"INFO","msg":"stream: created new stream","id":"k3eo3zbn"}
+{"time":"2026-02-06T15:11:12.438058191+09:00","level":"INFO","msg":"handler: started","stream_id":"k3eo3zbn"}
+{"time":"2026-02-06T15:11:12.438381609+09:00","level":"INFO","msg":"stream: started","id":"k3eo3zbn"}
+{"time":"2026-02-06T15:11:12.438485626+09:00","level":"INFO","msg":"writer: started","stream_id":"k3eo3zbn"}
+{"time":"2026-02-06T15:11:12.438512185+09:00","level":"INFO","msg":"sender: started","stream_id":"k3eo3zbn"}
+{"time":"2026-02-06T15:11:23.74028501+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-06T15:11:23.740399948+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/k3eo3zbn/PPO_1\")","namespace":""}
+{"time":"2026-02-06T15:11:23.740708071+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/k3eo3zbn/PPO_1/events.out.tfevents.1770358273.DESKTOP-7L3D35J.75299.0","runPath":"HumanoidStandup/Humanoid_SB3_PPO/k3eo3zbn/PPO_1/events.out.tfevents.1770358273.DESKTOP-7L3D35J.75299.0"}
+{"time":"2026-02-06T15:12:13.748426491+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":651}
+{"time":"2026-02-06T15:12:13.748499347+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":393209,"InitialNumber":651,"Count":2}}
+{"time":"2026-02-06T15:12:13.748841206+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":393410,"InitialNumber":653,"Count":4}}
+{"time":"2026-02-06T15:12:13.748853891+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2026-02-06T15:12:58.079601152+09:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/hyewon-wandb-tonedio/Humanoid_PPO_SB3/k3eo3zbn/file_stream\": read tcp 172.22.82.164:38934->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2026-02-06T15:18:05.845901578+09:00","level":"INFO","msg":"stream: closing","id":"k3eo3zbn"}
+{"time":"2026-02-06T15:18:06.714152866+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-06T15:18:07.027426913+09:00","level":"INFO","msg":"handler: closed","stream_id":"k3eo3zbn"}
+{"time":"2026-02-06T15:18:07.027504946+09:00","level":"INFO","msg":"sender: closed","stream_id":"k3eo3zbn"}
+{"time":"2026-02-06T15:18:07.027512326+09:00","level":"INFO","msg":"stream: closed","id":"k3eo3zbn"}

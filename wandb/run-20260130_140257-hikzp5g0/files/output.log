@@ -1,0 +1,42 @@
+---saving models---
+episode 1 return -455.2 average return-455.2 time_steps 1000 learning_steps 0
+---saving models---
+episode 2 return -202.9 average return-329.1 time_steps 2000 learning_steps 0
+episode 3 return -334.1 average return-330.7 time_steps 3000 learning_steps 1
+episode 4 return -373.5 average return-341.4 time_steps 4000 learning_steps 1
+---saving models---
+episode 5 return -271.1 average return-327.4 time_steps 5000 learning_steps 2
+---saving models---
+episode 6 return -273.2 average return-318.3 time_steps 6000 learning_steps 2
+---saving models---
+episode 7 return -288.8 average return-314.1 time_steps 7000 learning_steps 3
+episode 8 return -580.8 average return-347.5 time_steps 8000 learning_steps 3
+episode 9 return -362.2 average return-349.1 time_steps 9000 learning_steps 4
+episode 10 return -352.1 average return-349.4 time_steps 10000 learning_steps 4
+episode 11 return -197.6 average return-335.6 time_steps 11000 learning_steps 5
+episode 12 return -281.3 average return-331.1 time_steps 12000 learning_steps 5
+episode 13 return -416.6 average return-337.7 time_steps 13000 learning_steps 6
+episode 14 return -286.4 average return-334.0 time_steps 14000 learning_steps 6
+episode 15 return -317.5 average return-332.9 time_steps 15000 learning_steps 7
+episode 16 return -281.8 average return-329.7 time_steps 16000 learning_steps 7
+episode 17 return -358.7 average return-331.4 time_steps 17000 learning_steps 8
+episode 18 return -229.5 average return-325.7 time_steps 18000 learning_steps 8
+episode 19 return -294.9 average return-324.1 time_steps 19000 learning_steps 9
+episode 20 return -219.6 average return-318.9 time_steps 20000 learning_steps 9
+episode 21 return -248.2 average return-315.5 time_steps 21000 learning_steps 10
+---saving models---
+episode 22 return -272.7 average return-313.6 time_steps 22000 learning_steps 10
+episode 23 return -354.9 average return-315.4 time_steps 23000 learning_steps 11
+episode 24 return -288.9 average return-314.3 time_steps 24000 learning_steps 11
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt

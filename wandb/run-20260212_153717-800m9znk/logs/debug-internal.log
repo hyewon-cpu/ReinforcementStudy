@@ -1,0 +1,413 @@
+2026-02-12 15:37:17,477 INFO    StreamThr :186924 [internal.py:wandb_internal():86] W&B internal server running at pid: 186924, started at: 2026-02-12 15:37:17.476686
+2026-02-12 15:37:17,479 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status
+2026-02-12 15:37:17,480 INFO    WriterThread:186924 [datastore.py:open_for_write():85] open: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/run-800m9znk.wandb
+2026-02-12 15:37:17,481 DEBUG   SenderThread:186924 [sender.py:send():379] send: header
+2026-02-12 15:37:17,481 DEBUG   SenderThread:186924 [sender.py:send():379] send: run
+2026-02-12 15:37:18,987 INFO    SenderThread:186924 [dir_watcher.py:__init__():211] watching files in: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files
+2026-02-12 15:37:18,987 INFO    SenderThread:186924 [sender.py:_start_run_threads():1121] run started: 800m9znk with start time 1770878237.476983
+2026-02-12 15:37:18,993 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: check_version
+2026-02-12 15:37:18,994 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: check_version
+2026-02-12 15:37:20,445 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: run_start
+2026-02-12 15:37:20,473 DEBUG   HandlerThread:186924 [system_info.py:__init__():32] System info init
+2026-02-12 15:37:20,473 DEBUG   HandlerThread:186924 [system_info.py:__init__():47] System info init done
+2026-02-12 15:37:20,473 INFO    HandlerThread:186924 [system_monitor.py:start():181] Starting system monitor
+2026-02-12 15:37:20,473 INFO    SystemMonitor:186924 [system_monitor.py:_start():145] Starting system asset monitoring threads
+2026-02-12 15:37:20,474 INFO    HandlerThread:186924 [system_monitor.py:probe():201] Collecting system info
+2026-02-12 15:37:20,474 INFO    SystemMonitor:186924 [interfaces.py:start():190] Started cpu monitoring
+2026-02-12 15:37:20,475 INFO    SystemMonitor:186924 [interfaces.py:start():190] Started disk monitoring
+2026-02-12 15:37:20,475 INFO    SystemMonitor:186924 [interfaces.py:start():190] Started gpu monitoring
+2026-02-12 15:37:20,475 INFO    SystemMonitor:186924 [interfaces.py:start():190] Started memory monitoring
+2026-02-12 15:37:20,476 INFO    SystemMonitor:186924 [interfaces.py:start():190] Started network monitoring
+2026-02-12 15:37:20,483 DEBUG   HandlerThread:186924 [system_info.py:probe():196] Probing system
+2026-02-12 15:37:20,483 DEBUG   HandlerThread:186924 [gitlib.py:_init_repo():53] git repository is invalid
+2026-02-12 15:37:20,483 DEBUG   HandlerThread:186924 [system_info.py:probe():244] Probing system done
+2026-02-12 15:37:20,483 DEBUG   HandlerThread:186924 [system_monitor.py:probe():210] {'os': 'Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31', 'python': '3.10.14', 'heartbeatAt': '2026-02-12T06:37:20.483431', 'startedAt': '2026-02-12T06:37:17.472408', 'docker': None, 'cuda': None, 'args': (), 'state': 'running', 'program': '/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py', 'codePathLocal': 'HumanoidStandup/humanoid_ppo.py', 'codePath': 'HumanoidStandup/humanoid_ppo.py', 'host': 'DESKTOP-7L3D35J', 'username': 'hyewon', 'executable': '/home/hyewon/.pyenv/versions/3.10.14/bin/python', 'cpu_count': 16, 'cpu_count_logical': 32, 'cpu_freq': {'current': 2419.1999999999985, 'min': 0.0, 'max': 0.0}, 'cpu_freq_per_core': [{'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}], 'disk': {'/': {'total': 1006.853931427002, 'used': 52.63140869140625}}, 'gpu': 'NVIDIA GeForce RTX 4070 Laptop GPU', 'gpu_count': 1, 'gpu_devices': [{'name': 'NVIDIA GeForce RTX 4070 Laptop GPU', 'memory_total': 8585740288}], 'memory': {'total': 15.468860626220703}}
+2026-02-12 15:37:20,483 INFO    HandlerThread:186924 [system_monitor.py:probe():211] Finished collecting system info
+2026-02-12 15:37:20,483 INFO    HandlerThread:186924 [system_monitor.py:probe():214] Publishing system info
+2026-02-12 15:37:20,483 DEBUG   HandlerThread:186924 [system_info.py:_save_pip():52] Saving list of pip packages installed into the current environment
+2026-02-12 15:37:20,484 DEBUG   HandlerThread:186924 [system_info.py:_save_pip():68] Saving pip packages done
+2026-02-12 15:37:20,484 INFO    HandlerThread:186924 [system_monitor.py:probe():216] Finished publishing system info
+2026-02-12 15:37:20,486 DEBUG   SenderThread:186924 [sender.py:send():379] send: files
+2026-02-12 15:37:20,486 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-metadata.json with policy now
+2026-02-12 15:37:20,489 DEBUG   SenderThread:186924 [sender.py:send():379] send: telemetry
+2026-02-12 15:37:20,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:37:20,491 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:37:20,531 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:37:21,000 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/requirements.txt
+2026-02-12 15:37:21,000 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-metadata.json
+2026-02-12 15:37:21,865 INFO    wandb-upload_0:186924 [upload_job.py:push():131] Uploaded file /tmp/tmpfn0jswemwandb/sllhup3l-wandb-metadata.json
+2026-02-12 15:37:23,349 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:28,351 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:30,416 INFO    HandlerThread:186924 [handler.py:handle_tbrecord():738] handling tbrecord: tbrecord {
+  log_dir: "/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/sbyglp1y/PPO_8"
+  save: true
+}
+control {
+  relay_id: "be8ba8316e0a4ab5947661c9aff58d50"
+}
+_info {
+  stream_id: "800m9znk"
+}
+
+2026-02-12 15:37:30,416 DEBUG   SenderThread:186924 [sender.py:send():379] send: telemetry
+2026-02-12 15:37:30,416 DEBUG   HandlerThread:186924 [config_util.py:dict_from_config_file():104] no default config file found in config-defaults.yaml
+2026-02-12 15:37:30,466 DEBUG   SenderThread:186924 [sender.py:send():379] send: tbrecord
+2026-02-12 15:37:30,467 DEBUG   SenderThread:186924 [sender.py:send():379] send: config
+2026-02-12 15:37:30,468 DEBUG   SenderThread:186924 [sender.py:send():379] send: files
+2026-02-12 15:37:30,468 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0 with policy live
+2026-02-12 15:37:30,997 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:37:30,997 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:31,452 INFO    wandb-upload_0:186924 [upload_job.py:push():131] Uploaded file /tmp/tmpfn0jswemwandb/1ny74zh4-events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:37:32,997 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:33,448 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:34,998 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:35,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:37:35,491 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:37:35,493 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:37:37,001 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:38,542 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:39,001 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:41,002 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:43,003 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:43,637 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:45,004 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:46,004 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:37:47,005 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:48,739 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:49,005 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:50,005 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/config.yaml
+2026-02-12 15:37:50,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:37:50,490 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:37:50,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:37:51,006 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:53,006 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:54,056 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:37:55,007 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:57,008 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:59,008 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:37:59,146 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:01,010 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:03,010 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:03,643 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:38:03,643 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:38:03,644 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:38:04,011 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:38:04,011 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:38:04,146 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:05,011 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:05,489 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:38:05,490 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:38:05,491 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:38:07,012 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:09,014 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:09,150 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:11,015 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:13,015 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:14,252 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:15,017 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:17,017 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:19,018 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:19,263 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:20,476 DEBUG   SystemMonitor:186924 [system_monitor.py:_start():159] Starting system metrics aggregation loop
+2026-02-12 15:38:20,477 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:38:20,489 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:38:20,490 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:38:20,491 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:38:21,019 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:21,559 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:38:21,559 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:38:21,559 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:38:22,020 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:38:22,020 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:38:23,020 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:24,265 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:25,022 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:27,023 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:29,024 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:29,278 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:31,024 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:33,025 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:34,375 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:35,026 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:35,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:38:35,490 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:38:35,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:38:37,027 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:39,028 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:39,471 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:39,587 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:38:39,587 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:38:39,588 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:38:40,029 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:38:40,029 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:38:40,571 INFO    wandb-upload_0:186924 [upload_job.py:push():131] Uploaded file /tmp/tmpfn0jswemwandb/6vdgfulq-events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:38:41,029 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:43,030 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:44,476 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:45,030 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:47,031 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:49,033 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:49,493 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:50,478 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:38:50,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:38:50,491 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:38:50,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:38:51,033 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:53,033 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:54,596 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:38:55,034 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:57,035 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:57,618 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:38:57,619 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:38:57,619 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:38:58,036 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:38:58,036 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:38:59,036 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:38:59,694 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:01,037 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:03,037 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:04,791 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:05,038 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:05,490 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:39:05,491 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:39:05,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:39:07,039 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:09,039 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:09,890 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:11,040 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:13,040 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:14,643 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:39:14,643 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:39:14,644 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:39:14,989 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:15,041 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:39:15,041 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:15,041 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:39:17,042 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:19,043 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:19,998 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:20,478 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:39:20,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:39:20,492 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:39:20,493 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:39:21,043 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:23,044 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:25,002 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:25,045 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:27,046 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:29,047 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:30,103 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:31,048 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:32,671 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:39:32,672 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:39:32,672 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:39:33,048 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:39:33,049 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:33,050 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:39:35,049 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:35,203 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:35,491 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:39:35,491 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:39:35,493 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:39:37,050 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:39,051 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:40,303 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:41,052 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:43,053 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:45,054 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:45,399 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:47,055 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:49,056 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:49,698 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:39:49,698 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:39:49,699 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:39:50,056 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:39:50,057 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:39:50,479 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:39:50,479 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:50,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:39:50,492 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:39:50,494 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:39:50,622 INFO    wandb-upload_0:186924 [upload_job.py:push():131] Uploaded file /tmp/tmpfn0jswemwandb/og0bq5po-events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:39:51,057 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:53,058 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:55,058 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:55,501 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:39:57,060 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:39:59,060 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:00,602 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:01,061 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:03,062 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:05,062 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:05,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:40:05,492 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:40:05,494 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:40:05,822 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:06,724 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:40:06,724 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:40:06,724 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:40:07,063 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:40:07,063 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:07,063 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:40:09,064 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:10,908 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:11,064 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:13,065 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:15,066 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:15,910 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:17,067 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:19,068 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:20,480 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:40:20,492 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-12 15:40:20,492 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: stop_status
+2026-02-12 15:40:20,494 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:40:21,010 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:21,069 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:23,070 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:23,751 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:40:23,751 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:40:23,751 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:40:24,070 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:40:24,070 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:40:24,796 DEBUG   SenderThread:186924 [sender.py:send():379] send: exit
+2026-02-12 15:40:24,797 INFO    SenderThread:186924 [sender.py:send_exit():584] handling exit code: 255
+2026-02-12 15:40:24,797 INFO    SenderThread:186924 [sender.py:send_exit():586] handling runtime: 184
+2026-02-12 15:40:24,797 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:40:24,798 INFO    SenderThread:186924 [sender.py:send_exit():592] send defer
+2026-02-12 15:40:24,803 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:24,803 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 0
+2026-02-12 15:40:24,803 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:24,803 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 0
+2026-02-12 15:40:24,803 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 1
+2026-02-12 15:40:24,803 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:24,803 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 1
+2026-02-12 15:40:24,804 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:24,804 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 1
+2026-02-12 15:40:24,804 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 2
+2026-02-12 15:40:24,804 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:24,804 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 2
+2026-02-12 15:40:24,804 INFO    HandlerThread:186924 [system_monitor.py:finish():190] Stopping system monitor
+2026-02-12 15:40:24,807 DEBUG   SystemMonitor:186924 [system_monitor.py:_start():166] Finished system metrics aggregation loop
+2026-02-12 15:40:24,808 DEBUG   SystemMonitor:186924 [system_monitor.py:_start():170] Publishing last batch of metrics
+2026-02-12 15:40:24,813 INFO    HandlerThread:186924 [interfaces.py:finish():202] Joined cpu monitor
+2026-02-12 15:40:24,818 INFO    HandlerThread:186924 [interfaces.py:finish():202] Joined disk monitor
+2026-02-12 15:40:24,952 INFO    HandlerThread:186924 [interfaces.py:finish():202] Joined gpu monitor
+2026-02-12 15:40:24,952 INFO    HandlerThread:186924 [interfaces.py:finish():202] Joined memory monitor
+2026-02-12 15:40:24,953 INFO    HandlerThread:186924 [interfaces.py:finish():202] Joined network monitor
+2026-02-12 15:40:24,953 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:24,953 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 2
+2026-02-12 15:40:24,953 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 3
+2026-02-12 15:40:24,953 DEBUG   SenderThread:186924 [sender.py:send():379] send: stats
+2026-02-12 15:40:24,953 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:24,954 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 3
+2026-02-12 15:40:24,954 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:24,954 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 3
+2026-02-12 15:40:24,954 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 4
+2026-02-12 15:40:24,954 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:24,954 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 4
+2026-02-12 15:40:25,070 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:25,071 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:40:27,071 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:31,752 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: poll_exit
+2026-02-12 15:40:31,752 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:31,752 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: keepalive
+2026-02-12 15:40:31,754 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:31,754 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 4
+2026-02-12 15:40:31,754 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 5
+2026-02-12 15:40:31,754 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: poll_exit
+2026-02-12 15:40:31,754 DEBUG   SenderThread:186924 [sender.py:send():379] send: history
+2026-02-12 15:40:31,754 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: summary_record
+2026-02-12 15:40:31,755 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:31,755 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 5
+2026-02-12 15:40:31,755 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:40:31,755 DEBUG   SenderThread:186924 [sender.py:send():379] send: summary
+2026-02-12 15:40:31,756 INFO    SenderThread:186924 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-12 15:40:31,756 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:31,756 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 5
+2026-02-12 15:40:31,756 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 6
+2026-02-12 15:40:31,756 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:31,756 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 6
+2026-02-12 15:40:31,756 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:31,756 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 6
+2026-02-12 15:40:31,757 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 7
+2026-02-12 15:40:31,757 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: status_report
+2026-02-12 15:40:31,757 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:31,757 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 7
+2026-02-12 15:40:31,757 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:31,757 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 7
+2026-02-12 15:40:32,073 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:40:33,023 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 8
+2026-02-12 15:40:33,023 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:33,023 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 8
+2026-02-12 15:40:33,024 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:33,024 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 8
+2026-02-12 15:40:33,024 INFO    SenderThread:186924 [job_builder.py:build():281] Attempting to build job artifact
+2026-02-12 15:40:33,024 INFO    SenderThread:186924 [job_builder.py:_get_source_type():404] no source found
+2026-02-12 15:40:33,024 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 9
+2026-02-12 15:40:33,024 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:33,025 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 9
+2026-02-12 15:40:33,025 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:33,025 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 9
+2026-02-12 15:40:33,025 INFO    SenderThread:186924 [dir_watcher.py:finish():358] shutting down directory watcher
+2026-02-12 15:40:33,073 INFO    Thread-12 :186924 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:33,073 INFO    SenderThread:186924 [dir_watcher.py:finish():388] scan: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files
+2026-02-12 15:40:33,074 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-metadata.json wandb-metadata.json
+2026-02-12 15:40:33,074 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json wandb-summary.json
+2026-02-12 15:40:33,074 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/requirements.txt requirements.txt
+2026-02-12 15:40:33,074 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/config.yaml config.yaml
+2026-02-12 15:40:33,074 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0 events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:40:33,077 INFO    SenderThread:186924 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log output.log
+2026-02-12 15:40:33,077 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 10
+2026-02-12 15:40:33,077 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:33,078 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 10
+2026-02-12 15:40:33,078 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:33,079 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 10
+2026-02-12 15:40:33,079 INFO    SenderThread:186924 [file_pusher.py:finish():175] shutting down file pusher
+2026-02-12 15:40:33,559 INFO    wandb-upload_0:186924 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/requirements.txt
+2026-02-12 15:40:33,631 INFO    wandb-upload_1:186924 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/wandb-summary.json
+2026-02-12 15:40:33,733 INFO    wandb-upload_2:186924 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/config.yaml
+2026-02-12 15:40:33,736 INFO    wandb-upload_4:186924 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/files/output.log
+2026-02-12 15:40:33,804 INFO    wandb-upload_3:186924 [upload_job.py:push():131] Uploaded file /tmp/tmpfn0jswemwandb/9609a8ge-events.out.tfevents.1770878250.DESKTOP-7L3D35J.186839.0
+2026-02-12 15:40:34,004 INFO    Thread-11 (_thread_body):186924 [sender.py:transition_state():612] send defer: 11
+2026-02-12 15:40:34,005 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:34,005 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 11
+2026-02-12 15:40:34,005 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:34,005 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 11
+2026-02-12 15:40:34,005 INFO    SenderThread:186924 [file_pusher.py:join():181] waiting for file pusher
+2026-02-12 15:40:34,005 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 12
+2026-02-12 15:40:34,005 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:34,005 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 12
+2026-02-12 15:40:34,005 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:34,005 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 12
+2026-02-12 15:40:34,005 INFO    SenderThread:186924 [file_stream.py:finish():594] file stream finish called
+2026-02-12 15:40:34,959 INFO    SenderThread:186924 [file_stream.py:finish():598] file stream finish is done
+2026-02-12 15:40:34,959 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 13
+2026-02-12 15:40:34,959 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:34,959 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 13
+2026-02-12 15:40:34,960 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:34,960 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 13
+2026-02-12 15:40:34,960 INFO    SenderThread:186924 [sender.py:transition_state():612] send defer: 14
+2026-02-12 15:40:34,960 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: defer
+2026-02-12 15:40:34,960 INFO    HandlerThread:186924 [handler.py:handle_request_defer():170] handle defer: 14
+2026-02-12 15:40:34,961 DEBUG   SenderThread:186924 [sender.py:send():379] send: final
+2026-02-12 15:40:34,961 DEBUG   SenderThread:186924 [sender.py:send():379] send: footer
+2026-02-12 15:40:34,961 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: defer
+2026-02-12 15:40:34,961 INFO    SenderThread:186924 [sender.py:send_request_defer():608] handle sender defer: 14
+2026-02-12 15:40:34,962 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: poll_exit
+2026-02-12 15:40:34,962 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: server_info
+2026-02-12 15:40:34,962 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: get_summary
+2026-02-12 15:40:34,964 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: sampled_history
+2026-02-12 15:40:34,964 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: poll_exit
+2026-02-12 15:40:34,965 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: server_info
+2026-02-12 15:40:34,967 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-12 15:40:34,968 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: job_info
+2026-02-12 15:40:35,177 DEBUG   SenderThread:186924 [sender.py:send_request():406] send_request: job_info
+2026-02-12 15:40:35,178 INFO    MainThread:186924 [wandb_run.py:_footer_history_summary_info():3557] rendering history
+2026-02-12 15:40:35,179 INFO    MainThread:186924 [wandb_run.py:_footer_history_summary_info():3589] rendering summary
+2026-02-12 15:40:35,179 INFO    MainThread:186924 [wandb_run.py:_footer_sync_info():3516] logging synced files
+2026-02-12 15:40:35,179 DEBUG   HandlerThread:186924 [handler.py:handle_request():144] handle_request: shutdown
+2026-02-12 15:40:35,179 INFO    HandlerThread:186924 [handler.py:finish():840] shutting down handler
+2026-02-12 15:40:35,968 INFO    WriterThread:186924 [datastore.py:close():294] close: /home/hyewon/RL/wandb/run-20260212_153717-800m9znk/run-800m9znk.wandb
+2026-02-12 15:40:36,178 INFO    SenderThread:186924 [sender.py:finish():1531] shutting down sender
+2026-02-12 15:40:36,178 INFO    SenderThread:186924 [file_pusher.py:finish():175] shutting down file pusher
+2026-02-12 15:40:36,178 INFO    SenderThread:186924 [file_pusher.py:join():181] waiting for file pusher

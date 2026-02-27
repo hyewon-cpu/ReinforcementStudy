@@ -1,0 +1,63 @@
+Using cuda device
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/4upahxsr/PPO_1
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py:418: UserWarning: Training and eval env are not of the same type<stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7e81e8f4a260> != <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at 0x7e81e8f49270>
+  warnings.warn("Training and eval env are not of the same type" f"{self.training_env} != {self.eval_env}")
+[2KTraceback (most recent call last):━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]s[0m ]
+[2K  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 105, in <module>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    main()
+[2K  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 92, in main━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    model.learn(total_timesteps=3000000, log_interval = 4,  callback = [WandbCallback(), eval_callback], progress_bar = True)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 224, in collect_rollouts━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    if not callback.on_step():
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    continue_training = callback.on_step() and continue_training
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    continue_training = callback.on_step() and continue_training
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 453, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    sync_envs_normalization(self.training_env, self.eval_env)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/__init__.py", line 73, in sync_envs_normalization━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+    assert isinstance(eval_env_tmp, VecNormalize), (
+[2KAssertionError: Error while synchronizing normalization stats: expected the eval env to be a VecNormalize but got <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at ━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+0x7e81e8f49270> instead. This is probably due to the training env not being wrapped the same way as the evaluation env. Training env type: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize
+object at 0x7e81e8f4a260>.
+[2KTraceback (most recent call last):m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 105, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 92, in main
+    model.learn(total_timesteps=3000000, log_interval = 4,  callback = [WandbCallback(), eval_callback], progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 453, in _on_step
+    sync_envs_normalization(self.training_env, self.eval_env)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/__init__.py", line 73, in sync_envs_normalization
+    assert isinstance(eval_env_tmp, VecNormalize), (
+AssertionError: Error while synchronizing normalization stats: expected the eval env to be a VecNormalize but got <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at
+0x7e81e8f49270> instead. This is probably due to the training env not being wrapped the same way as the evaluation env. Training env type: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize
+object at 0x7e81e8f4a260>.
+[35m   2%[0m [38;2;249;38;114m━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m49,744/3,000,000 [0m [ [33m0:00:49[0m < [36m1:05:23[0m , [31m752 it/s[0m ]

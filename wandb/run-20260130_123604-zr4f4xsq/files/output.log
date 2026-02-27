@@ -1,0 +1,10 @@
+---saving models---
+episode 1 return -892.9 average return-892.9 time_steps 1000 learning_steps 0
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    }, step = i)
+NameError: name 'i' is not defined
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    }, step = i)
+NameError: name 'i' is not defined

@@ -1,0 +1,1523 @@
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/sbyglp1y/PPO_9
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.99e+05   |
+| time/                   |            |
+|    fps                  | 3805       |
+|    iterations           | 4          |
+|    time_elapsed         | 17         |
+|    total_timesteps      | 65536      |
+| train/                  |            |
+|    approx_kl            | 0.21193656 |
+|    clip_fraction        | 0.762      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.37      |
+|    explained_variance   | 0.99       |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0517    |
+|    n_updates            | 6140       |
+|    policy_gradient_loss | -0.0353    |
+|    std                  | 0.43       |
+|    value_loss           | 0.0072     |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.9e+05    |
+| time/                   |            |
+|    fps                  | 3764       |
+|    iterations           | 8          |
+|    time_elapsed         | 34         |
+|    total_timesteps      | 131072     |
+| train/                  |            |
+|    approx_kl            | 0.19607146 |
+|    clip_fraction        | 0.767      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.24      |
+|    explained_variance   | 0.994      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0475    |
+|    n_updates            | 6180       |
+|    policy_gradient_loss | -0.0317    |
+|    std                  | 0.426      |
+|    value_loss           | 0.00616    |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.93e+05   |
+| time/                   |            |
+|    fps                  | 3655       |
+|    iterations           | 12         |
+|    time_elapsed         | 53         |
+|    total_timesteps      | 196608     |
+| train/                  |            |
+|    approx_kl            | 0.26407978 |
+|    clip_fraction        | 0.763      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.15      |
+|    explained_variance   | 0.991      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0502    |
+|    n_updates            | 6220       |
+|    policy_gradient_loss | -0.0339    |
+|    std                  | 0.424      |
+|    value_loss           | 0.00684    |
+----------------------------------------
+
+
+
+
+
+
+
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 2e+03      |
+|    ep_rew_mean          | 4.94e+05   |
+| time/                   |            |
+|    fps                  | 3703       |
+|    iterations           | 16         |
+|    time_elapsed         | 70         |
+|    total_timesteps      | 262144     |
+| train/                  |            |
+|    approx_kl            | 0.21765628 |
+|    clip_fraction        | 0.772      |
+|    clip_range           | 0.1        |
+|    entropy_loss         | -9.04      |
+|    explained_variance   | 0.995      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.0528    |
+|    n_updates            | 6260       |
+|    policy_gradient_loss | -0.0359    |
+|    std                  | 0.421      |
+|    value_loss           | 0.00503    |
+----------------------------------------
+
+
+
+
+
+
+
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 2e+03     |
+|    ep_rew_mean          | 5.01e+05  |
+| time/                   |           |
+|    fps                  | 3756      |
+|    iterations           | 20        |
+|    time_elapsed         | 87        |
+|    total_timesteps      | 327680    |
+| train/                  |           |
+|    approx_kl            | 0.1784654 |
+|    clip_fraction        | 0.759     |
+|    clip_range           | 0.1       |
+|    entropy_loss         | -8.95     |
+|    explained_variance   | 0.993     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.0454   |
+|    n_updates            | 6300      |
+|    policy_gradient_loss | -0.0301   |
+|    std                  | 0.419     |
+|    value_loss           | 0.00621   |
+---------------------------------------
+[35m   3%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m336,608/10,000,000 [39m [ [33m0:01:30[39m < [36m0:41:19[39m , [31m3,899 it/s[39m ]
+[35m   3%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m343,840/10,000,000 [39m [ [33m0:01:31[39m < [36m0:41:43[39m , [31m3,859 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m351,968/10,000,000 [39m [ [33m0:01:34[39m < [36m0:41:24[39m , [31m3,885 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m360,448/10,000,000 [39m [ [33m0:01:36[39m < [36m0:41:22[39m , [31m3,884 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m368,672/10,000,000 [39m [ [33m0:01:38[39m < [36m0:40:57[39m , [31m3,921 it/s[39m ]
+[35m   4%[39m [38m━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m376,512/10,000,000 [39m [ [33m0:01:40[39m < [36m0:40:47[39m , [31m3,934 it/s[39m ]
+[35m   4%[39m [38m━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m384,736/10,000,000 [39m [ [33m0:01:42[39m < [36m0:40:21[39m , [31m3,973 it/s[39m ]
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    clip_range           | 0.1        |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003   |||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003    ||
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003   | |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+|    learning_rate        | 0.0003     |
+[1m[[22mA
+[1m[[22mA
+[Video] saved at timesteps=5000000, steps : 2000
+[Video] saved at timesteps=5000000, steps : 2000
+[Video] saved at timesteps=5000000, steps : 2000
+[Video] saved at timesteps=5000000, steps : 2000
+[Video] saved at timesteps=5000000, steps : 2000
+[Video] saved at timesteps=5000000, steps : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003   | |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003   |||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003     |s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+|    learning_rate        | 0.0003    ||s : 2000
+[1m[[22mA
+[1m[[22mA
+[1m[[22mA
+[1m[[22mA
+[1m[[22mA

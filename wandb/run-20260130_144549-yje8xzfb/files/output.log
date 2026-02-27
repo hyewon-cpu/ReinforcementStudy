@@ -1,0 +1,87 @@
+---saving models---
+episode 1 return -306.2 average return-306.2 best return-306.2 time_steps 1000 learning_steps 0
+---saving models---
+episode 2 return -119.4 average return-212.8 best return-212.8 time_steps 2000 learning_steps 0
+episode 3 return -357.4 average return-261.0 best return-212.8 time_steps 3000 learning_steps 1
+episode 4 return -374.0 average return-289.2 best return-212.8 time_steps 4000 learning_steps 1
+episode 5 return -288.3 average return-289.0 best return-212.8 time_steps 5000 learning_steps 2
+episode 6 return -230.4 average return-279.3 best return-212.8 time_steps 6000 learning_steps 2
+episode 7 return -238.8 average return-273.5 best return-212.8 time_steps 7000 learning_steps 3
+episode 8 return -347.0 average return-282.7 best return-212.8 time_steps 8000 learning_steps 3
+episode 9 return -259.2 average return-280.1 best return-212.8 time_steps 9000 learning_steps 4
+episode 10 return -301.7 average return-282.2 best return-212.8 time_steps 10000 learning_steps 4
+episode 11 return -219.8 average return-276.6 best return-212.8 time_steps 11000 learning_steps 5
+episode 12 return -204.2 average return-270.5 best return-212.8 time_steps 12000 learning_steps 5
+episode 13 return -262.8 average return-269.9 best return-212.8 time_steps 13000 learning_steps 6
+episode 14 return -336.7 average return-274.7 best return-212.8 time_steps 14000 learning_steps 6
+episode 15 return -277.1 average return-274.9 best return-212.8 time_steps 15000 learning_steps 7
+episode 16 return -215.3 average return-271.1 best return-212.8 time_steps 16000 learning_steps 7
+episode 17 return -330.5 average return-274.6 best return-212.8 time_steps 17000 learning_steps 8
+episode 18 return -307.2 average return-276.4 best return-212.8 time_steps 18000 learning_steps 8
+episode 19 return -363.4 average return-281.0 best return-212.8 time_steps 19000 learning_steps 9
+episode 20 return -300.2 average return-282.0 best return-212.8 time_steps 20000 learning_steps 9
+episode 21 return -353.2 average return-285.4 best return-212.8 time_steps 21000 learning_steps 10
+episode 22 return -281.2 average return-285.2 best return-212.8 time_steps 22000 learning_steps 10
+episode 23 return -164.7 average return-279.9 best return-212.8 time_steps 23000 learning_steps 11
+episode 24 return -262.1 average return-279.2 best return-212.8 time_steps 24000 learning_steps 11
+episode 25 return -183.0 average return-275.3 best return-212.8 time_steps 25000 learning_steps 12
+episode 26 return -224.7 average return-273.4 best return-212.8 time_steps 26000 learning_steps 12
+episode 27 return -289.4 average return-274.0 best return-212.8 time_steps 27000 learning_steps 13
+episode 28 return -93.4 average return-267.5 best return-212.8 time_steps 28000 learning_steps 13
+episode 29 return -316.1 average return-269.2 best return-212.8 time_steps 29000 learning_steps 14
+episode 30 return -300.3 average return-270.2 best return-212.8 time_steps 30000 learning_steps 14
+episode 31 return -269.5 average return-270.2 best return-212.8 time_steps 31000 learning_steps 15
+episode 32 return -120.1 average return-265.5 best return-212.8 time_steps 32000 learning_steps 15
+episode 33 return -271.2 average return-265.7 best return-212.8 time_steps 33000 learning_steps 16
+episode 34 return -244.9 average return-265.1 best return-212.8 time_steps 34000 learning_steps 16
+episode 35 return -290.6 average return-265.8 best return-212.8 time_steps 35000 learning_steps 17
+episode 36 return -293.2 average return-266.6 best return-212.8 time_steps 36000 learning_steps 17
+episode 37 return -217.5 average return-265.3 best return-212.8 time_steps 37000 learning_steps 18
+episode 38 return -187.5 average return-263.2 best return-212.8 time_steps 38000 learning_steps 18
+episode 39 return -51.9 average return-257.8 best return-212.8 time_steps 39000 learning_steps 19
+episode 40 return -277.1 average return-258.3 best return-212.8 time_steps 40000 learning_steps 19
+episode 41 return -248.1 average return-258.0 best return-212.8 time_steps 41000 learning_steps 20
+episode 42 return -288.7 average return-258.8 best return-212.8 time_steps 42000 learning_steps 20
+episode 43 return -302.0 average return-259.8 best return-212.8 time_steps 43000 learning_steps 20
+episode 44 return -261.6 average return-259.8 best return-212.8 time_steps 44000 learning_steps 21
+episode 45 return -279.7 average return-260.2 best return-212.8 time_steps 45000 learning_steps 21
+episode 46 return -362.6 average return-262.5 best return-212.8 time_steps 46000 learning_steps 22
+episode 47 return -223.7 average return-261.6 best return-212.8 time_steps 47000 learning_steps 22
+episode 48 return -191.1 average return-260.2 best return-212.8 time_steps 48000 learning_steps 23
+episode 49 return -210.9 average return-259.2 best return-212.8 time_steps 49000 learning_steps 23
+episode 50 return -243.2 average return-258.9 best return-212.8 time_steps 50000 learning_steps 24
+episode 51 return -308.2 average return-259.8 best return-212.8 time_steps 51000 learning_steps 24
+episode 52 return -250.2 average return-259.6 best return-212.8 time_steps 52000 learning_steps 25
+episode 53 return -314.2 average return-260.7 best return-212.8 time_steps 53000 learning_steps 25
+episode 54 return -169.8 average return-259.0 best return-212.8 time_steps 54000 learning_steps 26
+episode 55 return -288.6 average return-259.5 best return-212.8 time_steps 55000 learning_steps 26
+episode 56 return -269.7 average return-259.7 best return-212.8 time_steps 56000 learning_steps 27
+episode 57 return -334.1 average return-261.0 best return-212.8 time_steps 57000 learning_steps 27
+episode 58 return -224.2 average return-260.4 best return-212.8 time_steps 58000 learning_steps 28
+episode 59 return -148.7 average return-258.5 best return-212.8 time_steps 59000 learning_steps 28
+episode 60 return -191.8 average return-257.4 best return-212.8 time_steps 60000 learning_steps 29
+episode 61 return -253.1 average return-257.3 best return-212.8 time_steps 61000 learning_steps 29
+episode 62 return -306.6 average return-258.1 best return-212.8 time_steps 62000 learning_steps 30
+episode 63 return -369.4 average return-259.9 best return-212.8 time_steps 63000 learning_steps 30
+episode 64 return -302.0 average return-260.5 best return-212.8 time_steps 64000 learning_steps 31
+episode 65 return -207.8 average return-259.7 best return-212.8 time_steps 65000 learning_steps 31
+episode 66 return -331.7 average return-260.8 best return-212.8 time_steps 66000 learning_steps 32
+episode 67 return -222.9 average return-260.2 best return-212.8 time_steps 67000 learning_steps 32
+episode 68 return -161.0 average return-258.8 best return-212.8 time_steps 68000 learning_steps 33
+episode 69 return -166.6 average return-257.4 best return-212.8 time_steps 69000 learning_steps 33
+episode 70 return -232.3 average return-257.1 best return-212.8 time_steps 70000 learning_steps 34
+episode 71 return -300.4 average return-257.7 best return-212.8 time_steps 71000 learning_steps 34
+episode 72 return -280.2 average return-258.0 best return-212.8 time_steps 72000 learning_steps 35
+episode 73 return -222.5 average return-257.5 best return-212.8 time_steps 73000 learning_steps 35
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt

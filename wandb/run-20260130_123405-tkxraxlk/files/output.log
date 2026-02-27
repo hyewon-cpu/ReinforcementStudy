@@ -1,0 +1,9 @@
+---saving models---
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 254, in <module>
+    print('episode' ,i , 'return %.1f'%Return, 'average return%.1f'%avg_return, 'time_steps', n_steps, 'learning_steps', learn_iters)
+NameError: name 'i' is not defined
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 254, in <module>
+    print('episode' ,i , 'return %.1f'%Return, 'average return%.1f'%avg_return, 'time_steps', n_steps, 'learning_steps', learn_iters)
+NameError: name 'i' is not defined

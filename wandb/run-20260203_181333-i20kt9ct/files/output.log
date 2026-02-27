@@ -1,0 +1,22 @@
+-----saving models------
+episode 1 score -57.9 avg_score-57.9
+episode 2 score -263.5 avg_score-160.7
+episode 3 score -193.1 avg_score-171.5
+episode 4 score -285.7 avg_score-200.1
+episode 5 score -260.5 avg_score-212.2
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 274, in learn
+    actions, log_probs = self.actor.sample_normal(state, reparameterize = False) #get actions from the new policy
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 174, in sample_normal
+    log_probs = log_probs.sum(1, keepdim=True) #각 action dimension 값들 합침 ##왜 합침?
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 274, in learn
+    actions, log_probs = self.actor.sample_normal(state, reparameterize = False) #get actions from the new policy
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 174, in sample_normal
+    log_probs = log_probs.sum(1, keepdim=True) #각 action dimension 값들 합침 ##왜 합침?
+KeyboardInterrupt

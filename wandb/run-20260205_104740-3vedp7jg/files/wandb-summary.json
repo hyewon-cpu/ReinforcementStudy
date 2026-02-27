@@ -1,0 +1,1 @@
+{"train/learning_rate":0.0003,"train/critic_loss":4169.171,"_wandb":{"runtime":9889},"train/ent_coef_loss":-0.06872966,"_runtime":9889,"train/actor_loss":-9686.196,"train/ent_coef":0.7505199,"_step":1175,"time/fps":56,"rollout/ep_len_mean":1000,"global_step":588000,"rollout/ep_rew_mean":153116.36,"_timestamp":1.77026644118348e+09}

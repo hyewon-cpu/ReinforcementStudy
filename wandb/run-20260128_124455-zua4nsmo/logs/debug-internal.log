@@ -1,0 +1,11 @@
+{"time":"2026-01-28T12:44:55.47456774+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T12:44:55.786189213+09:00","level":"INFO","msg":"stream: created new stream","id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:55.786358904+09:00","level":"INFO","msg":"stream: started","id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:55.786752419+09:00","level":"INFO","msg":"writer: started","stream_id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:55.786801892+09:00","level":"INFO","msg":"handler: started","stream_id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:55.78681269+09:00","level":"INFO","msg":"sender: started","stream_id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:57.128573611+09:00","level":"INFO","msg":"stream: closing","id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:58.028008986+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-28T12:44:58.323490473+09:00","level":"INFO","msg":"handler: closed","stream_id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:58.323547838+09:00","level":"INFO","msg":"sender: closed","stream_id":"zua4nsmo"}
+{"time":"2026-01-28T12:44:58.323551375+09:00","level":"INFO","msg":"stream: closed","id":"zua4nsmo"}

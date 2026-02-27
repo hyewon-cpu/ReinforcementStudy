@@ -1,0 +1,173 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to SAC_halfcheetah_runs/t0fwneru/SAC_1
+[2K---------------------------------━━━━━[0m [32m3,830/100,…[0m [ [33m0:00:02[0m < [36m0:00:58[0m , [31m1,682 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -247     |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 1604     |
+|    time_elapsed    | 2        |
+|    total_timesteps | 4000     |
+| train/             |          |
+|    std             | 0.0498   |
+---------------------------------
+[2K---------------------------------╸[0m[38;5;237m━━━━━━━━━━━[0m [32m7,823/100,…[0m [ [33m0:00:04[0m < [36m0:00:55[0m , [31m1,697 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -221     |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 1655     |
+|    time_elapsed    | 4        |
+|    total_timesteps | 8000     |
+| train/             |          |
+|    std             | 0.0498   |
+---------------------------------
+[2K---------------------------------━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m11,991/100,0…[0m [ [33m0:00:43[0m < [36m0:27:03[0m , [31m54 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -233     |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 277      |
+|    time_elapsed    | 43       |
+|    total_timesteps | 12000    |
+| train/             |          |
+|    actor_loss      | -29      |
+|    critic_loss     | 1.42     |
+|    ent_coef        | 0.302    |
+|    ent_coef_loss   | -10.6    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 3998     |
+|    std             | 0.05     |
+---------------------------------
+[2KTraceback (most recent call last):[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/RL/HalfCheetah/HalfCheetah_SAC_stable-baseline3.py"
+, line 21, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,
+callback = WandbCallback(), progress_bar = True)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/common/off_policy_algorithm.py", line 354, in
+learn
+    self.train(batch_size=self.batch_size,
+gradient_steps=gradient_steps)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 274, in train
+    self.critic.optimizer.step()
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 526, in wrapper
+    out = func(*args, **kwargs)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 81, in _use_grad
+    ret = func(*args, **kwargs)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 248, in step
+    adam(
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 151, in maybe_fallback
+    return func(*args, **kwargs)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 970, in adam
+    func(
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 627, in _multi_tensor_adam
+    grouped_tensors =
+Optimizer._group_tensors_by_device_and_dtype(
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 555, in
+_group_tensors_by_device_and_dtype
+    return _group_tensors_by_device_and_dtype(tensorlistlist,
+with_indices)  # type: ignore[return-value, arg-type]
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+[2K  File [0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/utils/_foreach_utils.py", line 47, in
+_group_tensors_by_device_and_dtype
+    return
+torch._C._group_tensors_by_device_and_dtype(tensorlistlist,
+with_indices)
+[2KKeyboardInterrupt;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+[2KTraceback (most recent call last):[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]
+  File
+"/home/hyewon/RL/HalfCheetah/HalfCheetah_SAC_stable-baseline3.py"
+, line 21, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,
+callback = WandbCallback(), progress_bar = True)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/common/off_policy_algorithm.py", line 354, in
+learn
+    self.train(batch_size=self.batch_size,
+gradient_steps=gradient_steps)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 274, in train
+    self.critic.optimizer.step()
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 526, in wrapper
+    out = func(*args, **kwargs)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 81, in _use_grad
+    ret = func(*args, **kwargs)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 248, in step
+    adam(
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 151, in maybe_fallback
+    return func(*args, **kwargs)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 970, in adam
+    func(
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/adam.py", line 627, in _multi_tensor_adam
+    grouped_tensors =
+Optimizer._group_tensors_by_device_and_dtype(
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/optim/optimizer.py", line 555, in
+_group_tensors_by_device_and_dtype
+    return _group_tensors_by_device_and_dtype(tensorlistlist,
+with_indices)  # type: ignore[return-value, arg-type]
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/torch/utils/_foreach_utils.py", line 47, in
+_group_tensors_by_device_and_dtype
+    return
+torch._C._group_tensors_by_device_and_dtype(tensorlistlist,
+with_indices)
+KeyboardInterrupt
+[35m  15%[0m [38;2;249;38;114m━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m15,328/100,0…[0m [ [33m0:01:49[0m < [36m0:28:34[0m , [31m49 it/s[0m ]

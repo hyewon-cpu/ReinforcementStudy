@@ -1,0 +1,179 @@
+_current_progress_remaining:
+    value: 1
+_custom_logger:
+    value: "False"
+_episode_num:
+    value: 0
+_last_episode_starts:
+    value: '[ True]'
+_last_obs:
+    value: |-
+        [[ 0.09370064  0.03016957 -0.02957187 -0.0359785  -0.05093578 -0.02737715
+          -0.00722679  0.01940653 -0.04167703  0.01002988  0.02298389  0.1413171
+          -0.12232604 -0.10417992  0.02740984  0.05183656  0.02325441]]
+_last_original_obs:
+    value: None
+_logger:
+    value: <stable_baselines3.common.logger.Logger object at 0x7c61dd06c220>
+_n_updates:
+    value: 0
+_num_timesteps_at_start:
+    value: 0
+_stats_window_size:
+    value: 50
+_total_timesteps:
+    value: 1000000
+_vec_normalize_env:
+    value: None
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            d6oz3260r1gs3uabot6tjnt4mawxzyn0:
+                codePath: HalfCheetah_stable-baseline3.py
+                codePathLocal: HalfCheetah_stable-baseline3.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "53943382016"
+                email: hyewon@tonedio.io
+                executable: /home/hyewon/.pyenv/versions/3.10.14/bin/python
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-8a0efd8e-9f5f-32a3-ca7b-8c83f15efe80
+                host: DESKTOP-7L3D35J
+                memory:
+                    total: "16609554432"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31
+                program: /home/hyewon/RL/HalfCheetah_stable-baseline3.py
+                python: CPython 3.10.14
+                root: /home/hyewon/RL
+                startedAt: "2026-01-30T07:05:49.165554Z"
+                writerId: d6oz3260r1gs3uabot6tjnt4mawxzyn0
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 16
+                - 22
+                - 35
+            "4": 3.10.14
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+action_noise:
+    value: None
+action_space:
+    value: Box(-1.0, 1.0, (6,), float32)
+algo:
+    value: PPO
+batch_size:
+    value: 64
+clip_range:
+    value: 0.1
+clip_range_vf:
+    value: null
+device:
+    value: cuda
+ent_coef:
+    value: 0
+env:
+    value: <stable_baselines3.common.vec_env.dummy_vec_env.DummyVecEnv object at 0x7c6205b0df30>
+ep_info_buffer:
+    value: deque([], maxlen=50)
+ep_success_buffer:
+    value: deque([], maxlen=50)
+gae_lambda:
+    value: 0.95
+gamma:
+    value: 0.99
+learning_rate:
+    value: 2.0633e-05
+lr_schedule:
+    value: FloatSchedule(ConstantSchedule(val=2.0633e-05))
+max_grad_norm:
+    value: 0.5
+n_envs:
+    value: 1
+n_epochs:
+    value: 20
+n_steps:
+    value: 512
+normalize_advantage:
+    value: "True"
+num_timesteps:
+    value: 0
+observation_space:
+    value: Box(-inf, inf, (17,), float64)
+policy:
+    value: |-
+        ActorCriticPolicy(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (pi_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (vf_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (mlp_extractor): MlpExtractor(
+            (policy_net): Sequential(
+              (0): Linear(in_features=17, out_features=64, bias=True)
+              (1): Tanh()
+              (2): Linear(in_features=64, out_features=64, bias=True)
+              (3): Tanh()
+            )
+            (value_net): Sequential(
+              (0): Linear(in_features=17, out_features=64, bias=True)
+              (1): Tanh()
+              (2): Linear(in_features=64, out_features=64, bias=True)
+              (3): Tanh()
+            )
+          )
+          (action_net): Linear(in_features=64, out_features=6, bias=True)
+          (value_net): Linear(in_features=64, out_features=1, bias=True)
+        )
+policy_class:
+    value: <class 'stable_baselines3.common.policies.ActorCriticPolicy'>
+policy_kwargs:
+    value: '{}'
+rollout_buffer:
+    value: <stable_baselines3.common.buffers.RolloutBuffer object at 0x7c61ffa01bd0>
+rollout_buffer_class:
+    value: <class 'stable_baselines3.common.buffers.RolloutBuffer'>
+rollout_buffer_kwargs:
+    value: '{}'
+sde_sample_freq:
+    value: -1
+seed:
+    value: None
+start_time:
+    value: 1769756751942994693
+stats_window_size:
+    value: 50
+target_kl:
+    value: None
+tensorboard_log:
+    value: runs/{run.id}
+total_timesteps:
+    value: 1000000
+use_sde:
+    value: "False"
+verbose:
+    value: 1
+vf_coef:
+    value: 0.58096

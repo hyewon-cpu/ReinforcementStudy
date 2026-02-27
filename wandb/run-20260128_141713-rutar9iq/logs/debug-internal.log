@@ -1,0 +1,22 @@
+{"time":"2026-01-28T14:17:13.984893648+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T14:17:14.297665942+09:00","level":"INFO","msg":"stream: created new stream","id":"rutar9iq"}
+{"time":"2026-01-28T14:17:14.297804081+09:00","level":"INFO","msg":"stream: started","id":"rutar9iq"}
+{"time":"2026-01-28T14:17:14.297829378+09:00","level":"INFO","msg":"handler: started","stream_id":"rutar9iq"}
+{"time":"2026-01-28T14:17:14.297884262+09:00","level":"INFO","msg":"sender: started","stream_id":"rutar9iq"}
+{"time":"2026-01-28T14:17:14.297926256+09:00","level":"INFO","msg":"writer: started","stream_id":"rutar9iq"}
+{"time":"2026-01-28T14:17:25.61527864+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-28T14:17:25.615379019+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/rutar9iq/DQN_1\")","namespace":""}
+{"time":"2026-01-28T14:17:25.615668537+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/rutar9iq/DQN_1/events.out.tfevents.1769577435.DESKTOP-7L3D35J.68916.0","runPath":"runs/rutar9iq/DQN_1/events.out.tfevents.1769577435.DESKTOP-7L3D35J.68916.0"}
+{"time":"2026-01-28T14:17:25.618526514+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":147}
+{"time":"2026-01-28T14:17:25.620266025+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":456}
+{"time":"2026-01-28T14:17:25.846759609+09:00","level":"ERROR","msg":"api: HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2026-01-28T14:17:25.846871436+09:00","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404: {\"data\":{\"createRunFiles\":null},\"errors\":[{\"message\":\"run LunarLander Stable-Baseline3 DQN/rutar9iq not found during createRunFiles\",\"path\":[\"createRunFiles\"]}]}"}
+{"time":"2026-01-28T14:17:26.539601919+09:00","level":"INFO","msg":"stream: closing","id":"rutar9iq"}
+{"time":"2026-01-28T14:17:26.769245514+09:00","level":"ERROR","msg":"api: HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2026-01-28T14:17:26.76932812+09:00","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404: {\"data\":{\"createRunFiles\":null},\"errors\":[{\"message\":\"run LunarLander Stable-Baseline3 DQN/rutar9iq not found during createRunFiles\",\"path\":[\"createRunFiles\"]}]}"}
+{"time":"2026-01-28T14:17:26.769342228+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-28T14:17:26.984693991+09:00","level":"ERROR","msg":"api: HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/hyewon-wandb-tonedio/LunarLander%20Stable-Baseline3%20DQN/rutar9iq/file_stream"}
+{"time":"2026-01-28T14:17:26.984769187+09:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found url=https://api.wandb.ai/files/hyewon-wandb-tonedio/LunarLander%20Stable-Baseline3%20DQN/rutar9iq/file_stream: {\"error\":\"run LunarLander Stable-Baseline3 DQN/rutar9iq not found while streaming file\"}"}
+{"time":"2026-01-28T14:17:26.985117087+09:00","level":"INFO","msg":"handler: closed","stream_id":"rutar9iq"}
+{"time":"2026-01-28T14:17:26.985169998+09:00","level":"INFO","msg":"sender: closed","stream_id":"rutar9iq"}
+{"time":"2026-01-28T14:17:26.985174375+09:00","level":"INFO","msg":"stream: closed","id":"rutar9iq"}

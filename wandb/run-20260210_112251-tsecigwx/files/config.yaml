@@ -1,0 +1,198 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    python_version: 3.10.14
+    cli_version: 0.15.10
+    framework: torch
+    is_jupyter_run: false
+    is_kaggle_kernel: false
+    start_time: 1770690171.038971
+    t:
+      1:
+      - 1
+      - 55
+      2:
+      - 1
+      - 55
+      3:
+      - 13
+      - 22
+      - 23
+      - 35
+      4: 3.10.14
+      5: 0.15.10
+      8:
+      - 5
+algo:
+  desc: null
+  value: PPO
+policy_class:
+  desc: null
+  value: <class 'stable_baselines3.common.policies.ActorCriticPolicy'>
+device:
+  desc: null
+  value: cuda
+verbose:
+  desc: null
+  value: 1
+policy_kwargs:
+  desc: null
+  value: '{''net_arch'': {''pi'': [512, 512], ''vf'': [512, 512]}, ''activation_fn'':
+    <class ''torch.nn.modules.activation.ReLU''>}'
+num_timesteps:
+  desc: null
+  value: 0
+_total_timesteps:
+  desc: null
+  value: 10000000
+_num_timesteps_at_start:
+  desc: null
+  value: 0
+seed:
+  desc: null
+  value: None
+action_noise:
+  desc: null
+  value: None
+start_time:
+  desc: null
+  value: 1770690173401448792
+learning_rate:
+  desc: null
+  value: 0.0003
+tensorboard_log:
+  desc: null
+  value: /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/tsecigwx
+_last_obs:
+  desc: null
+  value: "[[-1.0633875  -1.3806419  -0.20114684 ...  0.          0.\n   0.       \
+    \ ]\n [-1.1294453  -1.083081   -1.185454   ...  0.          0.\n   0.        ]\n\
+    \ [-0.1683654   1.1015768   0.5235297  ...  0.          0.\n   0.        ]\n ...\n\
+    \ [ 1.3748217   0.7553314  -0.676877   ...  0.          0.\n   0.        ]\n [\
+    \ 1.3959022   0.9090931  -0.07583903 ...  0.          0.\n   0.        ]\n [-1.2991881\
+    \  -0.06695482 -1.6005764  ...  0.          0.\n   0.        ]]"
+_last_episode_starts:
+  desc: null
+  value: "[ True  True  True  True  True  True  True  True  True  True  True  True\n\
+    \  True  True  True  True  True  True  True  True  True  True  True  True\n  True\
+    \  True  True  True  True  True  True  True  True  True  True  True\n  True  True\
+    \  True  True  True  True  True  True  True  True  True  True\n  True  True  True\
+    \  True  True  True  True  True  True  True  True  True\n  True  True  True  True]"
+_last_original_obs:
+  desc: null
+  value: "[[ 9.83793761e-02  9.91904138e-01 -1.68799092e-03 ...  0.00000000e+00\n\
+    \   0.00000000e+00  0.00000000e+00]\n [ 9.79808016e-02  9.93715926e-01 -7.33509896e-03\
+    \ ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 1.03779699e-01 \
+    \ 1.00701786e+00  2.46957980e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n\
+    \ ...\n [ 1.13090874e-01  1.00490964e+00 -4.41732161e-03 ...  0.00000000e+00\n\
+    \   0.00000000e+00  0.00000000e+00]\n [ 1.13218069e-01  1.00584586e+00 -9.69082456e-04\
+    \ ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]\n [ 9.69566189e-02 \
+    \ 9.99902908e-01 -9.71671388e-03 ...  0.00000000e+00\n   0.00000000e+00  0.00000000e+00]]"
+_episode_num:
+  desc: null
+  value: 0
+use_sde:
+  desc: null
+  value: 'False'
+sde_sample_freq:
+  desc: null
+  value: -1
+_current_progress_remaining:
+  desc: null
+  value: 1.0
+_stats_window_size:
+  desc: null
+  value: 100
+ep_info_buffer:
+  desc: null
+  value: deque([], maxlen=100)
+ep_success_buffer:
+  desc: null
+  value: deque([], maxlen=100)
+_n_updates:
+  desc: null
+  value: 0
+_custom_logger:
+  desc: null
+  value: 'False'
+env:
+  desc: null
+  value: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7f355109e320>
+_vec_normalize_env:
+  desc: null
+  value: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7f355109e320>
+observation_space:
+  desc: null
+  value: Box(-inf, inf, (348,), float64)
+action_space:
+  desc: null
+  value: Box(-0.4, 0.4, (17,), float32)
+n_envs:
+  desc: null
+  value: 64
+n_steps:
+  desc: null
+  value: 4096
+gamma:
+  desc: null
+  value: 0.99
+gae_lambda:
+  desc: null
+  value: 0.95
+ent_coef:
+  desc: null
+  value: 0.03
+vf_coef:
+  desc: null
+  value: 0.5
+max_grad_norm:
+  desc: null
+  value: 0.5
+rollout_buffer_class:
+  desc: null
+  value: <class 'stable_baselines3.common.buffers.RolloutBuffer'>
+rollout_buffer_kwargs:
+  desc: null
+  value: '{}'
+batch_size:
+  desc: null
+  value: 2048
+n_epochs:
+  desc: null
+  value: 10
+clip_range:
+  desc: null
+  value: FloatSchedule(ConstantSchedule(val=0.2))
+clip_range_vf:
+  desc: null
+  value: None
+normalize_advantage:
+  desc: null
+  value: 'True'
+target_kl:
+  desc: null
+  value: None
+lr_schedule:
+  desc: null
+  value: FloatSchedule(ConstantSchedule(val=0.0003))
+rollout_buffer:
+  desc: null
+  value: <stable_baselines3.common.buffers.RolloutBuffer object at 0x7f3550fb56f0>
+policy:
+  desc: null
+  value: "ActorCriticPolicy(\n  (features_extractor): FlattenExtractor(\n    (flatten):\
+    \ Flatten(start_dim=1, end_dim=-1)\n  )\n  (pi_features_extractor): FlattenExtractor(\n\
+    \    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (vf_features_extractor):\
+    \ FlattenExtractor(\n    (flatten): Flatten(start_dim=1, end_dim=-1)\n  )\n  (mlp_extractor):\
+    \ MlpExtractor(\n    (policy_net): Sequential(\n      (0): Linear(in_features=348,\
+    \ out_features=512, bias=True)\n      (1): ReLU()\n      (2): Linear(in_features=512,\
+    \ out_features=512, bias=True)\n      (3): ReLU()\n    )\n    (value_net): Sequential(\n\
+    \      (0): Linear(in_features=348, out_features=512, bias=True)\n      (1): ReLU()\n\
+    \      (2): Linear(in_features=512, out_features=512, bias=True)\n      (3): ReLU()\n\
+    \    )\n  )\n  (action_net): Linear(in_features=512, out_features=17, bias=True)\n\
+    \  (value_net): Linear(in_features=512, out_features=1, bias=True)\n)"
+_logger:
+  desc: null
+  value: <stable_baselines3.common.logger.Logger object at 0x7f34e6f3e170>

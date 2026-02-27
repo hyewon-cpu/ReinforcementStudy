@@ -1,0 +1,116 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 43, in <module>
+    model = DQN("MlpPolicy", env, learning_rate = config["learning_rate"] , buffer_size=config["buffer_size"],  learning_starts = config["learning_starts"], batch_size = config["batch_size"],  train_freq = config["train_freq"],
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 144, in __init__
+    self._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 147, in _setup_model
+    super()._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 206, in _setup_model
+    self.policy = self.policy_class(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/policies.py", line 151, in __init__
+    self._build(lr_schedule)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/policies.py", line 169, in _build
+    self.optimizer = self.optimizer_class(  # type: ignore[call-arg]
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/optimizer.py", line 408, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_compile.py", line 47, in inner
+    import torch._dynamo
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+    from . import (
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/aot_compile.py", line 14, in <module>
+    from torch._dynamo.convert_frame import GraphRuntimeEnv
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 60, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 53, in <module>
+    from torch._dynamo.exc import ObservedException, TensorifyScalarRestartAnalysis
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 44, in <module>
+    from .utils import counters
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 69, in <module>
+    import torch.fx.experimental.symbolic_shapes
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/fx/experimental/symbolic_shapes.py", line 3, in <module>
+    import sympy
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/__init__.py", line 77, in <module>
+    from .polys import (Poly, PurePoly, poly_from_expr, parallel_poly_from_expr,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/__init__.py", line 79, in <module>
+    from .polyfuncs import (symmetrize, horner, interpolate,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/polyfuncs.py", line 10, in <module>
+    from sympy.polys.specialpolys import (
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/specialpolys.py", line 298, in <module>
+    from sympy.polys.rings import ring
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/rings.py", line 31, in <module>
+    from sympy.printing.defaults import DefaultPrinting
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/__init__.py", line 11, in <module>
+    from .pycode import pycode
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/pycode.py", line 11, in <module>
+    from .codeprinter import CodePrinter
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/codeprinter.py", line 13, in <module>
+    from sympy.functions.elementary.complexes import re
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/functions/__init__.py", line 10, in <module>
+    from sympy.functions.combinatorial.numbers import (carmichael, fibonacci, lucas, tribonacci,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/functions/combinatorial/numbers.py", line 2039, in <module>
+    class primenu(DefinedFunction):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/core/basic.py", line 218, in __init_subclass__
+    _prepare_class_assumptions(cls)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/core/assumptions.py", line 642, in _prepare_class_assumptions
+    eval_is_meth = getattr(cls, '_eval_is_%s' % k, None)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 43, in <module>
+    model = DQN("MlpPolicy", env, learning_rate = config["learning_rate"] , buffer_size=config["buffer_size"],  learning_starts = config["learning_starts"], batch_size = config["batch_size"],  train_freq = config["train_freq"],
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 144, in __init__
+    self._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 147, in _setup_model
+    super()._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 206, in _setup_model
+    self.policy = self.policy_class(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/policies.py", line 151, in __init__
+    self._build(lr_schedule)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/policies.py", line 169, in _build
+    self.optimizer = self.optimizer_class(  # type: ignore[call-arg]
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/optimizer.py", line 408, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_compile.py", line 47, in inner
+    import torch._dynamo
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+    from . import (
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/aot_compile.py", line 14, in <module>
+    from torch._dynamo.convert_frame import GraphRuntimeEnv
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 60, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 53, in <module>
+    from torch._dynamo.exc import ObservedException, TensorifyScalarRestartAnalysis
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 44, in <module>
+    from .utils import counters
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 69, in <module>
+    import torch.fx.experimental.symbolic_shapes
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/fx/experimental/symbolic_shapes.py", line 3, in <module>
+    import sympy
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/__init__.py", line 77, in <module>
+    from .polys import (Poly, PurePoly, poly_from_expr, parallel_poly_from_expr,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/__init__.py", line 79, in <module>
+    from .polyfuncs import (symmetrize, horner, interpolate,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/polyfuncs.py", line 10, in <module>
+    from sympy.polys.specialpolys import (
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/specialpolys.py", line 298, in <module>
+    from sympy.polys.rings import ring
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/polys/rings.py", line 31, in <module>
+    from sympy.printing.defaults import DefaultPrinting
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/__init__.py", line 11, in <module>
+    from .pycode import pycode
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/pycode.py", line 11, in <module>
+    from .codeprinter import CodePrinter
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/printing/codeprinter.py", line 13, in <module>
+    from sympy.functions.elementary.complexes import re
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/functions/__init__.py", line 10, in <module>
+    from sympy.functions.combinatorial.numbers import (carmichael, fibonacci, lucas, tribonacci,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/functions/combinatorial/numbers.py", line 2039, in <module>
+    class primenu(DefinedFunction):
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/core/basic.py", line 218, in __init_subclass__
+    _prepare_class_assumptions(cls)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/sympy/core/assumptions.py", line 642, in _prepare_class_assumptions
+    eval_is_meth = getattr(cls, '_eval_is_%s' % k, None)
+KeyboardInterrupt

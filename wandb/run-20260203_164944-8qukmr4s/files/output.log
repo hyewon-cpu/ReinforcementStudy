@@ -1,0 +1,11 @@
+-----saving models------
+episode 1 score -165.6 avg_score-165.6
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 395, in <module>
+    mean_returns = all_Returns/10
+TypeError: unsupported operand type(s) for /: 'list' and 'int'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 395, in <module>
+    mean_returns = all_Returns/10
+TypeError: unsupported operand type(s) for /: 'list' and 'int'

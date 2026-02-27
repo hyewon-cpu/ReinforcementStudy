@@ -1,0 +1,678 @@
+2026-02-09 16:53:28,772 INFO    StreamThr :595253 [internal.py:wandb_internal():86] W&B internal server running at pid: 595253, started at: 2026-02-09 16:53:28.771704
+2026-02-09 16:53:28,773 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status
+2026-02-09 16:53:28,775 INFO    WriterThread:595253 [datastore.py:open_for_write():85] open: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/run-6zr63obj.wandb
+2026-02-09 16:53:28,775 DEBUG   SenderThread:595253 [sender.py:send():379] send: header
+2026-02-09 16:53:28,775 DEBUG   SenderThread:595253 [sender.py:send():379] send: run
+2026-02-09 16:53:29,464 INFO    SenderThread:595253 [dir_watcher.py:__init__():211] watching files in: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files
+2026-02-09 16:53:29,464 INFO    SenderThread:595253 [sender.py:_start_run_threads():1121] run started: 6zr63obj with start time 1770623608.772101
+2026-02-09 16:53:29,467 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: check_version
+2026-02-09 16:53:29,468 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: check_version
+2026-02-09 16:53:29,606 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: run_start
+2026-02-09 16:53:29,639 DEBUG   HandlerThread:595253 [system_info.py:__init__():32] System info init
+2026-02-09 16:53:29,639 DEBUG   HandlerThread:595253 [system_info.py:__init__():47] System info init done
+2026-02-09 16:53:29,639 INFO    HandlerThread:595253 [system_monitor.py:start():181] Starting system monitor
+2026-02-09 16:53:29,639 INFO    SystemMonitor:595253 [system_monitor.py:_start():145] Starting system asset monitoring threads
+2026-02-09 16:53:29,639 INFO    HandlerThread:595253 [system_monitor.py:probe():201] Collecting system info
+2026-02-09 16:53:29,639 INFO    SystemMonitor:595253 [interfaces.py:start():190] Started cpu monitoring
+2026-02-09 16:53:29,640 INFO    SystemMonitor:595253 [interfaces.py:start():190] Started disk monitoring
+2026-02-09 16:53:29,640 INFO    SystemMonitor:595253 [interfaces.py:start():190] Started gpu monitoring
+2026-02-09 16:53:29,641 INFO    SystemMonitor:595253 [interfaces.py:start():190] Started memory monitoring
+2026-02-09 16:53:29,642 INFO    SystemMonitor:595253 [interfaces.py:start():190] Started network monitoring
+2026-02-09 16:53:29,650 DEBUG   HandlerThread:595253 [system_info.py:probe():196] Probing system
+2026-02-09 16:53:29,650 DEBUG   HandlerThread:595253 [gitlib.py:_init_repo():53] git repository is invalid
+2026-02-09 16:53:29,650 DEBUG   HandlerThread:595253 [system_info.py:probe():244] Probing system done
+2026-02-09 16:53:29,650 DEBUG   HandlerThread:595253 [system_monitor.py:probe():210] {'os': 'Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31', 'python': '3.10.14', 'heartbeatAt': '2026-02-09T07:53:29.650526', 'startedAt': '2026-02-09T07:53:28.765286', 'docker': None, 'cuda': None, 'args': (), 'state': 'running', 'program': '/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py', 'codePathLocal': 'HumanoidStandup/humanoid_ppo.py', 'codePath': 'HumanoidStandup/humanoid_ppo.py', 'host': 'DESKTOP-7L3D35J', 'username': 'hyewon', 'executable': '/home/hyewon/.pyenv/versions/3.10.14/bin/python', 'cpu_count': 16, 'cpu_count_logical': 32, 'cpu_freq': {'current': 2419.1999999999985, 'min': 0.0, 'max': 0.0}, 'cpu_freq_per_core': [{'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}, {'current': 2419.2, 'min': 0.0, 'max': 0.0}], 'disk': {'/': {'total': 1006.853931427002, 'used': 52.151092529296875}}, 'gpu': 'NVIDIA GeForce RTX 4070 Laptop GPU', 'gpu_count': 1, 'gpu_devices': [{'name': 'NVIDIA GeForce RTX 4070 Laptop GPU', 'memory_total': 8585740288}], 'memory': {'total': 15.468864440917969}}
+2026-02-09 16:53:29,650 INFO    HandlerThread:595253 [system_monitor.py:probe():211] Finished collecting system info
+2026-02-09 16:53:29,650 INFO    HandlerThread:595253 [system_monitor.py:probe():214] Publishing system info
+2026-02-09 16:53:29,650 DEBUG   HandlerThread:595253 [system_info.py:_save_pip():52] Saving list of pip packages installed into the current environment
+2026-02-09 16:53:29,651 DEBUG   HandlerThread:595253 [system_info.py:_save_pip():68] Saving pip packages done
+2026-02-09 16:53:29,651 INFO    HandlerThread:595253 [system_monitor.py:probe():216] Finished publishing system info
+2026-02-09 16:53:29,657 DEBUG   SenderThread:595253 [sender.py:send():379] send: files
+2026-02-09 16:53:29,657 INFO    SenderThread:595253 [sender.py:_save_file():1375] saving file wandb-metadata.json with policy now
+2026-02-09 16:53:29,663 DEBUG   SenderThread:595253 [sender.py:send():379] send: telemetry
+2026-02-09 16:53:29,737 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:53:29,737 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:53:29,739 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:53:30,465 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:30,465 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-metadata.json
+2026-02-09 16:53:30,465 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/requirements.txt
+2026-02-09 16:53:30,559 INFO    wandb-upload_0:595253 [upload_job.py:push():131] Uploaded file /tmp/tmpe7gxwutgwandb/1jzickqh-wandb-metadata.json
+2026-02-09 16:53:31,058 INFO    HandlerThread:595253 [handler.py:handle_tbrecord():738] handling tbrecord: tbrecord {
+  log_dir: "/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/6zr63obj/PPO_1"
+  save: true
+}
+control {
+  relay_id: "06431ddb2f6a44279b743b1658116d07"
+}
+_info {
+  stream_id: "6zr63obj"
+}
+
+2026-02-09 16:53:31,058 DEBUG   HandlerThread:595253 [config_util.py:dict_from_config_file():104] no default config file found in config-defaults.yaml
+2026-02-09 16:53:31,058 DEBUG   SenderThread:595253 [sender.py:send():379] send: telemetry
+2026-02-09 16:53:31,114 DEBUG   SenderThread:595253 [sender.py:send():379] send: tbrecord
+2026-02-09 16:53:31,115 DEBUG   SenderThread:595253 [sender.py:send():379] send: config
+2026-02-09 16:53:31,115 DEBUG   SenderThread:595253 [sender.py:send():379] send: files
+2026-02-09 16:53:31,115 INFO    SenderThread:595253 [sender.py:_save_file():1375] saving file events.out.tfevents.1770623611.DESKTOP-7L3D35J.595173.0 with policy live
+2026-02-09 16:53:31,465 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/events.out.tfevents.1770623611.DESKTOP-7L3D35J.595173.0
+2026-02-09 16:53:31,681 INFO    wandb-upload_0:595253 [upload_job.py:push():131] Uploaded file /tmp/tmpe7gxwutgwandb/rul00d9l-events.out.tfevents.1770623611.DESKTOP-7L3D35J.595173.0
+2026-02-09 16:53:32,465 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:33,466 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:33,776 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:34,466 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:36,466 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:38,467 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:38,870 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:40,468 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:42,468 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:43,970 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:44,469 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:44,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:53:44,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:53:44,706 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:53:46,470 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:48,470 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:49,063 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:50,471 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:52,471 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:54,155 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:54,472 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:56,473 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:58,473 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:53:59,254 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:53:59,661 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:53:59,661 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:53:59,662 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:54:00,474 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/config.yaml
+2026-02-09 16:54:00,474 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:02,474 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:04,475 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:04,551 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:06,476 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:08,476 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:09,643 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:10,477 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:12,478 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:14,478 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:14,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:54:14,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:54:14,662 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:54:14,917 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:16,479 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:18,480 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:19,935 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:20,480 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:22,481 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:24,482 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:25,022 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:26,483 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:28,484 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:29,642 DEBUG   SystemMonitor:595253 [system_monitor.py:_start():159] Starting system metrics aggregation loop
+2026-02-09 16:54:29,643 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:54:29,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:54:29,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:54:29,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:54:30,052 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:30,485 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:32,486 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:34,486 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:35,110 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:36,487 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:38,487 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:40,206 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:40,488 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:42,488 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:44,489 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:44,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:54:44,662 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:54:44,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:54:45,305 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:46,490 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:48,491 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:50,404 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:50,492 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:52,492 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:54,493 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:55,503 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:54:56,494 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:58,495 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:54:59,644 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:54:59,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:54:59,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:54:59,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:55:00,496 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:00,505 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:02,496 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:04,498 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:05,604 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:06,498 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:08,499 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:10,499 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:10,702 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:12,500 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:14,501 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:14,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:55:14,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:55:14,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:55:15,796 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:16,501 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:18,502 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:20,502 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:20,889 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:22,503 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:24,503 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:25,984 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:26,504 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:28,505 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:29,644 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:55:29,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:55:29,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:55:29,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:55:30,505 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:31,083 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:32,506 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:34,506 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:36,085 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:36,508 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:38,508 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:40,510 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:41,105 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:42,510 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:44,511 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:44,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:55:44,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:55:44,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:55:46,205 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:46,512 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:48,512 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:50,513 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:51,299 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:52,513 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:54,514 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:56,389 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:55:56,515 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:58,515 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:55:59,647 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:55:59,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:55:59,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:55:59,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:56:00,516 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:01,479 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:02,517 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:04,517 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:06,518 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:06,573 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:08,519 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:10,519 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:11,662 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:12,520 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:14,521 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:14,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:56:14,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:56:14,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:56:16,521 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:16,757 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:18,522 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:20,523 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:21,848 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:22,523 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:24,524 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:26,525 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:26,938 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:28,526 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:29,645 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:56:29,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:56:29,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:56:29,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:56:30,526 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:32,029 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:32,527 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:34,528 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:36,528 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:37,125 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:38,529 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:40,530 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:42,217 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:42,530 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:44,531 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:44,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:56:44,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:56:44,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:56:46,531 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:47,308 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:48,532 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:50,532 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:52,383 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:52,533 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:54,534 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:56,535 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:57,468 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:56:58,535 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:56:59,646 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:56:59,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:56:59,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:56:59,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:57:00,536 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:02,537 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:02,562 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:04,537 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:06,538 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:07,654 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:08,539 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:10,539 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:12,540 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:12,752 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:14,541 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:14,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:57:14,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:57:14,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:57:16,542 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:17,842 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:18,542 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:20,542 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:22,543 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:22,929 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:24,543 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:26,544 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:28,015 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:28,545 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:29,647 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:57:29,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:57:29,663 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:57:29,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:57:30,545 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:32,546 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:33,117 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:34,547 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:36,548 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:38,213 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:38,548 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:40,549 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:42,549 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:43,302 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:44,550 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:44,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:57:44,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:57:44,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:57:46,551 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:48,388 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:48,551 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:50,552 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:52,553 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:53,479 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:54,553 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:56,554 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:58,554 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:57:58,569 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:57:59,647 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:57:59,663 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:57:59,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:57:59,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:58:00,555 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:02,556 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:03,659 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:04,556 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:06,557 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:08,557 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:08,747 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:10,558 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:12,558 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:13,837 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:14,559 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:14,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:58:14,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:58:14,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:58:16,559 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:18,560 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:18,925 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:20,560 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:22,561 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:24,009 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:24,561 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:26,562 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:28,562 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:29,094 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:29,648 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:58:29,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:58:29,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:58:29,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:58:30,563 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:32,563 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:34,181 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:34,564 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:36,564 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:38,565 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:39,266 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:40,566 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:42,566 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:44,359 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:44,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:58:44,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:58:44,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:58:45,567 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:47,568 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:49,446 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:49,568 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:51,569 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:53,569 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:54,540 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:55,570 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:57,570 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:59,571 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:58:59,631 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:58:59,648 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:58:59,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:58:59,664 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:58:59,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:59:01,571 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:03,572 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:04,721 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:05,572 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:07,573 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:09,573 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:09,809 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:11,574 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:13,575 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:14,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:59:14,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:59:14,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:59:14,967 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:15,575 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:17,576 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:19,576 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:19,991 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:21,577 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:23,577 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:25,077 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:25,578 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:27,579 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:29,579 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:29,649 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:59:29,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:59:29,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:59:29,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:59:30,163 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:31,580 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:33,580 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:35,251 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:35,581 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:37,581 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:39,582 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:40,336 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:41,583 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:43,583 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:44,664 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:59:44,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 16:59:44,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:59:45,425 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:45,584 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:47,584 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:49,585 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:50,510 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:51,585 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:53,586 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:55,586 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:55,596 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 16:59:57,587 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:59,588 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 16:59:59,650 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 16:59:59,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 16:59:59,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 16:59:59,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:00:00,685 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:01,588 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:03,589 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:05,590 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:05,771 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:07,590 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:09,591 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:10,857 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:11,591 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:13,592 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:14,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:00:14,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:00:14,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:00:15,593 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:15,948 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:17,593 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:19,594 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:21,036 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:21,594 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:23,595 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:25,595 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:26,123 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:27,596 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:29,597 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:29,651 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 17:00:29,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:00:29,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:00:29,667 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:00:31,211 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:31,597 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:33,598 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:35,598 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:36,296 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:37,599 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:39,600 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:41,383 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:41,600 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:43,601 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:44,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:00:44,665 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:00:44,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:00:45,601 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:46,470 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:47,602 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:49,602 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:51,555 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:51,603 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:53,603 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:55,604 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:56,641 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:00:57,605 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:59,605 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:00:59,653 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 17:00:59,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:00:59,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:00:59,667 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:01:01,606 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:01,728 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:03,606 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:05,607 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:06,810 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:07,607 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:09,608 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:11,609 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:11,896 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:13,609 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:14,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:01:14,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:01:14,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:01:15,609 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:16,980 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:17,610 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:19,611 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:21,611 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:22,067 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:23,612 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:25,613 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:27,158 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:27,613 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:29,614 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:29,651 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 17:01:29,665 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:01:29,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:01:29,667 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:01:31,615 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:32,249 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:33,616 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:35,616 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:37,339 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:37,616 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:39,617 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:41,617 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:42,431 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:43,618 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:44,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:01:44,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:01:44,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:01:45,618 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:47,521 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:47,619 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:49,620 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:51,621 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:52,610 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:53,621 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:55,622 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:57,623 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:57,697 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:01:59,623 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:01:59,652 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 17:01:59,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: stop_status
+2026-02-09 17:01:59,666 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:01:59,666 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: stop_status
+2026-02-09 17:02:01,624 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:02,786 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:02:03,624 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:05,625 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:07,625 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:07,874 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:02:09,626 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:11,626 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:12,259 DEBUG   SenderThread:595253 [sender.py:send():379] send: exit
+2026-02-09 17:02:12,259 INFO    SenderThread:595253 [sender.py:send_exit():584] handling exit code: 255
+2026-02-09 17:02:12,259 INFO    SenderThread:595253 [sender.py:send_exit():586] handling runtime: 522
+2026-02-09 17:02:12,260 INFO    SenderThread:595253 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-09 17:02:12,260 INFO    SenderThread:595253 [sender.py:send_exit():592] send defer
+2026-02-09 17:02:12,260 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:12,260 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 0
+2026-02-09 17:02:12,260 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:12,260 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 0
+2026-02-09 17:02:12,260 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 1
+2026-02-09 17:02:12,260 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:12,260 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 1
+2026-02-09 17:02:12,261 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:12,261 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 1
+2026-02-09 17:02:12,261 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 2
+2026-02-09 17:02:12,261 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:12,261 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 2
+2026-02-09 17:02:12,261 INFO    HandlerThread:595253 [system_monitor.py:finish():190] Stopping system monitor
+2026-02-09 17:02:12,261 DEBUG   SystemMonitor:595253 [system_monitor.py:_start():166] Finished system metrics aggregation loop
+2026-02-09 17:02:12,261 DEBUG   SystemMonitor:595253 [system_monitor.py:_start():170] Publishing last batch of metrics
+2026-02-09 17:02:12,262 INFO    HandlerThread:595253 [interfaces.py:finish():202] Joined cpu monitor
+2026-02-09 17:02:12,262 INFO    HandlerThread:595253 [interfaces.py:finish():202] Joined disk monitor
+2026-02-09 17:02:12,273 INFO    HandlerThread:595253 [interfaces.py:finish():202] Joined gpu monitor
+2026-02-09 17:02:12,273 INFO    HandlerThread:595253 [interfaces.py:finish():202] Joined memory monitor
+2026-02-09 17:02:12,273 INFO    HandlerThread:595253 [interfaces.py:finish():202] Joined network monitor
+2026-02-09 17:02:12,273 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:12,274 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 2
+2026-02-09 17:02:12,274 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 3
+2026-02-09 17:02:12,274 DEBUG   SenderThread:595253 [sender.py:send():379] send: stats
+2026-02-09 17:02:12,274 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:12,274 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 3
+2026-02-09 17:02:12,274 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:12,274 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 3
+2026-02-09 17:02:12,274 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 4
+2026-02-09 17:02:12,274 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:12,275 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 4
+2026-02-09 17:02:12,628 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_created():271] file/dir created: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-summary.json
+2026-02-09 17:02:13,629 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:18,147 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: poll_exit
+2026-02-09 17:02:18,147 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:02:18,148 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:18,148 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 4
+2026-02-09 17:02:18,148 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 5
+2026-02-09 17:02:18,148 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: poll_exit
+2026-02-09 17:02:18,149 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:18,149 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 5
+2026-02-09 17:02:18,150 DEBUG   SenderThread:595253 [sender.py:send():379] send: summary
+2026-02-09 17:02:18,150 INFO    SenderThread:595253 [sender.py:_save_file():1375] saving file wandb-summary.json with policy end
+2026-02-09 17:02:18,151 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:18,151 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 5
+2026-02-09 17:02:18,151 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 6
+2026-02-09 17:02:18,151 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:18,151 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 6
+2026-02-09 17:02:18,152 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:18,152 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 6
+2026-02-09 17:02:18,152 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 7
+2026-02-09 17:02:18,152 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: status_report
+2026-02-09 17:02:18,152 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:18,152 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 7
+2026-02-09 17:02:18,153 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:18,153 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 7
+2026-02-09 17:02:18,262 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: keepalive
+2026-02-09 17:02:18,633 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-summary.json
+2026-02-09 17:02:19,586 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 8
+2026-02-09 17:02:19,586 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:19,586 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 8
+2026-02-09 17:02:19,587 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:19,587 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 8
+2026-02-09 17:02:19,587 INFO    SenderThread:595253 [job_builder.py:build():281] Attempting to build job artifact
+2026-02-09 17:02:19,587 INFO    SenderThread:595253 [job_builder.py:_get_source_type():404] no source found
+2026-02-09 17:02:19,587 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 9
+2026-02-09 17:02:19,587 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:19,587 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 9
+2026-02-09 17:02:19,588 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:19,588 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 9
+2026-02-09 17:02:19,588 INFO    SenderThread:595253 [dir_watcher.py:finish():358] shutting down directory watcher
+2026-02-09 17:02:19,634 INFO    Thread-12 :595253 [dir_watcher.py:_on_file_modified():288] file/dir modified: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:19,634 INFO    SenderThread:595253 [dir_watcher.py:finish():388] scan: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files
+2026-02-09 17:02:19,634 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-metadata.json wandb-metadata.json
+2026-02-09 17:02:19,634 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/events.out.tfevents.1770623611.DESKTOP-7L3D35J.595173.0 events.out.tfevents.1770623611.DESKTOP-7L3D35J.595173.0
+2026-02-09 17:02:19,634 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-summary.json wandb-summary.json
+2026-02-09 17:02:19,634 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/requirements.txt requirements.txt
+2026-02-09 17:02:19,636 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/config.yaml config.yaml
+2026-02-09 17:02:19,636 INFO    SenderThread:595253 [dir_watcher.py:finish():402] scan save: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log output.log
+2026-02-09 17:02:19,636 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 10
+2026-02-09 17:02:19,637 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:19,637 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 10
+2026-02-09 17:02:19,638 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:19,638 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 10
+2026-02-09 17:02:19,638 INFO    SenderThread:595253 [file_pusher.py:finish():175] shutting down file pusher
+2026-02-09 17:02:20,542 INFO    wandb-upload_0:595253 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/wandb-summary.json
+2026-02-09 17:02:20,627 INFO    wandb-upload_1:595253 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/requirements.txt
+2026-02-09 17:02:20,703 INFO    wandb-upload_2:595253 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/config.yaml
+2026-02-09 17:02:20,806 INFO    wandb-upload_3:595253 [upload_job.py:push():131] Uploaded file /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/files/output.log
+2026-02-09 17:02:21,007 INFO    Thread-11 (_thread_body):595253 [sender.py:transition_state():612] send defer: 11
+2026-02-09 17:02:21,007 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:21,007 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 11
+2026-02-09 17:02:21,008 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:21,008 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 11
+2026-02-09 17:02:21,009 INFO    SenderThread:595253 [file_pusher.py:join():181] waiting for file pusher
+2026-02-09 17:02:21,009 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 12
+2026-02-09 17:02:21,009 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:21,009 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 12
+2026-02-09 17:02:21,009 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:21,009 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 12
+2026-02-09 17:02:21,009 INFO    SenderThread:595253 [file_stream.py:finish():594] file stream finish called
+2026-02-09 17:02:22,548 INFO    SenderThread:595253 [file_stream.py:finish():598] file stream finish is done
+2026-02-09 17:02:22,548 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 13
+2026-02-09 17:02:22,548 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:22,549 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 13
+2026-02-09 17:02:22,549 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:22,549 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 13
+2026-02-09 17:02:22,549 INFO    SenderThread:595253 [sender.py:transition_state():612] send defer: 14
+2026-02-09 17:02:22,549 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: defer
+2026-02-09 17:02:22,549 INFO    HandlerThread:595253 [handler.py:handle_request_defer():170] handle defer: 14
+2026-02-09 17:02:22,549 DEBUG   SenderThread:595253 [sender.py:send():379] send: final
+2026-02-09 17:02:22,550 DEBUG   SenderThread:595253 [sender.py:send():379] send: footer
+2026-02-09 17:02:22,550 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: defer
+2026-02-09 17:02:22,550 INFO    SenderThread:595253 [sender.py:send_request_defer():608] handle sender defer: 14
+2026-02-09 17:02:22,550 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: poll_exit
+2026-02-09 17:02:22,550 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: server_info
+2026-02-09 17:02:22,550 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: poll_exit
+2026-02-09 17:02:22,551 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: server_info
+2026-02-09 17:02:22,552 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: get_summary
+2026-02-09 17:02:22,552 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: sampled_history
+2026-02-09 17:02:22,552 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: internal_messages
+2026-02-09 17:02:22,553 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: job_info
+2026-02-09 17:02:22,788 DEBUG   SenderThread:595253 [sender.py:send_request():406] send_request: job_info
+2026-02-09 17:02:22,788 INFO    MainThread:595253 [wandb_run.py:_footer_history_summary_info():3557] rendering history
+2026-02-09 17:02:22,788 INFO    MainThread:595253 [wandb_run.py:_footer_history_summary_info():3589] rendering summary
+2026-02-09 17:02:22,788 INFO    MainThread:595253 [wandb_run.py:_footer_sync_info():3516] logging synced files
+2026-02-09 17:02:22,789 DEBUG   HandlerThread:595253 [handler.py:handle_request():144] handle_request: shutdown
+2026-02-09 17:02:22,789 INFO    HandlerThread:595253 [handler.py:finish():840] shutting down handler
+2026-02-09 17:02:23,553 INFO    WriterThread:595253 [datastore.py:close():294] close: /home/hyewon/RL/wandb/run-20260209_165328-6zr63obj/run-6zr63obj.wandb
+2026-02-09 17:02:23,789 INFO    SenderThread:595253 [sender.py:finish():1531] shutting down sender
+2026-02-09 17:02:23,789 INFO    SenderThread:595253 [file_pusher.py:finish():175] shutting down file pusher
+2026-02-09 17:02:23,789 INFO    SenderThread:595253 [file_pusher.py:join():181] waiting for file pusher

@@ -1,0 +1,19 @@
+{"time":"2026-01-28T13:33:02.480077463+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T13:33:02.941397305+09:00","level":"INFO","msg":"stream: created new stream","id":"scjbazxl"}
+{"time":"2026-01-28T13:33:02.942407059+09:00","level":"INFO","msg":"stream: started","id":"scjbazxl"}
+{"time":"2026-01-28T13:33:02.943390086+09:00","level":"INFO","msg":"writer: started","stream_id":"scjbazxl"}
+{"time":"2026-01-28T13:33:02.943440111+09:00","level":"INFO","msg":"handler: started","stream_id":"scjbazxl"}
+{"time":"2026-01-28T13:33:02.943456973+09:00","level":"INFO","msg":"sender: started","stream_id":"scjbazxl"}
+{"time":"2026-01-28T13:33:14.307169653+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-28T13:33:14.307245164+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/scjbazxl/DQN_1\")","namespace":""}
+{"time":"2026-01-28T13:33:14.309199065+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/scjbazxl/DQN_1/events.out.tfevents.1769574784.DESKTOP-7L3D35J.52443.0","runPath":"runs/scjbazxl/DQN_1/events.out.tfevents.1769574784.DESKTOP-7L3D35J.52443.0"}
+{"time":"2026-01-28T13:33:14.310277604+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":146}
+{"time":"2026-01-28T13:33:14.310414483+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":72738,"InitialNumber":146,"Count":52}}
+{"time":"2026-01-28T13:33:14.312963667+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":78799,"InitialNumber":198,"Count":358}}
+{"time":"2026-01-28T13:33:14.31300267+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":410}
+{"time":"2026-01-28T13:49:21.204042499+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-28T13:49:21.46864609+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-28T13:49:21.47374588+09:00","level":"INFO","msg":"stream: closing","id":"scjbazxl"}
+{"time":"2026-01-28T13:49:21.473757059+09:00","level":"INFO","msg":"handler: closed","stream_id":"scjbazxl"}
+{"time":"2026-01-28T13:49:21.473782886+09:00","level":"INFO","msg":"sender: closed","stream_id":"scjbazxl"}
+{"time":"2026-01-28T13:49:21.473785916+09:00","level":"INFO","msg":"stream: closed","id":"scjbazxl"}

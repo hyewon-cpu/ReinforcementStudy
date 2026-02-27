@@ -1,0 +1,11 @@
+-----saving models------
+episode 1 score -226.4 avg_score-226.4
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 389, in <module>
+    action = agent.sample_normal(obs, reaparameterize=False)
+AttributeError: 'Agent' object has no attribute 'sample_normal'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 389, in <module>
+    action = agent.sample_normal(obs, reaparameterize=False)
+AttributeError: 'Agent' object has no attribute 'sample_normal'

@@ -1,0 +1,15 @@
+---saving models---
+episode 1 return -281.9 average return-281.9 best return-281.9 time_steps 1000 learning_steps 0
+episode 2 return -411.5 average return-346.7 best return-281.9 time_steps 2000 learning_steps 0
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 168, in learn
+    a_t += discount*(reward_arr[k] + self.gamma*values[k+1]*\
+IndexError: index 2048 is out of bounds for axis 0 with size 2048
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 259, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 168, in learn
+    a_t += discount*(reward_arr[k] + self.gamma*values[k+1]*\
+IndexError: index 2048 is out of bounds for axis 0 with size 2048

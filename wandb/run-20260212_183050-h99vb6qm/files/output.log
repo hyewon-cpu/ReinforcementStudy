@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 381, in <module>
+    new_train(param, reward_type=reward_type, )
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 208, in new_train
+    env = StandStreakVec(env, z_threshold=1.2, streak_weight=param["streak_weight"], use_dt=True)
+TypeError: StandStreakVec.__init__() got an unexpected keyword argument 'use_dt'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 381, in <module>
+    new_train(param, reward_type=reward_type, )
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 208, in new_train
+    env = StandStreakVec(env, z_threshold=1.2, streak_weight=param["streak_weight"], use_dt=True)
+TypeError: StandStreakVec.__init__() got an unexpected keyword argument 'use_dt'

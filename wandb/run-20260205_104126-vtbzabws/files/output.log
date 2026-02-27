@@ -1,0 +1,143 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to SAC_halfcheetah_runs/vtbzabws/SAC_1
+[2K---------------------------------━━━━━[0m [32m3,831/100,…[0m [ [33m0:00:02[0m < [36m0:00:58[0m , [31m1,684 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -279     |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 1627     |
+|    time_elapsed    | 2        |
+|    total_timesteps | 4000     |
+| train/             |          |
+|    std             | 0.0498   |
+---------------------------------
+[2K---------------------------------╸[0m[38;5;237m━━━━━━━━━━━[0m [32m7,856/100,…[0m [ [33m0:00:04[0m < [36m0:00:57[0m , [31m1,638 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -303     |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 1604     |
+|    time_elapsed    | 4        |
+|    total_timesteps | 8000     |
+| train/             |          |
+|    std             | 0.0498   |
+---------------------------------
+[2K---------------------------------━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m11,997/100,0…[0m [ [33m0:00:45[0m < [36m0:27:45[0m , [31m53 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -288     |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 266      |
+|    time_elapsed    | 45       |
+|    total_timesteps | 12000    |
+| train/             |          |
+|    actor_loss      | -27.3    |
+|    critic_loss     | 1.81     |
+|    ent_coef        | 0.301    |
+|    ent_coef_loss   | -10.9    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 3998     |
+|    std             | 0.0501   |
+---------------------------------
+[2K---------------------------------━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━[0m [32m15,995/100,0…[0m [ [33m0:02:03[0m < [36m0:29:05[0m , [31m48 it/s[0m ]s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -270     |
+| time/              |          |
+|    episodes        | 16       |
+|    fps             | 129      |
+|    time_elapsed    | 123      |
+|    total_timesteps | 16000    |
+| train/             |          |
+|    actor_loss      | -24.3    |
+|    critic_loss     | 1.39     |
+|    ent_coef        | 0.0346   |
+|    ent_coef_loss   | -13.9    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 11998    |
+|    std             | 0.0497   |
+---------------------------------
+[2K---------------------------------━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━[0m [32m19,990/100,0…[0m [ [33m0:03:22[0m < [36m0:26:26[0m , [31m50 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -209     |
+| time/              |          |
+|    episodes        | 20       |
+|    fps             | 98       |
+|    time_elapsed    | 202      |
+|    total_timesteps | 20000    |
+| train/             |          |
+|    actor_loss      | -24.3    |
+|    critic_loss     | 1.68     |
+|    ent_coef        | 0.00567  |
+|    ent_coef_loss   | -2.55    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 19998    |
+|    std             | 0.0456   |
+---------------------------------
+[2K---------------------------------━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m23,996/100,0…[0m [ [33m0:04:44[0m < [36m0:25:37[0m , [31m49 it/s[0m ]s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | 45.4     |
+| time/              |          |
+|    episodes        | 24       |
+|    fps             | 84       |
+|    time_elapsed    | 284      |
+|    total_timesteps | 24000    |
+| train/             |          |
+|    actor_loss      | -35.7    |
+|    critic_loss     | 1.88     |
+|    ent_coef        | 0.0198   |
+|    ent_coef_loss   | -2.19    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 27998    |
+|    std             | 0.0436   |
+---------------------------------
+[2KTraceback (most recent call last):━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+[2K  File [0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+"/home/hyewon/RL/HalfCheetah/HalfCheetah_SAC_stable-baseline3.py"
+, line 21, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,
+callback = WandbCallback(), progress_bar = True)
+[2K  File [0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+[2K  File [0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/common/off_policy_algorithm.py", line 354, in
+learn
+    self.train(batch_size=self.batch_size,
+gradient_steps=gradient_steps)
+[2K  File [0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 281, in train
+    actor_loss = (ent_coef * log_prob - min_qf_pi).mean()
+[2KKeyboardInterrupt;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+[2KTraceback (most recent call last):0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]
+  File
+"/home/hyewon/RL/HalfCheetah/HalfCheetah_SAC_stable-baseline3.py"
+, line 21, in <module>
+    model.learn(total_timesteps=100000, log_interval = 4,
+callback = WandbCallback(), progress_bar = True)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 313, in learn
+    return super().learn(
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/common/off_policy_algorithm.py", line 354, in
+learn
+    self.train(batch_size=self.batch_size,
+gradient_steps=gradient_steps)
+  File
+"/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-package
+s/stable_baselines3/sac/sac.py", line 281, in train
+    actor_loss = (ent_coef * log_prob - min_qf_pi).mean()
+KeyboardInterrupt
+[35m  26%[0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m [32m25,630/100,0…[0m [ [33m0:05:17[0m < [36m0:25:06[0m , [31m49 it/s[0m ]

@@ -1,0 +1,24 @@
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_setup.py:_flush():81] Current SDK version is 0.24.0
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_setup.py:_flush():81] Configure stats pid to 97697
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_init.py:setup_run_log_directory():717] Logging user logs to /home/hyewon/RL/wandb/run-20260203_172059-cq4rljuf/logs/debug.log
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to /home/hyewon/RL/wandb/run-20260203_172059-cq4rljuf/logs/debug-internal.log
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_init.py:init():844] calling init triggers
+2026-02-03 17:20:59,761 INFO    MainThread:97697 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'alpha': 0.0003, 'beta': 0.0003, 'env': None, 'gamma': 0.99, 'max_size': 1000000, 'tau': 0.005, 'layer1_size': 256, 'layer2_size': 256, 'batch_size': 256, 'reward_scale': 2, 'total_timesteps': 100000, '_wandb': {}}
+2026-02-03 17:20:59,762 INFO    MainThread:97697 [wandb_init.py:init():892] starting backend
+2026-02-03 17:21:00,005 INFO    MainThread:97697 [wandb_init.py:init():895] sending inform_init request
+2026-02-03 17:21:00,017 INFO    MainThread:97697 [wandb_init.py:init():903] backend started and connected
+2026-02-03 17:21:00,028 INFO    MainThread:97697 [wandb_init.py:init():973] updated telemetry
+2026-02-03 17:21:00,029 INFO    MainThread:97697 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-03 17:21:01,100 INFO    MainThread:97697 [wandb_init.py:init():1044] starting run threads in backend
+2026-02-03 17:21:01,201 INFO    MainThread:97697 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-03 17:21:01,201 INFO    MainThread:97697 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-03 17:21:01,201 INFO    MainThread:97697 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-03 17:21:01,201 INFO    MainThread:97697 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-03 17:21:01,204 INFO    MainThread:97697 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-03 17:38:53,941 INFO    MainThread:97697 [wandb_run.py:_finish():2295] finishing run hyewon-wandb-tonedio/HalfCheetah SAC/cq4rljuf
+2026-02-03 17:38:53,941 INFO    MainThread:97697 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-02-03 17:38:53,942 INFO    MainThread:97697 [wandb_run.py:_restore():2476] restore
+2026-02-03 17:38:53,942 INFO    MainThread:97697 [wandb_run.py:_restore():2482] restore done
+2026-02-03 17:38:55,089 INFO    MainThread:97697 [wandb_run.py:_footer_sync_info():3870] logging synced files

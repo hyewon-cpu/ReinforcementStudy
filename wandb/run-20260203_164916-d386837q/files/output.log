@@ -1,0 +1,11 @@
+-----saving models------
+episode 1 score -90.4 avg_score-90.4
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 390, in <module>
+    obs_, rewards, trancated, terminated, info = env.step()
+TypeError: TimeLimit.step() missing 1 required positional argument: 'action'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 390, in <module>
+    obs_, rewards, trancated, terminated, info = env.step()
+TypeError: TimeLimit.step() missing 1 required positional argument: 'action'

@@ -1,0 +1,107 @@
+-----saving models------
+episode 1 score -377.4 avg_score-377.4
+-----saving models------
+episode 2 score -344.2 avg_score-360.8
+-----saving models------
+episode 3 score -173.2 avg_score-298.3
+-----saving models------
+episode 4 score -266.5 avg_score-290.3
+-----saving models------
+episode 5 score -254.6 avg_score-283.2
+-----saving models------
+episode 6 score -135.9 avg_score-234.9
+-----saving models------
+episode 7 score -113.0 avg_score-188.7
+-----saving models------
+episode 8 score -41.9 avg_score-162.4
+-----saving models------
+episode 9 score -160.8 avg_score-141.2
+-----saving models------
+episode 10 score -237.5 avg_score-137.8
+episode 11 score -273.7 avg_score-165.3
+episode 12 score -193.6 avg_score-181.5
+episode 13 score -224.7 avg_score-218.0
+episode 14 score -154.4 avg_score-216.8
+episode 15 score -254.2 avg_score-220.1
+episode 16 score -123.3 avg_score-190.0
+episode 17 score -255.4 avg_score-202.4
+episode 18 score -71.1 avg_score-171.7
+episode 19 score -248.6 avg_score-190.5
+episode 20 score -236.8 avg_score-187.0
+episode 21 score -112.7 avg_score-184.9
+episode 22 score -228.1 avg_score-179.5
+episode 23 score -210.4 avg_score-207.3
+episode 24 score -152.7 avg_score-188.2
+episode 25 score -144.5 avg_score-169.7
+episode 26 score -187.9 avg_score-184.7
+episode 27 score -184.6 avg_score-176.0
+episode 28 score -200.4 avg_score-174.0
+episode 29 score -230.5 avg_score-189.6
+episode 30 score -144.5 avg_score-189.6
+episode 31 score -138.6 avg_score-179.7
+episode 32 score -199.8 avg_score-182.8
+episode 33 score -176.1 avg_score-177.9
+episode 34 score -174.4 avg_score-166.7
+episode 35 score -182.4 avg_score-174.3
+episode 36 score -234.4 avg_score-193.4
+episode 37 score -121.3 avg_score-177.7
+episode 38 score -152.6 avg_score-173.0
+episode 39 score -55.7 avg_score-149.3
+episode 40 score -255.6 avg_score-163.9
+episode 41 score -188.2 avg_score-154.7
+episode 42 score -72.7 avg_score-145.0
+episode 43 score -174.1 avg_score-149.3
+episode 44 score -182.9 avg_score-174.7
+-----saving models------
+episode 45 score -70.5 avg_score-137.7
+-----saving models------
+episode 46 score -105.1 avg_score-121.1
+episode 47 score -126.4 avg_score-131.8
+episode 48 score -135.6 avg_score-124.1
+episode 49 score -182.4 avg_score-124.0
+episode 50 score -85.9 avg_score-127.1
+episode 51 score -160.9 avg_score-138.2
+episode 52 score -168.5 avg_score-146.7
+episode 53 score -149.1 avg_score-149.4
+episode 54 score -88.9 avg_score-130.7
+episode 55 score -143.9 avg_score-142.3
+episode 56 score -224.5 avg_score-155.0
+episode 57 score -103.4 avg_score-142.0
+episode 58 score -68.5 avg_score-125.8
+episode 59 score -160.8 avg_score-140.2
+-----saving models------
+episode 60 score 13.4 avg_score-108.8
+episode 61 score -240.0 avg_score-111.9
+-----saving models------
+episode 62 score -46.1 avg_score-100.4
+episode 63 score -92.9 avg_score-105.3
+-----saving models------
+episode 64 score -95.0 avg_score-92.1
+episode 65 score -177.8 avg_score-130.4
+episode 66 score -142.6 avg_score-110.9
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 368, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 261, in learn
+    self.memory.sample_buffer(self.batch_size)
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 37, in sample_buffer
+    batch = np.random.choice(max_mem, batch_size) #0 ~ max-mem-1 중 고르기
+  File "numpy/random/mtrand.pyx", line 1017, in numpy.random.mtrand.RandomState.choice
+  File "numpy/random/mtrand.pyx", line 796, in numpy.random.mtrand.RandomState.randint
+  File "numpy/random/_bounded_integers.pyx", line 1315, in numpy.random._bounded_integers._rand_int64
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 3323, in _prod_dispatcher
+    def _prod_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 368, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 261, in learn
+    self.memory.sample_buffer(self.batch_size)
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 37, in sample_buffer
+    batch = np.random.choice(max_mem, batch_size) #0 ~ max-mem-1 중 고르기
+  File "numpy/random/mtrand.pyx", line 1017, in numpy.random.mtrand.RandomState.choice
+  File "numpy/random/mtrand.pyx", line 796, in numpy.random.mtrand.RandomState.randint
+  File "numpy/random/_bounded_integers.pyx", line 1315, in numpy.random._bounded_integers._rand_int64
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 3323, in _prod_dispatcher
+    def _prod_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt

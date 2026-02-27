@@ -1,0 +1,123 @@
+-----saving models------
+episode 1 score -142.2 avg_score-142.2
+------laoding models-----
+episode 2 score -227.0 avg_score-184.6
+------laoding models-----
+episode 3 score -274.9 avg_score-214.7
+------laoding models-----
+episode 4 score -282.2 avg_score-231.6
+------laoding models-----
+episode 5 score -194.3 avg_score-224.1
+------laoding models-----
+episode 6 score -274.2 avg_score-232.5
+------laoding models-----
+episode 7 score -195.2 avg_score-227.1
+------laoding models-----
+episode 8 score -274.6 avg_score-233.1
+------laoding models-----
+episode 9 score -301.3 avg_score-240.7
+------laoding models-----
+episode 10 score -240.5 avg_score-240.6
+------laoding models-----
+episode 11 score -338.3 avg_score-249.5
+------laoding models-----
+episode 12 score -381.9 avg_score-260.6
+------laoding models-----
+episode 13 score -252.1 avg_score-259.9
+------laoding models-----
+episode 14 score -255.6 avg_score-259.6
+------laoding models-----
+episode 15 score -258.7 avg_score-259.5
+------laoding models-----
+episode 16 score -297.9 avg_score-261.9
+------laoding models-----
+episode 17 score -411.5 avg_score-270.7
+------laoding models-----
+episode 18 score -246.5 avg_score-269.4
+------laoding models-----
+episode 19 score -335.3 avg_score-272.9
+------laoding models-----
+episode 20 score -185.9 avg_score-268.5
+------laoding models-----
+episode 21 score -232.5 avg_score-266.8
+------laoding models-----
+episode 22 score -303.5 avg_score-268.5
+------laoding models-----
+episode 23 score -215.5 avg_score-266.2
+------laoding models-----
+episode 24 score -249.5 avg_score-265.5
+------laoding models-----
+episode 25 score -215.7 avg_score-263.5
+------laoding models-----
+episode 26 score -177.1 avg_score-260.2
+------laoding models-----
+episode 27 score -223.3 avg_score-258.8
+------laoding models-----
+episode 28 score -165.3 avg_score-255.4
+------laoding models-----
+episode 29 score -277.0 avg_score-256.2
+------laoding models-----
+episode 30 score -189.2 avg_score-254.0
+------laoding models-----
+episode 31 score -289.1 avg_score-255.1
+------laoding models-----
+episode 32 score -142.7 avg_score-251.6
+------laoding models-----
+episode 33 score -253.4 avg_score-251.6
+------laoding models-----
+episode 34 score -250.6 avg_score-251.6
+------laoding models-----
+episode 35 score -314.8 avg_score-253.4
+------laoding models-----
+episode 36 score -302.8 avg_score-254.8
+------laoding models-----
+episode 37 score -350.1 avg_score-257.4
+------laoding models-----
+episode 38 score -264.9 avg_score-257.6
+------laoding models-----
+episode 39 score -297.9 avg_score-258.6
+------laoding models-----
+episode 40 score -353.1 avg_score-261.0
+------laoding models-----
+episode 41 score -268.5 avg_score-261.1
+------laoding models-----
+episode 42 score -344.4 avg_score-263.1
+------laoding models-----
+episode 43 score -312.3 avg_score-264.3
+------laoding models-----
+episode 44 score -206.4 avg_score-262.9
+------laoding models-----
+episode 45 score -239.4 avg_score-262.4
+------laoding models-----
+episode 46 score -176.9 avg_score-260.6
+------laoding models-----
+episode 47 score -177.9 avg_score-258.8
+------laoding models-----
+episode 48 score -212.3 avg_score-257.8
+------laoding models-----
+episode 49 score -140.1 avg_score-255.4
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 282, in learn
+    self.value.optimizer.zero_grad() ##zero_graD() 뭐인지
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 1181, in _fn
+    return fn(*args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/optimizer.py", line 1058, in zero_grad
+    p.grad = None
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 282, in learn
+    self.value.optimizer.zero_grad() ##zero_graD() 뭐인지
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 1181, in _fn
+    return fn(*args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/optim/optimizer.py", line 1058, in zero_grad
+    p.grad = None
+KeyboardInterrupt

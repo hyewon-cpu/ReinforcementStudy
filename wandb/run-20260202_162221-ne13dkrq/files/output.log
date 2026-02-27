@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 76, in <module>
+    main("HalfCheetah-v5")
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 62, in main
+    model = PPO("MlpPolicy", vec_env, verbose=1, learning_rate = config["learning_rate"], n_steps=config["n_steps"], batch_size = config["batch_size"], n_epochs = config["n_epochs"],
+TypeError: PPO.__init__() got an unexpected keyword argument 'normalize'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 76, in <module>
+    main("HalfCheetah-v5")
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 62, in main
+    model = PPO("MlpPolicy", vec_env, verbose=1, learning_rate = config["learning_rate"], n_steps=config["n_steps"], batch_size = config["batch_size"], n_epochs = config["n_epochs"],
+TypeError: PPO.__init__() got an unexpected keyword argument 'normalize'

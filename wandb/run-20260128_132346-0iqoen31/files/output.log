@@ -1,0 +1,41 @@
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]s[0m ]
+[2K  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 48, in <module>;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    model.learn(total_timesteps=int(5e5), progress_bar=True,
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 272, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 335, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    rollout = self.collect_rollouts(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 565, in collect_rollouts━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    actions, buffer_actions = self._sample_action(learning_starts, action_noise, env.num_envs)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 398, in _sample_action━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    unscaled_action, _ = self.predict(self._last_obs, deterministic=False)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 260, in predict━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    action, state = self.policy.predict(observation, state, episode_start, deterministic)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/policies.py", line 365, in predict━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    obs_tensor, vectorized_env = self.obs_to_tensor(observation)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/policies.py", line 276, in obs_to_tensor━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    obs_tensor = obs_as_tensor(observation, self.device)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 573, in obs_as_tensor━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+    return th.as_tensor(obs, device=device)
+[2KKeyboardInterrupt;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 48, in <module>
+    model.learn(total_timesteps=int(5e5), progress_bar=True,
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 272, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 335, in learn
+    rollout = self.collect_rollouts(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 565, in collect_rollouts
+    actions, buffer_actions = self._sample_action(learning_starts, action_noise, env.num_envs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/off_policy_algorithm.py", line 398, in _sample_action
+    unscaled_action, _ = self.predict(self._last_obs, deterministic=False)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/dqn/dqn.py", line 260, in predict
+    action, state = self.policy.predict(observation, state, episode_start, deterministic)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/policies.py", line 365, in predict
+    obs_tensor, vectorized_env = self.obs_to_tensor(observation)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/policies.py", line 276, in obs_to_tensor
+    obs_tensor = obs_as_tensor(observation, self.device)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/utils.py", line 573, in obs_as_tensor
+    return th.as_tensor(obs, device=device)
+KeyboardInterrupt
+[35m  17%[0m [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m85,152/500,000 [0m [ [33m0:02:21[0m < [36m0:15:45[0m , [31m439 it/s[0m ]

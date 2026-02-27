@@ -1,0 +1,10 @@
+-----saving models------
+episode 1 score -172.7 avg_score-172.7
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 384, in <module>
+    for i in num_episodes:
+TypeError: 'int' object is not iterable
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 384, in <module>
+    for i in num_episodes:
+TypeError: 'int' object is not iterable

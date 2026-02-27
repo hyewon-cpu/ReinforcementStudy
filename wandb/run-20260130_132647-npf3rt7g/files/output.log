@@ -1,0 +1,164 @@
+---saving models---
+episode 1 return -349.1 average return-349.1 time_steps 1000 learning_steps 0
+---saving models---
+episode 2 return -169.2 average return-259.1 time_steps 2000 learning_steps 0
+---saving models---
+episode 3 return -226.8 average return-248.4 time_steps 3000 learning_steps 1
+episode 4 return -313.5 average return-264.7 time_steps 4000 learning_steps 1
+episode 5 return -395.2 average return-290.8 time_steps 5000 learning_steps 2
+episode 6 return -312.9 average return-294.4 time_steps 6000 learning_steps 2
+episode 7 return -365.1 average return-304.5 time_steps 7000 learning_steps 3
+episode 8 return -287.2 average return-302.4 time_steps 8000 learning_steps 3
+episode 9 return -351.8 average return-307.9 time_steps 9000 learning_steps 4
+episode 10 return -451.3 average return-322.2 time_steps 10000 learning_steps 4
+episode 11 return -211.1 average return-312.1 time_steps 11000 learning_steps 5
+episode 12 return -436.5 average return-322.5 time_steps 12000 learning_steps 5
+episode 13 return -404.2 average return-328.8 time_steps 13000 learning_steps 6
+episode 14 return -164.2 average return-317.0 time_steps 14000 learning_steps 6
+episode 15 return -245.9 average return-312.3 time_steps 15000 learning_steps 7
+episode 16 return -238.9 average return-307.7 time_steps 16000 learning_steps 7
+episode 17 return -209.1 average return-301.9 time_steps 17000 learning_steps 8
+episode 18 return -341.4 average return-304.1 time_steps 18000 learning_steps 8
+episode 19 return -250.1 average return-301.2 time_steps 19000 learning_steps 9
+episode 20 return -296.3 average return-301.0 time_steps 20000 learning_steps 9
+episode 21 return -314.5 average return-301.6 time_steps 21000 learning_steps 10
+episode 22 return -163.8 average return-295.4 time_steps 22000 learning_steps 10
+episode 23 return -349.1 average return-297.7 time_steps 23000 learning_steps 11
+episode 24 return -215.3 average return-294.3 time_steps 24000 learning_steps 11
+episode 25 return -448.2 average return-300.4 time_steps 25000 learning_steps 12
+episode 26 return -167.4 average return-295.3 time_steps 26000 learning_steps 12
+episode 27 return -263.6 average return-294.1 time_steps 27000 learning_steps 13
+episode 28 return -478.1 average return-300.7 time_steps 28000 learning_steps 13
+episode 29 return -263.1 average return-299.4 time_steps 29000 learning_steps 14
+episode 30 return -240.6 average return-297.4 time_steps 30000 learning_steps 14
+episode 31 return -203.0 average return-294.4 time_steps 31000 learning_steps 15
+episode 32 return -331.8 average return-295.6 time_steps 32000 learning_steps 15
+episode 33 return -316.0 average return-296.2 time_steps 33000 learning_steps 16
+episode 34 return -232.4 average return-294.3 time_steps 34000 learning_steps 16
+episode 35 return -279.6 average return-293.9 time_steps 35000 learning_steps 17
+episode 36 return -258.3 average return-292.9 time_steps 36000 learning_steps 17
+episode 37 return -291.2 average return-292.9 time_steps 37000 learning_steps 18
+episode 38 return -410.8 average return-296.0 time_steps 38000 learning_steps 18
+episode 39 return -293.5 average return-295.9 time_steps 39000 learning_steps 19
+episode 40 return -387.7 average return-298.2 time_steps 40000 learning_steps 19
+episode 41 return -138.0 average return-294.3 time_steps 41000 learning_steps 20
+episode 42 return -342.2 average return-295.4 time_steps 42000 learning_steps 20
+episode 43 return -349.2 average return-296.7 time_steps 43000 learning_steps 20
+episode 44 return -281.0 average return-296.3 time_steps 44000 learning_steps 21
+episode 45 return -493.0 average return-300.7 time_steps 45000 learning_steps 21
+episode 46 return -498.0 average return-305.0 time_steps 46000 learning_steps 22
+episode 47 return -553.6 average return-310.3 time_steps 47000 learning_steps 22
+episode 48 return -277.2 average return-309.6 time_steps 48000 learning_steps 23
+episode 49 return -290.8 average return-309.2 time_steps 49000 learning_steps 23
+episode 50 return -297.2 average return-309.0 time_steps 50000 learning_steps 24
+episode 51 return -235.8 average return-307.5 time_steps 51000 learning_steps 24
+episode 52 return -262.3 average return-306.7 time_steps 52000 learning_steps 25
+episode 53 return -269.5 average return-306.0 time_steps 53000 learning_steps 25
+episode 54 return -363.3 average return-307.0 time_steps 54000 learning_steps 26
+episode 55 return -235.9 average return-305.7 time_steps 55000 learning_steps 26
+episode 56 return -196.7 average return-303.8 time_steps 56000 learning_steps 27
+episode 57 return -275.2 average return-303.3 time_steps 57000 learning_steps 27
+episode 58 return -259.6 average return-302.5 time_steps 58000 learning_steps 28
+episode 59 return -214.9 average return-301.0 time_steps 59000 learning_steps 28
+episode 60 return -315.5 average return-301.3 time_steps 60000 learning_steps 29
+episode 61 return -286.6 average return-301.0 time_steps 61000 learning_steps 29
+episode 62 return -253.8 average return-300.3 time_steps 62000 learning_steps 30
+episode 63 return -431.6 average return-302.4 time_steps 63000 learning_steps 30
+episode 64 return -243.7 average return-301.4 time_steps 64000 learning_steps 31
+episode 65 return -294.1 average return-301.3 time_steps 65000 learning_steps 31
+episode 66 return -259.6 average return-300.7 time_steps 66000 learning_steps 32
+episode 67 return -295.1 average return-300.6 time_steps 67000 learning_steps 32
+episode 68 return -363.8 average return-301.5 time_steps 68000 learning_steps 33
+episode 69 return -312.6 average return-301.7 time_steps 69000 learning_steps 33
+episode 70 return -306.7 average return-301.8 time_steps 70000 learning_steps 34
+episode 71 return -514.4 average return-304.8 time_steps 71000 learning_steps 34
+episode 72 return -344.9 average return-305.3 time_steps 72000 learning_steps 35
+episode 73 return -456.7 average return-307.4 time_steps 73000 learning_steps 35
+episode 74 return -308.8 average return-307.4 time_steps 74000 learning_steps 36
+episode 75 return -347.0 average return-307.9 time_steps 75000 learning_steps 36
+episode 76 return -482.6 average return-310.2 time_steps 76000 learning_steps 37
+episode 77 return -273.9 average return-309.8 time_steps 77000 learning_steps 37
+episode 78 return -393.7 average return-310.9 time_steps 78000 learning_steps 38
+episode 79 return -356.5 average return-311.4 time_steps 79000 learning_steps 38
+episode 80 return -473.5 average return-313.5 time_steps 80000 learning_steps 39
+episode 81 return -415.2 average return-314.7 time_steps 81000 learning_steps 39
+episode 82 return -333.1 average return-314.9 time_steps 82000 learning_steps 40
+episode 83 return -305.5 average return-314.8 time_steps 83000 learning_steps 40
+episode 84 return -294.8 average return-314.6 time_steps 84000 learning_steps 41
+episode 85 return -307.6 average return-314.5 time_steps 85000 learning_steps 41
+episode 86 return -258.5 average return-313.9 time_steps 86000 learning_steps 41
+episode 87 return -255.8 average return-313.2 time_steps 87000 learning_steps 42
+episode 88 return -259.9 average return-312.6 time_steps 88000 learning_steps 42
+episode 89 return -285.6 average return-312.3 time_steps 89000 learning_steps 43
+episode 90 return -236.7 average return-311.4 time_steps 90000 learning_steps 43
+episode 91 return -270.3 average return-311.0 time_steps 91000 learning_steps 44
+episode 92 return -275.9 average return-310.6 time_steps 92000 learning_steps 44
+episode 93 return -385.1 average return-311.4 time_steps 93000 learning_steps 45
+episode 94 return -367.8 average return-312.0 time_steps 94000 learning_steps 45
+episode 95 return -210.9 average return-310.9 time_steps 95000 learning_steps 46
+episode 96 return -440.5 average return-312.3 time_steps 96000 learning_steps 46
+episode 97 return -386.4 average return-313.1 time_steps 97000 learning_steps 47
+episode 98 return -293.0 average return-312.8 time_steps 98000 learning_steps 47
+episode 99 return -302.0 average return-312.7 time_steps 99000 learning_steps 48
+episode 100 return -183.3 average return-311.4 time_steps 100000 learning_steps 48
+episode 101 return -173.0 average return-309.7 time_steps 101000 learning_steps 49
+episode 102 return -212.3 average return-310.1 time_steps 102000 learning_steps 49
+episode 103 return -531.2 average return-313.2 time_steps 103000 learning_steps 50
+episode 104 return -393.3 average return-314.0 time_steps 104000 learning_steps 50
+episode 105 return -257.6 average return-312.6 time_steps 105000 learning_steps 51
+episode 106 return -268.7 average return-312.1 time_steps 106000 learning_steps 51
+episode 107 return -161.7 average return-310.1 time_steps 107000 learning_steps 52
+episode 108 return -210.1 average return-309.3 time_steps 108000 learning_steps 52
+episode 109 return -268.2 average return-308.5 time_steps 109000 learning_steps 53
+episode 110 return -314.0 average return-307.1 time_steps 110000 learning_steps 53
+episode 111 return -245.7 average return-307.5 time_steps 111000 learning_steps 54
+episode 112 return -199.2 average return-305.1 time_steps 112000 learning_steps 54
+episode 113 return -290.3 average return-304.0 time_steps 113000 learning_steps 55
+episode 114 return -255.3 average return-304.9 time_steps 114000 learning_steps 55
+episode 115 return -281.0 average return-305.2 time_steps 115000 learning_steps 56
+episode 116 return -237.3 average return-305.2 time_steps 116000 learning_steps 56
+episode 117 return -430.8 average return-307.4 time_steps 117000 learning_steps 57
+episode 118 return -252.0 average return-306.5 time_steps 118000 learning_steps 57
+episode 119 return -310.7 average return-307.1 time_steps 119000 learning_steps 58
+episode 120 return -271.5 average return-306.9 time_steps 120000 learning_steps 58
+episode 121 return -295.1 average return-306.7 time_steps 121000 learning_steps 59
+episode 122 return -329.3 average return-308.3 time_steps 122000 learning_steps 59
+episode 123 return -271.1 average return-307.6 time_steps 123000 learning_steps 60
+episode 124 return -337.8 average return-308.8 time_steps 124000 learning_steps 60
+episode 125 return -159.6 average return-305.9 time_steps 125000 learning_steps 61
+episode 126 return -266.6 average return-306.9 time_steps 126000 learning_steps 61
+episode 127 return -300.0 average return-307.3 time_steps 127000 learning_steps 62
+episode 128 return -283.7 average return-305.3 time_steps 128000 learning_steps 62
+episode 129 return -410.0 average return-306.8 time_steps 129000 learning_steps 62
+episode 130 return -212.6 average return-306.5 time_steps 130000 learning_steps 63
+episode 131 return -242.7 average return-306.9 time_steps 131000 learning_steps 63
+episode 132 return -244.9 average return-306.0 time_steps 132000 learning_steps 64
+episode 133 return -277.6 average return-305.7 time_steps 133000 learning_steps 64
+episode 134 return -261.3 average return-305.9 time_steps 134000 learning_steps 65
+episode 135 return -250.3 average return-305.6 time_steps 135000 learning_steps 65
+episode 136 return -309.9 average return-306.2 time_steps 136000 learning_steps 66
+episode 137 return -254.8 average return-305.8 time_steps 137000 learning_steps 66
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 255, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 202, in learn
+    total_loss.backward()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 255, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 202, in learn
+    total_loss.backward()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt

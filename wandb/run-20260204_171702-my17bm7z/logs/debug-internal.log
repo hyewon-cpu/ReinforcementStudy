@@ -1,0 +1,14 @@
+{"time":"2026-02-04T17:17:02.955601593+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-04T17:17:03.693546207+09:00","level":"INFO","msg":"stream: created new stream","id":"my17bm7z"}
+{"time":"2026-02-04T17:17:03.694215221+09:00","level":"INFO","msg":"handler: started","stream_id":"my17bm7z"}
+{"time":"2026-02-04T17:17:03.694281547+09:00","level":"INFO","msg":"stream: started","id":"my17bm7z"}
+{"time":"2026-02-04T17:17:03.694318586+09:00","level":"INFO","msg":"writer: started","stream_id":"my17bm7z"}
+{"time":"2026-02-04T17:17:03.694362527+09:00","level":"INFO","msg":"sender: started","stream_id":"my17bm7z"}
+{"time":"2026-02-04T17:17:16.86639071+09:00","level":"INFO","msg":"stream: closing","id":"my17bm7z"}
+{"time":"2026-02-04T17:17:17.94049033+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-04T17:17:17.940556604+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/Humanoid_SAC_SB3/my17bm7z/SAC_1\")","namespace":""}
+{"time":"2026-02-04T17:17:17.941792066+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/Humanoid_SAC_SB3/my17bm7z/SAC_1/events.out.tfevents.1770193027.DESKTOP-7L3D35J.80517.0","runPath":"Humanoid_SAC_SB3/my17bm7z/SAC_1/events.out.tfevents.1770193027.DESKTOP-7L3D35J.80517.0"}
+{"time":"2026-02-04T17:17:18.609641191+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-04T17:17:18.978995115+09:00","level":"INFO","msg":"handler: closed","stream_id":"my17bm7z"}
+{"time":"2026-02-04T17:17:18.979100297+09:00","level":"INFO","msg":"sender: closed","stream_id":"my17bm7z"}
+{"time":"2026-02-04T17:17:18.979104657+09:00","level":"INFO","msg":"stream: closed","id":"my17bm7z"}

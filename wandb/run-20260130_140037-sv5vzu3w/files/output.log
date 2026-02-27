@@ -1,0 +1,24 @@
+---saving models---
+episode 1 return -257.8 average return-257.8 time_steps 1000 learning_steps 0
+episode 2 return -290.2 average return-274.0 time_steps 2000 learning_steps 0
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 197, in learn
+    returns = advantage[batch] +values[batch]
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 257, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 197, in learn
+    returns = advantage[batch] +values[batch]
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.

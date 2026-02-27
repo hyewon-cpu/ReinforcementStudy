@@ -1,0 +1,499 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Logging to Humanoid_SAC_SB3/o4n4n29e/SAC_1
+[2K---------------------------------━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3,995/100,000 [0m [ [33m0:01:34[0m < [36m0:18:39[0m , [31m86 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | 4.87e+04 |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 41       |
+|    time_elapsed    | 96       |
+|    total_timesteps | 4000     |
+| train/             |          |
+|    actor_loss      | -784     |
+|    critic_loss     | 98.9     |
+|    ent_coef        | 0.378    |
+|    ent_coef_loss   | -6.4     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 3899     |
+---------------------------------
+[2K----------------------------------━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m7,986/100,000 [0m [ [33m0:02:22[0m < [36m0:18:08[0m , [31m85 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 5.86e+04  |
+| time/              |           |
+|    episodes        | 8         |
+|    fps             | 55        |
+|    time_elapsed    | 144       |
+|    total_timesteps | 8000      |
+| train/             |           |
+|    actor_loss      | -1.93e+03 |
+|    critic_loss     | 241       |
+|    ent_coef        | 0.518     |
+|    ent_coef_loss   | 0.91      |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 7899      |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11,994/100,000 [0m [ [33m0:04:19[0m < [36m0:36:18[0m , [31m40 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 6.81e+04  |
+| time/              |           |
+|    episodes        | 12        |
+|    fps             | 45        |
+|    time_elapsed    | 261       |
+|    total_timesteps | 12000     |
+| train/             |           |
+|    actor_loss      | -2.98e+03 |
+|    critic_loss     | 445       |
+|    ent_coef        | 0.451     |
+|    ent_coef_loss   | -0.0392   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 11899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m15,988/100,000 [0m [ [33m0:05:04[0m < [36m0:15:59[0m , [31m88 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 7.68e+04  |
+| time/              |           |
+|    episodes        | 16        |
+|    fps             | 52        |
+|    time_elapsed    | 306       |
+|    total_timesteps | 16000     |
+| train/             |           |
+|    actor_loss      | -3.98e+03 |
+|    critic_loss     | 427       |
+|    ent_coef        | 0.491     |
+|    ent_coef_loss   | 0.294     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 15899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m19,993/100,000 [0m [ [33m0:05:49[0m < [36m0:15:13[0m , [31m88 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 8.35e+04  |
+| time/              |           |
+|    episodes        | 20        |
+|    fps             | 56        |
+|    time_elapsed    | 351       |
+|    total_timesteps | 20000     |
+| train/             |           |
+|    actor_loss      | -4.81e+03 |
+|    critic_loss     | 874       |
+|    ent_coef        | 0.644     |
+|    ent_coef_loss   | -0.804    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 19899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m23,985/100,000 [0m [ [33m0:07:43[0m < [36m0:16:03[0m , [31m79 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 8.72e+04  |
+| time/              |           |
+|    episodes        | 24        |
+|    fps             | 51        |
+|    time_elapsed    | 465       |
+|    total_timesteps | 24000     |
+| train/             |           |
+|    actor_loss      | -5.63e+03 |
+|    critic_loss     | 627       |
+|    ent_coef        | 0.637     |
+|    ent_coef_loss   | -0.18     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 23899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m27,989/100,000 [0m [ [33m0:08:27[0m < [36m0:13:29[0m , [31m89 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 9.05e+04  |
+| time/              |           |
+|    episodes        | 28        |
+|    fps             | 54        |
+|    time_elapsed    | 509       |
+|    total_timesteps | 28000     |
+| train/             |           |
+|    actor_loss      | -6.11e+03 |
+|    critic_loss     | 638       |
+|    ent_coef        | 0.657     |
+|    ent_coef_loss   | -0.0801   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 27899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m31,991/100,000 [0m [ [33m0:10:21[0m < [36m0:27:59[0m , [31m41 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 9.41e+04  |
+| time/              |           |
+|    episodes        | 32        |
+|    fps             | 51        |
+|    time_elapsed    | 623       |
+|    total_timesteps | 32000     |
+| train/             |           |
+|    actor_loss      | -6.72e+03 |
+|    critic_loss     | 700       |
+|    ent_coef        | 0.651     |
+|    ent_coef_loss   | 0.175     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 31899     |
+----------------------------------
+[2K---------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m35,992/100,000 [0m [ [33m0:11:07[0m < [36m0:12:27[0m , [31m86 it/s[0m ]s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | 9.66e+04 |
+| time/              |          |
+|    episodes        | 36       |
+|    fps             | 53       |
+|    time_elapsed    | 669      |
+|    total_timesteps | 36000    |
+| train/             |          |
+|    actor_loss      | -7.1e+03 |
+|    critic_loss     | 1.29e+03 |
+|    ent_coef        | 0.654    |
+|    ent_coef_loss   | 0.00912  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 35899    |
+---------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m39,997/100,000 [0m [ [33m0:11:52[0m < [36m0:11:20[0m , [31m88 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 9.9e+04   |
+| time/              |           |
+|    episodes        | 40        |
+|    fps             | 55        |
+|    time_elapsed    | 714       |
+|    total_timesteps | 40000     |
+| train/             |           |
+|    actor_loss      | -7.68e+03 |
+|    critic_loss     | 862       |
+|    ent_coef        | 0.688     |
+|    ent_coef_loss   | -0.215    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 39899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m43,986/100,000 [0m [ [33m0:13:43[0m < [36m0:11:18[0m , [31m83 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.01e+05  |
+| time/              |           |
+|    episodes        | 44        |
+|    fps             | 53        |
+|    time_elapsed    | 825       |
+|    total_timesteps | 44000     |
+| train/             |           |
+|    actor_loss      | -8.04e+03 |
+|    critic_loss     | 1.03e+03  |
+|    ent_coef        | 0.702     |
+|    ent_coef_loss   | -0.0314   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 43899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m47,986/100,000 [0m [ [33m0:14:32[0m < [36m0:10:43[0m , [31m81 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.02e+05  |
+| time/              |           |
+|    episodes        | 48        |
+|    fps             | 54        |
+|    time_elapsed    | 874       |
+|    total_timesteps | 48000     |
+| train/             |           |
+|    actor_loss      | -8.36e+03 |
+|    critic_loss     | 946       |
+|    ent_coef        | 0.71      |
+|    ent_coef_loss   | -0.0422   |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 47899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m51,997/100,000 [0m [ [33m0:16:31[0m < [36m0:19:52[0m , [31m40 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.03e+05  |
+| time/              |           |
+|    episodes        | 52        |
+|    fps             | 52        |
+|    time_elapsed    | 993       |
+|    total_timesteps | 52000     |
+| train/             |           |
+|    actor_loss      | -8.57e+03 |
+|    critic_loss     | 708       |
+|    ent_coef        | 0.702     |
+|    ent_coef_loss   | -0.171    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 51899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m55,989/100,000 [0m [ [33m0:17:21[0m < [36m0:09:31[0m , [31m77 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.04e+05  |
+| time/              |           |
+|    episodes        | 56        |
+|    fps             | 53        |
+|    time_elapsed    | 1043      |
+|    total_timesteps | 56000     |
+| train/             |           |
+|    actor_loss      | -8.75e+03 |
+|    critic_loss     | 621       |
+|    ent_coef        | 0.702     |
+|    ent_coef_loss   | -0.135    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 55899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m59,995/100,000 [0m [ [33m0:18:11[0m < [36m0:08:42[0m , [31m77 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.05e+05  |
+| time/              |           |
+|    episodes        | 60        |
+|    fps             | 54        |
+|    time_elapsed    | 1093      |
+|    total_timesteps | 60000     |
+| train/             |           |
+|    actor_loss      | -8.89e+03 |
+|    critic_loss     | 1.13e+03  |
+|    ent_coef        | 0.623     |
+|    ent_coef_loss   | 0.0946    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 59899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m63,990/100,000 [0m [ [33m0:20:04[0m < [36m0:06:52[0m , [31m87 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.06e+05  |
+| time/              |           |
+|    episodes        | 64        |
+|    fps             | 53        |
+|    time_elapsed    | 1206      |
+|    total_timesteps | 64000     |
+| train/             |           |
+|    actor_loss      | -9.27e+03 |
+|    critic_loss     | 820       |
+|    ent_coef        | 0.616     |
+|    ent_coef_loss   | -0.187    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 63899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m67,984/100,000 [0m [ [33m0:20:49[0m < [36m0:06:07[0m , [31m87 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.07e+05  |
+| time/              |           |
+|    episodes        | 68        |
+|    fps             | 54        |
+|    time_elapsed    | 1251      |
+|    total_timesteps | 68000     |
+| train/             |           |
+|    actor_loss      | -9.38e+03 |
+|    critic_loss     | 1.6e+03   |
+|    ent_coef        | 0.598     |
+|    ent_coef_loss   | 0.0432    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 67899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m71,994/100,000 [0m [ [33m0:22:47[0m < [36m0:11:42[0m , [31m40 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.07e+05  |
+| time/              |           |
+|    episodes        | 72        |
+|    fps             | 52        |
+|    time_elapsed    | 1369      |
+|    total_timesteps | 72000     |
+| train/             |           |
+|    actor_loss      | -9.52e+03 |
+|    critic_loss     | 522       |
+|    ent_coef        | 0.586     |
+|    ent_coef_loss   | -0.114    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 71899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m75,995/100,000 [0m [ [33m0:23:34[0m < [36m0:04:41[0m , [31m86 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.08e+05  |
+| time/              |           |
+|    episodes        | 76        |
+|    fps             | 53        |
+|    time_elapsed    | 1416      |
+|    total_timesteps | 76000     |
+| train/             |           |
+|    actor_loss      | -9.66e+03 |
+|    critic_loss     | 1.24e+03  |
+|    ent_coef        | 0.582     |
+|    ent_coef_loss   | 0.251     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 75899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m79,994/100,000 [0m [ [33m0:24:21[0m < [36m0:03:59[0m , [31m84 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.09e+05  |
+| time/              |           |
+|    episodes        | 80        |
+|    fps             | 54        |
+|    time_elapsed    | 1462      |
+|    total_timesteps | 80000     |
+| train/             |           |
+|    actor_loss      | -9.82e+03 |
+|    critic_loss     | 1.03e+03  |
+|    ent_coef        | 0.577     |
+|    ent_coef_loss   | 0.208     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 79899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m83,983/100,000 [0m [ [33m0:25:55[0m < [36m0:02:57[0m , [31m91 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.09e+05  |
+| time/              |           |
+|    episodes        | 84        |
+|    fps             | 53        |
+|    time_elapsed    | 1557      |
+|    total_timesteps | 84000     |
+| train/             |           |
+|    actor_loss      | -9.94e+03 |
+|    critic_loss     | 766       |
+|    ent_coef        | 0.57      |
+|    ent_coef_loss   | 0.149     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 83899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━[0m [32m87,991/100,000 [0m [ [33m0:26:39[0m < [36m0:02:11[0m , [31m92 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.1e+05   |
+| time/              |           |
+|    episodes        | 88        |
+|    fps             | 54        |
+|    time_elapsed    | 1601      |
+|    total_timesteps | 88000     |
+| train/             |           |
+|    actor_loss      | -9.93e+03 |
+|    critic_loss     | 425       |
+|    ent_coef        | 0.545     |
+|    ent_coef_loss   | -0.189    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 87899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━[0m [32m91,992/100,000 [0m [ [33m0:28:22[0m < [36m0:03:14[0m , [31m41 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.1e+05   |
+| time/              |           |
+|    episodes        | 92        |
+|    fps             | 53        |
+|    time_elapsed    | 1704      |
+|    total_timesteps | 92000     |
+| train/             |           |
+|    actor_loss      | -1.01e+04 |
+|    critic_loss     | 1.02e+03  |
+|    ent_coef        | 0.532     |
+|    ent_coef_loss   | -0.539    |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 91899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━[0m [32m95,983/100,000 [0m [ [33m0:29:06[0m < [36m0:00:45[0m , [31m90 it/s[0m ]s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.11e+05  |
+| time/              |           |
+|    episodes        | 96        |
+|    fps             | 54        |
+|    time_elapsed    | 1748      |
+|    total_timesteps | 96000     |
+| train/             |           |
+|    actor_loss      | -1.02e+04 |
+|    critic_loss     | 1.22e+03  |
+|    ent_coef        | 0.503     |
+|    ent_coef_loss   | 0.158     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 95899     |
+----------------------------------
+[2K----------------------------------━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m [32m99,998/100,000 [0m [ [33m0:29:53[0m < [36m0:00:01[0m , [31m84 it/s[0m ]1m83 it/s[0m ]
+| rollout/           |           |
+|    ep_len_mean     | 1e+03     |
+|    ep_rew_mean     | 1.11e+05  |
+| time/              |           |
+|    episodes        | 100       |
+|    fps             | 55        |
+|    time_elapsed    | 1795      |
+|    total_timesteps | 100000    |
+| train/             |           |
+|    actor_loss      | -1.03e+04 |
+|    critic_loss     | 726       |
+|    ent_coef        | 0.49      |
+|    ent_coef_loss   | 0.234     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 99899     |
+----------------------------------
+[2K[35m 100%[0m [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m100,000/100,000 [0m [ [33m0:29:53[0m < [36m0:00:00[0m , [31m84 it/s[0m ][31m84 it/s[0m ]
+[?25h
+Traceback (most recent call last):
+  File "/home/hyewon/RL/humanoid.py", line 27, in <module>
+    mean_reward, std_reward = evaluate_policy(model, model.get_env(), n_eval_episodes=10)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/evaluation.py", line 97, in evaluate_policy
+    new_observations, rewards, dones, infos = env.step(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step
+    return self.step_wait()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 59, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(  # type: ignore[assignment]
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 513, in step
+    obs, reward, terminated, truncated, info = super().step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 327, in step
+    return self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 369, in step
+    self._capture_frame()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 322, in _capture_frame
+    frame = self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 409, in render
+    return super().render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 303, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_env.py", line 158, in render
+    return self.mujoco_renderer.render(self.render_mode)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 765, in render
+    return viewer.render(render_mode=render_mode, camera_id=self.camera_id)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 266, in render
+    mujoco.mjr_render(self.viewport, self.scn, self.con)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/humanoid.py", line 27, in <module>
+    mean_reward, std_reward = evaluate_policy(model, model.get_env(), n_eval_episodes=10)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/evaluation.py", line 97, in evaluate_policy
+    new_observations, rewards, dones, infos = env.step(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step
+    return self.step_wait()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 59, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(  # type: ignore[assignment]
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 513, in step
+    obs, reward, terminated, truncated, info = super().step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 327, in step
+    return self.env.step(action)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 369, in step
+    self._capture_frame()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/rendering.py", line 322, in _capture_frame
+    frame = self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 409, in render
+    return super().render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/core.py", line 337, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/wrappers/common.py", line 303, in render
+    return self.env.render()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_env.py", line 158, in render
+    return self.mujoco_renderer.render(self.render_mode)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 765, in render
+    return viewer.render(render_mode=render_mode, camera_id=self.camera_id)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/gymnasium/envs/mujoco/mujoco_rendering.py", line 266, in render
+    mujoco.mjr_render(self.viewport, self.scn, self.con)
+KeyboardInterrupt

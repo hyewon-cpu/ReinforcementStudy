@@ -1,0 +1,14 @@
+{"time":"2026-02-06T15:30:44.155603222+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-06T15:30:44.629064627+09:00","level":"INFO","msg":"stream: created new stream","id":"4upahxsr"}
+{"time":"2026-02-06T15:30:44.629366506+09:00","level":"INFO","msg":"handler: started","stream_id":"4upahxsr"}
+{"time":"2026-02-06T15:30:44.630540194+09:00","level":"INFO","msg":"stream: started","id":"4upahxsr"}
+{"time":"2026-02-06T15:30:44.631213879+09:00","level":"INFO","msg":"writer: started","stream_id":"4upahxsr"}
+{"time":"2026-02-06T15:30:44.631358854+09:00","level":"INFO","msg":"sender: started","stream_id":"4upahxsr"}
+{"time":"2026-02-06T15:30:55.889859423+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-06T15:30:55.889928661+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/4upahxsr/PPO_1\")","namespace":""}
+{"time":"2026-02-06T15:30:55.890233936+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/4upahxsr/PPO_1/events.out.tfevents.1770359445.DESKTOP-7L3D35J.89604.0","runPath":"HumanoidStandup/Humanoid_SB3_PPO/4upahxsr/PPO_1/events.out.tfevents.1770359445.DESKTOP-7L3D35J.89604.0"}
+{"time":"2026-02-06T15:31:35.911317396+09:00","level":"INFO","msg":"stream: closing","id":"4upahxsr"}
+{"time":"2026-02-06T15:31:36.562156389+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-06T15:31:36.896853022+09:00","level":"INFO","msg":"handler: closed","stream_id":"4upahxsr"}
+{"time":"2026-02-06T15:31:36.896925976+09:00","level":"INFO","msg":"sender: closed","stream_id":"4upahxsr"}
+{"time":"2026-02-06T15:31:36.896942343+09:00","level":"INFO","msg":"stream: closed","id":"4upahxsr"}

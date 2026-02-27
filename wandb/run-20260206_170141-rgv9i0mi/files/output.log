@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 138, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 124, in main
+    model = PPO.load(str(model_path), env=env, verbose=1)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/base_class.py", line 681, in load
+    data, params, pytorch_variables = load_from_zip_file(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 403, in load_from_zip_file
+    file = open_path(load_path, "r", verbose=verbose, suffix="zip")
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/functools.py", line 889, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 240, in open_path_str
+    return open_path_pathlib(pathlib.Path(path), mode, verbose, suffix)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 264, in open_path_pathlib
+    return open_path(path.open("rb"), mode, verbose, suffix)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+IsADirectoryError: [Errno 21] Is a directory: '/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/lbfzmftm'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 138, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 124, in main
+    model = PPO.load(str(model_path), env=env, verbose=1)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/base_class.py", line 681, in load
+    data, params, pytorch_variables = load_from_zip_file(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 403, in load_from_zip_file
+    file = open_path(load_path, "r", verbose=verbose, suffix="zip")
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/functools.py", line 889, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 240, in open_path_str
+    return open_path_pathlib(pathlib.Path(path), mode, verbose, suffix)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/save_util.py", line 264, in open_path_pathlib
+    return open_path(path.open("rb"), mode, verbose, suffix)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+IsADirectoryError: [Errno 21] Is a directory: '/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/lbfzmftm'

@@ -1,0 +1,23 @@
+---saving models---
+episode 1 return -774.0 average return-774.0 time_steps 1000 learning_steps 0
+episode 2 return -867.4 average return-820.7 time_steps 2000 learning_steps 0
+episode 3 return -4374.8 average return-2005.4 time_steps 3000 learning_steps 1
+episode 4 return -4294.1 average return-2577.6 time_steps 4000 learning_steps 1
+episode 5 return -27880.3 average return-7638.1 time_steps 5000 learning_steps 2
+episode 6 return -29396.4 average return-11264.5 time_steps 6000 learning_steps 2
+episode 7 return -78895.8 average return-20926.1 time_steps 7000 learning_steps 3
+episode 8 return -93042.7 average return-29940.7 time_steps 8000 learning_steps 3
+episode 9 return -303232.7 average return-60306.5 time_steps 9000 learning_steps 4
+episode 10 return -392975.5 average return-93573.4 time_steps 10000 learning_steps 4
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 248, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 168, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 248, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 168, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt

@@ -1,0 +1,200 @@
+_current_progress_remaining:
+    value: 1
+_custom_logger:
+    value: "False"
+_episode_num:
+    value: 0
+_last_episode_starts:
+    value: '[ True  True  True  True  True  True  True  True]'
+_last_obs:
+    value: |-
+        [[-0.25943357  1.1526484   1.0680772  ...  0.          0.
+           0.        ]
+         [-0.8369587   0.7980873  -0.8793598  ...  0.          0.
+           0.        ]
+         [ 1.0599856  -0.37481737  0.45966867 ...  0.          0.
+           0.        ]
+         ...
+         [-0.5949722  -0.28377527 -1.1450001  ...  0.          0.
+           0.        ]
+         [ 0.51905763 -0.9980253   1.0407907  ...  0.          0.
+           0.        ]
+         [-0.39307362 -0.9303344   0.14333591 ...  0.          0.
+           0.        ]]
+_last_original_obs:
+    value: |-
+        [[ 1.06621417e-01  1.00965331e+00  4.39218295e-03 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]
+         [ 1.04070307e-01  1.00646721e+00 -7.62750643e-03 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]
+         [ 1.12449708e-01  9.95927434e-01  6.37051312e-04 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]
+         ...
+         [ 1.05139238e-01  9.96745543e-01 -9.26705353e-03 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]
+         [ 1.10060258e-01  9.90327258e-01  4.22376832e-03 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]
+         [ 1.06031087e-01  9.90935532e-01 -1.31537194e-03 ...  0.00000000e+00
+           0.00000000e+00  0.00000000e+00]]
+_logger:
+    value: <stable_baselines3.common.logger.Logger object at 0x78e6928eb340>
+_n_updates:
+    value: 0
+_num_timesteps_at_start:
+    value: 0
+_stats_window_size:
+    value: 100
+_total_timesteps:
+    value: 3000000
+_vec_normalize_env:
+    value: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x78e6fbe33d30>
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            k60e6hdc3yqinr6gl4u96s8agfxn8khf:
+                codePath: HumanoidStandup/humanoid_ppo.py
+                codePathLocal: HumanoidStandup/humanoid_ppo.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "55262609408"
+                email: hyewon@tonedio.io
+                executable: /home/hyewon/.pyenv/versions/3.10.14/bin/python
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-8a0efd8e-9f5f-32a3-ca7b-8c83f15efe80
+                host: DESKTOP-7L3D35J
+                memory:
+                    total: "16609562624"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31
+                program: /home/hyewon/RL/HumanoidStandup/humanoid_ppo.py
+                python: CPython 3.10.14
+                root: /home/hyewon/RL
+                startedAt: "2026-02-06T06:51:17.130500Z"
+                writerId: k60e6hdc3yqinr6gl4u96s8agfxn8khf
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 22
+                - 35
+            "4": 3.10.14
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+action_noise:
+    value: None
+action_space:
+    value: Box(-0.4, 0.4, (17,), float32)
+algo:
+    value: PPO
+batch_size:
+    value: 64
+clip_range:
+    value: FloatSchedule(ConstantSchedule(val=0.2))
+clip_range_vf:
+    value: None
+device:
+    value: cuda
+ent_coef:
+    value: 0.01
+env:
+    value: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x78e6fbe33d30>
+ep_info_buffer:
+    value: deque([], maxlen=100)
+ep_success_buffer:
+    value: deque([], maxlen=100)
+gae_lambda:
+    value: 0.95
+gamma:
+    value: 0.99
+learning_rate:
+    value: 0.0003
+lr_schedule:
+    value: FloatSchedule(ConstantSchedule(val=0.0003))
+max_grad_norm:
+    value: 0.5
+n_envs:
+    value: 8
+n_epochs:
+    value: 10
+n_steps:
+    value: 2048
+normalize_advantage:
+    value: "True"
+num_timesteps:
+    value: 0
+observation_space:
+    value: Box(-inf, inf, (348,), float64)
+policy:
+    value: |-
+        ActorCriticPolicy(
+          (features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (pi_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (vf_features_extractor): FlattenExtractor(
+            (flatten): Flatten(start_dim=1, end_dim=-1)
+          )
+          (mlp_extractor): MlpExtractor(
+            (policy_net): Sequential(
+              (0): Linear(in_features=348, out_features=512, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=512, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=128, bias=True)
+              (5): ReLU()
+            )
+            (value_net): Sequential(
+              (0): Linear(in_features=348, out_features=512, bias=True)
+              (1): ReLU()
+              (2): Linear(in_features=512, out_features=256, bias=True)
+              (3): ReLU()
+              (4): Linear(in_features=256, out_features=128, bias=True)
+              (5): ReLU()
+            )
+          )
+          (action_net): Linear(in_features=128, out_features=17, bias=True)
+          (value_net): Linear(in_features=128, out_features=1, bias=True)
+        )
+policy_class:
+    value: <class 'stable_baselines3.common.policies.ActorCriticPolicy'>
+policy_kwargs:
+    value: '{''net_arch'': [512, 256, 128], ''activation_fn'': <class ''torch.nn.modules.activation.ReLU''>}'
+rollout_buffer:
+    value: <stable_baselines3.common.buffers.RolloutBuffer object at 0x78e6fa7b0be0>
+rollout_buffer_class:
+    value: <class 'stable_baselines3.common.buffers.RolloutBuffer'>
+rollout_buffer_kwargs:
+    value: '{}'
+sde_sample_freq:
+    value: -1
+seed:
+    value: None
+start_time:
+    value: 1770360679364194866
+target_kl:
+    value: None
+tensorboard_log:
+    value: /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/2igpwrxm
+use_sde:
+    value: "False"
+verbose:
+    value: 1
+vf_coef:
+    value: 0.5

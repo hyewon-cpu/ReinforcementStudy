@@ -1,0 +1,11 @@
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 72, in <module>
+    class WandbReturnCallback(BaseCallback):
+NameError: name 'BaseCallback' is not defined. Did you mean: 'WandbCallback'?
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 72, in <module>
+    class WandbReturnCallback(BaseCallback):
+NameError: name 'BaseCallback' is not defined. Did you mean: 'WandbCallback'?

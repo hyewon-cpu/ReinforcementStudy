@@ -1,0 +1,179 @@
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/sbyglp1y/PPO_10
+
+
+
+
+
+
+
+
+--------------------------------------
+| rollout/                |          |
+|    ep_len_mean          | 2e+03    |
+|    ep_rew_mean          | 4.65e+05 |
+| time/                   |          |
+|    fps                  | 3602     |
+|    iterations           | 4        |
+|    time_elapsed         | 18       |
+|    total_timesteps      | 65536    |
+| train/                  |          |
+|    approx_kl            | 1.136259 |
+|    clip_fraction        | 0.863    |
+|    clip_range           | 0.1      |
+|    entropy_loss         | 1.46     |
+|    explained_variance   | 0.991    |
+|    learning_rate        | 0.0003   |
+|    loss                 | -0.039   |
+|    n_updates            | 12250    |
+|    policy_gradient_loss | -0.0231  |
+|    std                  | 0.226    |
+|    value_loss           | 0.00647  |
+--------------------------------------
+
+
+
+
+
+
+
+
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 2e+03     |
+|    ep_rew_mean          | 4.69e+05  |
+| time/                   |           |
+|    fps                  | 3541      |
+|    iterations           | 8         |
+|    time_elapsed         | 37        |
+|    total_timesteps      | 131072    |
+| train/                  |           |
+|    approx_kl            | 1.9142447 |
+|    clip_fraction        | 0.865     |
+|    clip_range           | 0.1       |
+|    entropy_loss         | 1.55      |
+|    explained_variance   | 0.992     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.0411   |
+|    n_updates            | 12290     |
+|    policy_gradient_loss | -0.0245   |
+|    std                  | 0.225     |
+|    value_loss           | 0.0059    |
+---------------------------------------
+
+
+
+
+
+
+
+
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 2e+03     |
+|    ep_rew_mean          | 4.89e+05  |
+| time/                   |           |
+|    fps                  | 3562      |
+|    iterations           | 12        |
+|    time_elapsed         | 55        |
+|    total_timesteps      | 196608    |
+| train/                  |           |
+|    approx_kl            | 1.0176303 |
+|    clip_fraction        | 0.857     |
+|    clip_range           | 0.1       |
+|    entropy_loss         | 1.6       |
+|    explained_variance   | 0.993     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.0342   |
+|    n_updates            | 12330     |
+|    policy_gradient_loss | -0.0189   |
+|    std                  | 0.225     |
+|    value_loss           | 0.00638   |
+---------------------------------------
+
+
+
+
+
+
+
+
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 2e+03     |
+|    ep_rew_mean          | 5.16e+05  |
+| time/                   |           |
+|    fps                  | 3619      |
+|    iterations           | 16        |
+|    time_elapsed         | 72        |
+|    total_timesteps      | 262144    |
+| train/                  |           |
+|    approx_kl            | 0.8608613 |
+|    clip_fraction        | 0.85      |
+|    clip_range           | 0.1       |
+|    entropy_loss         | 1.64      |
+|    explained_variance   | 0.992     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.033    |
+|    n_updates            | 12370     |
+|    policy_gradient_loss | -0.0186   |
+|    std                  | 0.224     |
+|    value_loss           | 0.00588   |
+---------------------------------------
+
+
+
+
+
+
+
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 328, in <module>
+    resume_train(param, model_id, reward_type = reward_type)
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 250, in resume_train
+    model.learn(total_timesteps=param["total_timesteps"], log_interval = 4,  callback = [WandbCallback(), video_cb], progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 218, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 221, in step
+    self.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 385, in step_async
+    self.venv.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 385, in step_async
+    self.venv.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 133, in step_async
+    remote.send(("step", action))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 328, in <module>
+    resume_train(param, model_id, reward_type = reward_type)
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 250, in resume_train
+    model.learn(total_timesteps=param["total_timesteps"], log_interval = 4,  callback = [WandbCallback(), video_cb], progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 218, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 221, in step
+    self.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 385, in step_async
+    self.venv.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 385, in step_async
+    self.venv.step_async(actions)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 133, in step_async
+    remote.send(("step", action))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+KeyboardInterrupt
+[35m   3%[39m [38m━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m [32m322,720/10,000,000 [39m [ [33m0:01:28[39m < [36m0:41:42[39m , [31m3,869 it/s[39m ]

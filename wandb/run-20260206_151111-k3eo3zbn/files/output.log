@@ -1,0 +1,195 @@
+Using cuda device
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to /home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/k3eo3zbn/PPO_1
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py:418: UserWarning: Training and eval env are not of the same type<stable_baselines3.common.vec_env.vec_normalize.VecNormalize object at 0x7fe501f4e020> != <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at 0x7fe501f4ece0>
+  warnings.warn("Training and eval env are not of the same type" f"{self.training_env} != {self.eval_env}")
+[2K----------------------------------------[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m65,216/3,000,000 [0m [ [33m0:00:57[0m < [36m0:34:29[0m , [31m1,419 it/s[0m ]s[0m ]
+| rollout/                |            |
+|    ep_len_mean          | 1e+03      |
+|    ep_rew_mean          | 4.12e+04   |
+| time/                   |            |
+|    fps                  | 1143       |
+|    iterations           | 4          |
+|    time_elapsed         | 57         |
+|    total_timesteps      | 65536      |
+| train/                  |            |
+|    approx_kl            | 0.32182488 |
+|    clip_fraction        | 0.705      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -24.8      |
+|    explained_variance   | 0.461      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.391     |
+|    n_updates            | 30         |
+|    policy_gradient_loss | -0.102     |
+|    std                  | 1.06       |
+|    value_loss           | 0.0075     |
+----------------------------------------
+[2K---------------------------------------[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m130,560/3,000,000 [0m [ [33m0:02:03[0m < [36m0:32:40[0m , [31m1,464 it/s[0m ]s[0m ]
+| rollout/                |           |
+|    ep_len_mean          | 1e+03     |
+|    ep_rew_mean          | 4.86e+04  |
+| time/                   |           |
+|    fps                  | 1056      |
+|    iterations           | 8         |
+|    time_elapsed         | 124       |
+|    total_timesteps      | 131072    |
+| train/                  |           |
+|    approx_kl            | 0.5943035 |
+|    clip_fraction        | 0.778     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -26.8     |
+|    explained_variance   | 0.646     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.396    |
+|    n_updates            | 70        |
+|    policy_gradient_loss | -0.103    |
+|    std                  | 1.19      |
+|    value_loss           | 0.00955   |
+---------------------------------------
+[2K--------------------------------------━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m196,400/3,000,000 [0m [ [33m0:03:11[0m < [36m0:34:51[0m , [31m1,341 it/s[0m ]s[0m ]
+| rollout/                |          |
+|    ep_len_mean          | 1e+03    |
+|    ep_rew_mean          | 6e+04    |
+| time/                   |          |
+|    fps                  | 1026     |
+|    iterations           | 12       |
+|    time_elapsed         | 191      |
+|    total_timesteps      | 196608   |
+| train/                  |          |
+|    approx_kl            | 0.666174 |
+|    clip_fraction        | 0.785    |
+|    clip_range           | 0.2      |
+|    entropy_loss         | -29.1    |
+|    explained_variance   | 0.872    |
+|    learning_rate        | 0.0003   |
+|    loss                 | -0.428   |
+|    n_updates            | 110      |
+|    policy_gradient_loss | -0.0968  |
+|    std                  | 1.36     |
+|    value_loss           | 0.00903  |
+--------------------------------------
+[2K---------------------------------------━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m261,800/3,000,000 [0m [ [33m0:04:19[0m < [36m0:32:35[0m , [31m1,401 it/s[0m ]s[0m ]
+| rollout/                |           |
+|    ep_len_mean          | 1e+03     |
+|    ep_rew_mean          | 6.9e+04   |
+| time/                   |           |
+|    fps                  | 1010      |
+|    iterations           | 16        |
+|    time_elapsed         | 259       |
+|    total_timesteps      | 262144    |
+| train/                  |           |
+|    approx_kl            | 0.8549063 |
+|    clip_fraction        | 0.793     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -31.6     |
+|    explained_variance   | 0.924     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.438    |
+|    n_updates            | 150       |
+|    policy_gradient_loss | -0.0955   |
+|    std                  | 1.58      |
+|    value_loss           | 0.00682   |
+---------------------------------------
+[2K----------------------------------------━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m327,576/3,000,000 [0m [ [33m0:05:31[0m < [36m0:34:01[0m , [31m1,310 it/s[0m ]
+| rollout/                |            |
+|    ep_len_mean          | 1e+03      |
+|    ep_rew_mean          | 7.45e+04   |
+| time/                   |            |
+|    fps                  | 989        |
+|    iterations           | 20         |
+|    time_elapsed         | 331        |
+|    total_timesteps      | 327680     |
+| train/                  |            |
+|    approx_kl            | 0.84088063 |
+|    clip_fraction        | 0.793      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -34.3      |
+|    explained_variance   | 0.927      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.477     |
+|    n_updates            | 190        |
+|    policy_gradient_loss | -0.0898    |
+|    std                  | 1.86       |
+|    value_loss           | 0.00554    |
+----------------------------------------
+[2K---------------------------------------━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m393,024/3,000,000 [0m [ [33m0:06:36[0m < [36m0:31:58[0m , [31m1,360 it/s[0m ]
+| rollout/                |           |
+|    ep_len_mean          | 1e+03     |
+|    ep_rew_mean          | 7.97e+04  |
+| time/                   |           |
+|    fps                  | 990       |
+|    iterations           | 24        |
+|    time_elapsed         | 397       |
+|    total_timesteps      | 393216    |
+| train/                  |           |
+|    approx_kl            | 0.8268454 |
+|    clip_fraction        | 0.789     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -37       |
+|    explained_variance   | 0.929     |
+|    learning_rate        | 0.0003    |
+|    loss                 | -0.494    |
+|    n_updates            | 230       |
+|    policy_gradient_loss | -0.0905   |
+|    std                  | 2.17      |
+|    value_loss           | 0.00731   |
+---------------------------------------
+[2KTraceback (most recent call last):━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+[2K  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 101, in <module>5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    main()
+[2K  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 88, in main[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    model.learn(total_timesteps=3000000, log_interval = 4,  callback = [WandbCallback(), eval_callback], progress_bar = True)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 224, in collect_rollouts━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    if not callback.on_step():
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    continue_training = callback.on_step() and continue_training
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    continue_training = callback.on_step() and continue_training
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    return self._on_step()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 453, in _on_step━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    sync_envs_normalization(self.training_env, self.eval_env)
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/__init__.py", line 73, in sync_envs_normalization━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+    assert isinstance(eval_env_tmp, VecNormalize), (
+[2KAssertionError: Error while synchronizing normalization stats: expected the eval env to be a VecNormalize but got <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at ━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+0x7fe501f4ece0> instead. This is probably due to the training env not being wrapped the same way as the evaluation env. Training env type: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize
+object at 0x7fe501f4e020>.
+[2KTraceback (most recent call last):━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 101, in <module>
+    main()
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 88, in main
+    model.learn(total_timesteps=3000000, log_interval = 4,  callback = [WandbCallback(), eval_callback], progress_bar = True)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 224, in collect_rollouts
+    if not callback.on_step():
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 223, in _on_step
+    continue_training = callback.on_step() and continue_training
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/callbacks.py", line 453, in _on_step
+    sync_envs_normalization(self.training_env, self.eval_env)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/vec_env/__init__.py", line 73, in sync_envs_normalization
+    assert isinstance(eval_env_tmp, VecNormalize), (
+AssertionError: Error while synchronizing normalization stats: expected the eval env to be a VecNormalize but got <stable_baselines3.common.vec_env.vec_video_recorder.VecVideoRecorder object at
+0x7fe501f4ece0> instead. This is probably due to the training env not being wrapped the same way as the evaluation env. Training env type: <stable_baselines3.common.vec_env.vec_normalize.VecNormalize
+object at 0x7fe501f4e020>.
+[35m  13%[0m [38;2;249;38;114m━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m399,824/3,000,000 [0m [ [33m0:06:52[0m < [36m0:41:27[0m , [31m1,046 it/s[0m ]

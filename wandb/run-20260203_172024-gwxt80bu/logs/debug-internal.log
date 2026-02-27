@@ -1,0 +1,11 @@
+{"time":"2026-02-03T17:20:25.239332024+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-03T17:20:25.649305347+09:00","level":"INFO","msg":"stream: created new stream","id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:25.649363529+09:00","level":"INFO","msg":"handler: started","stream_id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:25.649477749+09:00","level":"INFO","msg":"stream: started","id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:25.649535074+09:00","level":"INFO","msg":"sender: started","stream_id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:25.64958437+09:00","level":"INFO","msg":"writer: started","stream_id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:44.465052668+09:00","level":"INFO","msg":"stream: closing","id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:44.999057882+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-03T17:20:45.282430425+09:00","level":"INFO","msg":"handler: closed","stream_id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:45.283241708+09:00","level":"INFO","msg":"sender: closed","stream_id":"gwxt80bu"}
+{"time":"2026-02-03T17:20:45.283309526+09:00","level":"INFO","msg":"stream: closed","id":"gwxt80bu"}

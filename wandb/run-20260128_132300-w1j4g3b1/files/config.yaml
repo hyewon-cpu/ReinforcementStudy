@@ -1,0 +1,59 @@
+_wandb:
+    value:
+        cli_version: 0.24.0
+        e:
+            o1t1gdume5psc764mc6z38igftz4j3gt:
+                codePath: LunarLander_stable-baseline3.py
+                codePathLocal: LunarLander_stable-baseline3.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "53734400000"
+                email: hyewon@tonedio.io
+                executable: /home/hyewon/.pyenv/versions/3.10.14/bin/python
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-8a0efd8e-9f5f-32a3-ca7b-8c83f15efe80
+                host: DESKTOP-7L3D35J
+                memory:
+                    total: "16609562624"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31
+                program: /home/hyewon/RL/LunarLander_stable-baseline3.py
+                python: CPython 3.10.14
+                root: /home/hyewon/RL
+                startedAt: "2026-01-28T04:23:00.662626Z"
+                writerId: o1t1gdume5psc764mc6z38igftz4j3gt
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 16
+                - 35
+            "4": 3.10.14
+            "5": 0.24.0
+            "12": 0.24.0
+            "13": linux-x86_64
+batch_size:
+    value: 32
+buffer_size:
+    value: 1000000
+gradient_steps:
+    value: 1
+learning_rate:
+    value: 0.0001
+target_update_interval:
+    value: 10000
+train_freq:
+    value: 4

@@ -1,0 +1,14 @@
+{"time":"2026-02-05T10:41:26.92296593+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-05T10:41:27.499369093+09:00","level":"INFO","msg":"stream: created new stream","id":"vtbzabws"}
+{"time":"2026-02-05T10:41:27.499558252+09:00","level":"INFO","msg":"handler: started","stream_id":"vtbzabws"}
+{"time":"2026-02-05T10:41:27.499938754+09:00","level":"INFO","msg":"stream: started","id":"vtbzabws"}
+{"time":"2026-02-05T10:41:27.500140814+09:00","level":"INFO","msg":"writer: started","stream_id":"vtbzabws"}
+{"time":"2026-02-05T10:41:27.50017231+09:00","level":"INFO","msg":"sender: started","stream_id":"vtbzabws"}
+{"time":"2026-02-05T10:41:38.937821461+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-05T10:41:38.937882356+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/SAC_halfcheetah_runs/vtbzabws/SAC_1\")","namespace":""}
+{"time":"2026-02-05T10:41:38.938101904+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/SAC_halfcheetah_runs/vtbzabws/SAC_1/events.out.tfevents.1770255688.DESKTOP-7L3D35J.11258.0","runPath":"SAC_halfcheetah_runs/vtbzabws/SAC_1/events.out.tfevents.1770255688.DESKTOP-7L3D35J.11258.0"}
+{"time":"2026-02-05T10:46:46.604619239+09:00","level":"INFO","msg":"stream: closing","id":"vtbzabws"}
+{"time":"2026-02-05T10:46:47.262785872+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-05T10:46:48.548186649+09:00","level":"INFO","msg":"handler: closed","stream_id":"vtbzabws"}
+{"time":"2026-02-05T10:46:48.548310087+09:00","level":"INFO","msg":"sender: closed","stream_id":"vtbzabws"}
+{"time":"2026-02-05T10:46:48.548322014+09:00","level":"INFO","msg":"stream: closed","id":"vtbzabws"}

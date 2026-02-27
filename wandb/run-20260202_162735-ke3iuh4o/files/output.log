@@ -1,0 +1,25 @@
+Using cuda device
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 76, in <module>
+    main("HalfCheetah-v5")
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 62, in main
+    model = PPO("MlpPolicy", vec_env, verbose=1, learning_rate = config["learning_rate"], n_steps=config["n_steps"], batch_size = config["batch_size"], n_epochs = config["n_epochs"],
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 171, in __init__
+    self._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 174, in _setup_model
+    super()._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 135, in _setup_model
+    self.policy = self.policy_class(  # type: ignore[assignment]
+TypeError: stable_baselines3.common.policies.ActorCriticPolicy() argument after ** must be a mapping, not str
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 76, in <module>
+    main("HalfCheetah-v5")
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 62, in main
+    model = PPO("MlpPolicy", vec_env, verbose=1, learning_rate = config["learning_rate"], n_steps=config["n_steps"], batch_size = config["batch_size"], n_epochs = config["n_epochs"],
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 171, in __init__
+    self._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 174, in _setup_model
+    super()._setup_model()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 135, in _setup_model
+    self.policy = self.policy_class(  # type: ignore[assignment]
+TypeError: stable_baselines3.common.policies.ActorCriticPolicy() argument after ** must be a mapping, not str

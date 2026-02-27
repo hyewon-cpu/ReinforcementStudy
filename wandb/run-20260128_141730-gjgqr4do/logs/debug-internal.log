@@ -1,0 +1,21 @@
+{"time":"2026-01-28T14:17:30.305714302+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T14:17:30.700270006+09:00","level":"INFO","msg":"stream: created new stream","id":"gjgqr4do"}
+{"time":"2026-01-28T14:17:30.700463288+09:00","level":"INFO","msg":"handler: started","stream_id":"gjgqr4do"}
+{"time":"2026-01-28T14:17:30.700517838+09:00","level":"INFO","msg":"stream: started","id":"gjgqr4do"}
+{"time":"2026-01-28T14:17:30.700556402+09:00","level":"INFO","msg":"writer: started","stream_id":"gjgqr4do"}
+{"time":"2026-01-28T14:17:30.700637503+09:00","level":"INFO","msg":"sender: started","stream_id":"gjgqr4do"}
+{"time":"2026-01-28T14:17:42.021405651+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-28T14:17:42.021544774+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/gjgqr4do/DQN_1\")","namespace":""}
+{"time":"2026-01-28T14:17:42.022001888+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/gjgqr4do/DQN_1/events.out.tfevents.1769577452.DESKTOP-7L3D35J.69162.0","runPath":"runs/gjgqr4do/DQN_1/events.out.tfevents.1769577452.DESKTOP-7L3D35J.69162.0"}
+{"time":"2026-01-28T14:17:42.024737043+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":243}
+{"time":"2026-01-28T14:17:42.0247466+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2026-01-28T14:17:42.025745358+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":40835,"InitialNumber":243,"Count":1}}
+{"time":"2026-01-28T14:17:42.026076484+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":276}
+{"time":"2026-01-28T14:17:42.026301526+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":44672,"InitialNumber":276,"Count":37}}
+{"time":"2026-01-28T14:17:42.026531066+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":37}
+{"time":"2026-01-28T14:25:16.549703796+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-28T14:25:16.7996196+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-28T14:25:16.807276695+09:00","level":"INFO","msg":"stream: closing","id":"gjgqr4do"}
+{"time":"2026-01-28T14:25:16.807306016+09:00","level":"INFO","msg":"handler: closed","stream_id":"gjgqr4do"}
+{"time":"2026-01-28T14:25:16.807337244+09:00","level":"INFO","msg":"sender: closed","stream_id":"gjgqr4do"}
+{"time":"2026-01-28T14:25:16.807341541+09:00","level":"INFO","msg":"stream: closed","id":"gjgqr4do"}

@@ -1,0 +1,4 @@
+[2Kwandb: WARNING Symlinked 1 file into the W&B run directory; call m╸[0m [32m299,909/300,…[0m [ [33m0:07:29[0m < [36m0:00:01[0m , [31m790 it/s[0m ]m765 it/s[0m ]
+wandb.save again to sync new files.
+[2K[35m 100%[0m [38;2;114;156;31m━━━━━━━━━━━━[0m [32m300,000/300,…[0m [ [33m0:07:29[0m < [36m0:00:00[0m , [31m790 it/s[0m ][31m790 it/s[0m ]
+[?25hMean reward : -102.59 , standard deviation: 54.66

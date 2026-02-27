@@ -1,0 +1,29 @@
+-----saving models------
+episode 1 score -162.4 avg_score-162.4
+------laoding models-----
+episode 2 score -260.8 avg_score-211.6
+------laoding models-----
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 285, in learn
+    value_loss.backward()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 367, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah_SAC.py", line 285, in learn
+    value_loss.backward()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt

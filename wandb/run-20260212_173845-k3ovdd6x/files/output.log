@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 324, in <module>
+    new_train(param, reward_type=reward_type, )
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 156, in new_train
+    env_kwargs = {"max_episode_steps" : param["max_episode_steps"]}, wrapper_class=my_wrapper)
+KeyError: 'max_episode_steps'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 324, in <module>
+    new_train(param, reward_type=reward_type, )
+  File "/home/hyewon/RL/HumanoidStandup/humanoid_ppo.py", line 156, in new_train
+    env_kwargs = {"max_episode_steps" : param["max_episode_steps"]}, wrapper_class=my_wrapper)
+KeyError: 'max_episode_steps'

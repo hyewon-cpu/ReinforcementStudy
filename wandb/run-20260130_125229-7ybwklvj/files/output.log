@@ -1,0 +1,22 @@
+---saving models---
+episode 1 return -710.9 average return-710.9 time_steps 1000 learning_steps 0
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 260, in <module>
+    wandb.log({
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 458, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 445, in wrapper
+    return func(self, *args, **kwargs)
+TypeError: Run.log() got an unexpected keyword argument 'episode'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 260, in <module>
+    wandb.log({
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 458, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 445, in wrapper
+    return func(self, *args, **kwargs)
+TypeError: Run.log() got an unexpected keyword argument 'episode'

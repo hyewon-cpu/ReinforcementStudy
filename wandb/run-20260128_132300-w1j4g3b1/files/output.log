@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 49, in <module>
+    callback=WandbCallBack(
+NameError: name 'WandbCallBack' is not defined. Did you mean: 'WandbCallback'?
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 49, in <module>
+    callback=WandbCallBack(
+NameError: name 'WandbCallBack' is not defined. Did you mean: 'WandbCallback'?

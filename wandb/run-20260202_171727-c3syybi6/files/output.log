@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 19, in <module>
+    model = SAC("MlpPolicy", env, verbose=1, tensorboard_log = "SAC_halfcheetah_runs/{run.id}", callback = WandbCallback(), progress_bar = True)
+TypeError: SAC.__init__() got an unexpected keyword argument 'callback'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_SAC_stable-baseline3.py", line 19, in <module>
+    model = SAC("MlpPolicy", env, verbose=1, tensorboard_log = "SAC_halfcheetah_runs/{run.id}", callback = WandbCallback(), progress_bar = True)
+TypeError: SAC.__init__() got an unexpected keyword argument 'callback'

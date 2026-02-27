@@ -1,0 +1,105 @@
+Using cuda device
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Logging to runs/{run.id}/PPO_6
+[2K---------------------------------━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1,937/250,000 [0m [ [33m0:00:02[0m < [36m0:05:04[0m , [31m818 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 1e+03    |
+|    ep_rew_mean     | -395     |
+| time/              |          |
+|    fps             | 758      |
+|    iterations      | 1        |
+|    time_elapsed    | 2        |
+|    total_timesteps | 2048     |
+---------------------------------
+[2K-----------------------------------------38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m4,001/250,000 [0m [ [33m0:00:05[0m < [36m0:05:50[0m , [31m704 it/s[0m ]s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 1e+03       |
+|    ep_rew_mean          | -397        |
+| time/                   |             |
+|    fps                  | 682         |
+|    iterations           | 2           |
+|    time_elapsed         | 5           |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.005220011 |
+|    clip_fraction        | 0.254       |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -8.48       |
+|    explained_variance   | -0.0108     |
+|    learning_rate        | 0.001       |
+|    loss                 | 17.2        |
+|    n_updates            | 5           |
+|    policy_gradient_loss | -0.0117     |
+|    std                  | 0.995       |
+|    value_loss           | 39.2        |
+-----------------------------------------
+[2K-----------------------------------------[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m6,010/250,000 [0m [ [33m0:00:08[0m < [36m0:05:54[0m , [31m691 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 1e+03       |
+|    ep_rew_mean          | -353        |
+| time/                   |             |
+|    fps                  | 678         |
+|    iterations           | 3           |
+|    time_elapsed         | 9           |
+|    total_timesteps      | 6144        |
+| train/                  |             |
+|    approx_kl            | 0.004391055 |
+|    clip_fraction        | 0.194       |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -8.49       |
+|    explained_variance   | 0.114       |
+|    learning_rate        | 0.001       |
+|    loss                 | 13.8        |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0119     |
+|    std                  | 0.997       |
+|    value_loss           | 38.7        |
+-----------------------------------------
+[2K-----------------------------------------[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 1e+03       |
+|    ep_rew_mean          | -354        |
+| time/                   |             |
+|    fps                  | 657         |
+|    iterations           | 4           |
+|    time_elapsed         | 12          |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.004113281 |
+|    clip_fraction        | 0.175       |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -8.49       |
+|    explained_variance   | 0.319       |
+|    learning_rate        | 0.001       |
+|    loss                 | 11.6        |
+|    n_updates            | 15          |
+|    policy_gradient_loss | -0.0129     |
+|    std                  | 0.995       |
+|    value_loss           | 35.2        |
+-----------------------------------------
+[2KTraceback (most recent call last):━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+[2K  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 63, in <module>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+    main("HalfCheetah-v5")
+[2K  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 53, in main━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+    model.learn(total_timesteps=config["total_timesteps"], progress_bar = True )
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+    return super().learn(
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 337, in learn━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+    self.train()
+[2K  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 231, in train━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+    clip_fraction = th.mean((th.abs(ratio - 1) > clip_range).float()).item()
+[2KKeyboardInterrupt;249;38;114m━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+[2KTraceback (most recent call last):━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 63, in <module>
+    main("HalfCheetah-v5")
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 53, in main
+    model.learn(total_timesteps=config["total_timesteps"], progress_bar = True )
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 337, in learn
+    self.train()
+  File "/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/ppo/ppo.py", line 231, in train
+    clip_fraction = th.mean((th.abs(ratio - 1) > clip_range).float()).item()
+KeyboardInterrupt
+[35m   3%[0m [38;2;249;38;114m━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m8,120/250,000 [0m [ [33m0:00:12[0m < [36m0:06:02[0m , [31m669 it/s[0m ]

@@ -1,0 +1,86 @@
+---saving models---
+episode 1 return -366.8 average return-366.8 time_steps 1000 learning_steps 0
+---saving models---
+episode 2 return -342.6 average return-354.7 time_steps 2000 learning_steps 0
+---saving models---
+episode 3 return -334.3 average return-347.9 time_steps 3000 learning_steps 1
+---saving models---
+episode 4 return -228.8 average return-318.1 time_steps 4000 learning_steps 1
+---saving models---
+episode 5 return -294.8 average return-313.4 time_steps 5000 learning_steps 2
+---saving models---
+episode 6 return -151.8 average return-286.5 time_steps 6000 learning_steps 2
+---saving models---
+episode 7 return -236.4 average return-279.3 time_steps 7000 learning_steps 3
+---saving models---
+episode 8 return -253.2 average return-276.1 time_steps 8000 learning_steps 3
+---saving models---
+episode 9 return -196.0 average return-267.2 time_steps 9000 learning_steps 4
+---saving models---
+episode 10 return -115.3 average return-252.0 time_steps 10000 learning_steps 4
+episode 11 return -341.7 average return-260.1 time_steps 11000 learning_steps 5
+episode 12 return -241.2 average return-258.6 time_steps 12000 learning_steps 5
+episode 13 return -302.7 average return-262.0 time_steps 13000 learning_steps 6
+episode 14 return -379.4 average return-270.4 time_steps 14000 learning_steps 6
+episode 15 return -332.1 average return-274.5 time_steps 15000 learning_steps 7
+episode 16 return -180.9 average return-268.6 time_steps 16000 learning_steps 7
+episode 17 return -165.0 average return-262.5 time_steps 17000 learning_steps 8
+episode 18 return -234.7 average return-261.0 time_steps 18000 learning_steps 8
+episode 19 return -156.8 average return-255.5 time_steps 19000 learning_steps 9
+---saving models---
+episode 20 return -181.7 average return-251.8 time_steps 20000 learning_steps 9
+episode 21 return -256.8 average return-252.0 time_steps 21000 learning_steps 10
+---saving models---
+episode 22 return -149.1 average return-247.4 time_steps 22000 learning_steps 10
+episode 23 return -313.0 average return-250.2 time_steps 23000 learning_steps 11
+---saving models---
+episode 24 return -137.5 average return-245.5 time_steps 24000 learning_steps 11
+---saving models---
+episode 25 return -146.2 average return-241.6 time_steps 25000 learning_steps 12
+---saving models---
+episode 26 return -174.0 average return-239.0 time_steps 26000 learning_steps 12
+---saving models---
+episode 27 return -190.0 average return-237.1 time_steps 27000 learning_steps 13
+---saving models---
+episode 28 return -161.9 average return-234.5 time_steps 28000 learning_steps 13
+---saving models---
+episode 29 return -153.9 average return-231.7 time_steps 29000 learning_steps 14
+episode 30 return -271.3 average return-233.0 time_steps 30000 learning_steps 14
+episode 31 return -279.0 average return-234.5 time_steps 31000 learning_steps 15
+episode 32 return -153.3 average return-231.9 time_steps 32000 learning_steps 15
+episode 33 return -278.5 average return-233.4 time_steps 33000 learning_steps 16
+episode 34 return -182.4 average return-231.9 time_steps 34000 learning_steps 16
+---saving models---
+episode 35 return -108.2 average return-228.3 time_steps 35000 learning_steps 17
+---saving models---
+episode 36 return -176.2 average return-226.9 time_steps 36000 learning_steps 17
+---saving models---
+episode 37 return -125.7 average return-224.1 time_steps 37000 learning_steps 18
+---saving models---
+episode 38 return -208.7 average return-223.7 time_steps 38000 learning_steps 18
+episode 39 return -371.1 average return-227.5 time_steps 39000 learning_steps 19
+episode 40 return -195.7 average return-226.7 time_steps 40000 learning_steps 19
+episode 41 return -296.7 average return-228.4 time_steps 41000 learning_steps 20
+episode 42 return -204.1 average return-227.8 time_steps 42000 learning_steps 20
+episode 43 return -319.6 average return-230.0 time_steps 43000 learning_steps 20
+episode 44 return -149.3 average return-228.1 time_steps 44000 learning_steps 21
+episode 45 return -118.7 average return-225.7 time_steps 45000 learning_steps 21
+episode 46 return -171.1 average return-224.5 time_steps 46000 learning_steps 22
+---saving models---
+episode 47 return -182.1 average return-223.6 time_steps 47000 learning_steps 22
+---saving models---
+episode 48 return -159.7 average return-222.3 time_steps 48000 learning_steps 23
+---saving models---
+episode 49 return -187.5 average return-221.6 time_steps 49000 learning_steps 23
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 255, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah.py", line 255, in <module>
+    agent.learn()
+  File "/home/hyewon/RL/HalfCheetah.py", line 170, in learn
+    discount *= self.gamma  * self.gae_lambda
+KeyboardInterrupt

@@ -1,0 +1,17 @@
+{"time":"2026-01-29T14:11:55.323611006+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-29T14:11:55.76256689+09:00","level":"INFO","msg":"stream: created new stream","id":"pbh30067"}
+{"time":"2026-01-29T14:11:55.765296898+09:00","level":"INFO","msg":"handler: started","stream_id":"pbh30067"}
+{"time":"2026-01-29T14:11:55.765679462+09:00","level":"INFO","msg":"stream: started","id":"pbh30067"}
+{"time":"2026-01-29T14:11:55.766024436+09:00","level":"INFO","msg":"writer: started","stream_id":"pbh30067"}
+{"time":"2026-01-29T14:11:55.766074425+09:00","level":"INFO","msg":"sender: started","stream_id":"pbh30067"}
+{"time":"2026-01-29T14:12:07.459234005+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-29T14:12:07.459285873+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/{run.id}/PPO_4\")","namespace":""}
+{"time":"2026-01-29T14:12:07.460627105+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/{run.id}/PPO_4/events.out.tfevents.1769663517.DESKTOP-7L3D35J.47616.0","runPath":"runs/{run.id}/PPO_4/events.out.tfevents.1769663517.DESKTOP-7L3D35J.47616.0"}
+{"time":"2026-01-29T14:12:07.46227118+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":192}
+{"time":"2026-01-29T14:12:07.46235167+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":78658,"InitialNumber":192,"Count":13}}
+{"time":"2026-01-29T14:12:07.463225415+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":13}
+{"time":"2026-01-29T14:27:55.354037035+09:00","level":"INFO","msg":"stream: closing","id":"pbh30067"}
+{"time":"2026-01-29T14:27:56.996151259+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-29T14:27:57.269339812+09:00","level":"INFO","msg":"handler: closed","stream_id":"pbh30067"}
+{"time":"2026-01-29T14:27:57.269581718+09:00","level":"INFO","msg":"sender: closed","stream_id":"pbh30067"}
+{"time":"2026-01-29T14:27:57.269615483+09:00","level":"INFO","msg":"stream: closed","id":"pbh30067"}

@@ -1,0 +1,13 @@
+{"time":"2026-01-28T15:14:03.824856656+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-28T15:14:04.19287504+09:00","level":"INFO","msg":"stream: created new stream","id":"kjkj5k0g"}
+{"time":"2026-01-28T15:14:04.193140641+09:00","level":"INFO","msg":"handler: started","stream_id":"kjkj5k0g"}
+{"time":"2026-01-28T15:14:04.193368228+09:00","level":"INFO","msg":"writer: started","stream_id":"kjkj5k0g"}
+{"time":"2026-01-28T15:14:04.193386177+09:00","level":"INFO","msg":"sender: started","stream_id":"kjkj5k0g"}
+{"time":"2026-01-28T15:14:04.193480204+09:00","level":"INFO","msg":"stream: started","id":"kjkj5k0g"}
+{"time":"2026-01-28T15:14:15.459251901+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-01-28T15:14:15.459547629+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/runs/kjkj5k0g/DQN_1\")","namespace":""}
+{"time":"2026-01-28T15:14:15.463104473+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/runs/kjkj5k0g/DQN_1/events.out.tfevents.1769580845.DESKTOP-7L3D35J.92595.0","runPath":"runs/kjkj5k0g/DQN_1/events.out.tfevents.1769580845.DESKTOP-7L3D35J.92595.0"}
+{"time":"2026-01-28T15:14:15.46678415+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":176}
+{"time":"2026-01-28T15:14:15.467892459+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":233}
+{"time":"2026-01-28T15:14:15.468260285+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":477}
+{"time":"2026-01-28T15:14:15.468484016+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":40}

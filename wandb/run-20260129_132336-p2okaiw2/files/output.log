@@ -1,0 +1,11 @@
+Using cuda device
+/home/hyewon/.pyenv/versions/3.10.14/lib/python3.10/site-packages/stable_baselines3/common/on_policy_algorithm.py:150: UserWarning: You are trying to run PPO on the GPU, but it is primarily intended to run on the CPU when not using a CNN policy (you are using ActorCriticPolicy which should be a MlpPolicy). See https://github.com/DLR-RM/stable-baselines3/issues/1245 for more info. You can pass `device='cpu'` or `export CUDA_VISIBLE_DEVICES=` to force using the CPU.Note: The model will train, but the GPU utilization will be poor and the training might take longer than on CPU.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 38, in <module>
+    model.learn(total_timesteps=config["total_timesteps"], progress_bar = True, tensorboard_log =  "runs/{run.id}" )
+TypeError: PPO.learn() got an unexpected keyword argument 'tensorboard_log'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/HalfCheetah_stable-baseline3.py", line 38, in <module>
+    model.learn(total_timesteps=config["total_timesteps"], progress_bar = True, tensorboard_log =  "runs/{run.id}" )
+TypeError: PPO.learn() got an unexpected keyword argument 'tensorboard_log'

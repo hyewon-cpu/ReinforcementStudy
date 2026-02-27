@@ -1,0 +1,18 @@
+{"time":"2026-02-09T10:30:39.764098872+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-09T10:30:40.133259733+09:00","level":"INFO","msg":"stream: created new stream","id":"7vqg8v4s"}
+{"time":"2026-02-09T10:30:40.133481958+09:00","level":"INFO","msg":"stream: started","id":"7vqg8v4s"}
+{"time":"2026-02-09T10:30:40.13350486+09:00","level":"INFO","msg":"writer: started","stream_id":"7vqg8v4s"}
+{"time":"2026-02-09T10:30:40.133532961+09:00","level":"INFO","msg":"sender: started","stream_id":"7vqg8v4s"}
+{"time":"2026-02-09T10:30:40.133659946+09:00","level":"INFO","msg":"handler: started","stream_id":"7vqg8v4s"}
+{"time":"2026-02-09T10:30:51.924647123+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2026-02-09T10:30:51.924728433+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/7vqg8v4s/PPO_1\")","namespace":""}
+{"time":"2026-02-09T10:30:51.926774249+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/hyewon/RL/HumanoidStandup/Humanoid_SB3_PPO/7vqg8v4s/PPO_1/events.out.tfevents.1770600641.DESKTOP-7L3D35J.42172.0","runPath":"HumanoidStandup/Humanoid_SB3_PPO/7vqg8v4s/PPO_1/events.out.tfevents.1770600641.DESKTOP-7L3D35J.42172.0"}
+{"time":"2026-02-09T10:32:01.939142683+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":846}
+{"time":"2026-02-09T10:32:01.939384533+09:00","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":519565,"InitialNumber":846,"Count":5}}
+{"time":"2026-02-09T10:32:01.940311557+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":5}
+{"time":"2026-02-09T10:49:00.333188783+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-09T10:49:00.687286377+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-09T10:49:00.695922254+09:00","level":"INFO","msg":"stream: closing","id":"7vqg8v4s"}
+{"time":"2026-02-09T10:49:00.696204119+09:00","level":"INFO","msg":"handler: closed","stream_id":"7vqg8v4s"}
+{"time":"2026-02-09T10:49:00.696256664+09:00","level":"INFO","msg":"sender: closed","stream_id":"7vqg8v4s"}
+{"time":"2026-02-09T10:49:00.696267591+09:00","level":"INFO","msg":"stream: closed","id":"7vqg8v4s"}

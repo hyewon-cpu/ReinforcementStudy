@@ -1,0 +1,120 @@
+-----saving models------
+episode 1 score -344.1 avg_score-344.1
+-----saving models------
+episode 2 score -259.3 avg_score-301.7
+-----saving models------
+episode 3 score -223.9 avg_score-275.7
+-----saving models------
+episode 4 score -233.2 avg_score-265.1
+-----saving models------
+episode 5 score -246.3 avg_score-261.4
+-----saving models------
+episode 6 score -179.5 avg_score-228.4
+-----saving models------
+episode 7 score -229.3 avg_score-222.4
+episode 8 score -240.4 avg_score-225.7
+episode 9 score -381.5 avg_score-255.4
+episode 10 score -267.0 avg_score-259.5
+episode 11 score -214.1 avg_score-266.5
+episode 12 score -253.3 avg_score-271.3
+episode 13 score -256.1 avg_score-274.4
+episode 14 score -248.1 avg_score-247.7
+episode 15 score -249.6 avg_score-244.3
+episode 16 score -222.6 avg_score-245.9
+episode 17 score -315.5 avg_score-258.4
+episode 18 score -209.7 avg_score-249.1
+episode 19 score -197.0 avg_score-238.9
+-----saving models------
+episode 20 score -129.0 avg_score-214.7
+-----saving models------
+episode 21 score -193.8 avg_score-209.0
+-----saving models------
+episode 22 score -210.8 avg_score-188.1
+episode 23 score -213.1 avg_score-188.7
+-----saving models------
+episode 24 score -190.9 avg_score-187.5
+episode 25 score -178.2 avg_score-197.3
+episode 26 score -211.9 avg_score-201.0
+episode 27 score -172.0 avg_score-193.2
+-----saving models------
+episode 28 score -150.4 avg_score-180.7
+-----saving models------
+episode 29 score -131.7 avg_score-168.8
+-----saving models------
+episode 30 score -134.1 avg_score-160.0
+episode 31 score -244.6 avg_score-166.6
+episode 32 score -287.6 avg_score-189.7
+episode 33 score -186.5 avg_score-196.9
+episode 34 score -175.4 avg_score-205.6
+episode 35 score -196.6 avg_score-218.2
+episode 36 score -238.6 avg_score-217.0
+episode 37 score -209.2 avg_score-201.3
+episode 38 score -167.2 avg_score-197.4
+episode 39 score -118.1 avg_score-185.9
+episode 40 score -171.9 avg_score-181.0
+episode 41 score -213.4 avg_score-175.9
+episode 42 score -161.6 avg_score-166.4
+episode 43 score -207.9 avg_score-174.6
+episode 44 score -154.1 avg_score-181.8
+episode 45 score -132.7 avg_score-173.9
+-----saving models------
+episode 46 score -112.9 avg_score-153.9
+episode 47 score -210.5 avg_score-163.6
+episode 48 score -180.4 avg_score-158.1
+episode 49 score -238.3 avg_score-175.0
+episode 50 score -227.3 avg_score-193.9
+episode 51 score -154.3 avg_score-202.2
+episode 52 score -153.9 avg_score-190.9
+episode 53 score -194.1 avg_score-193.6
+episode 54 score -74.2 avg_score-160.8
+-----saving models------
+episode 55 score -182.3 avg_score-151.8
+episode 56 score -184.8 avg_score-157.9
+episode 57 score -212.9 avg_score-169.7
+episode 58 score -205.1 avg_score-171.9
+episode 59 score -120.3 avg_score-181.1
+episode 60 score -177.0 avg_score-180.0
+episode 61 score -150.0 avg_score-173.1
+episode 62 score -165.7 avg_score-163.6
+episode 63 score -182.9 avg_score-159.2
+episode 64 score -154.2 avg_score-166.0
+episode 65 score -214.9 avg_score-173.6
+episode 66 score -173.0 avg_score-178.2
+episode 67 score -117.7 avg_score-168.6
+episode 68 score -191.7 avg_score-170.3
+episode 69 score -167.4 avg_score-173.0
+episode 70 score -196.1 avg_score-169.2
+episode 71 score -123.6 avg_score-159.3
+episode 72 score -84.1 avg_score-152.6
+episode 73 score -193.6 avg_score-153.0
+-----saving models------
+episode 74 score -106.1 avg_score-140.7
+-----saving models------
+episode 75 score -165.2 avg_score-134.5
+episode 76 score -216.1 avg_score-153.0
+episode 77 score -138.7 avg_score-164.0
+episode 78 score -185.5 avg_score-162.3
+episode 79 score -127.8 avg_score-166.7
+episode 80 score -166.9 avg_score-167.0
+episode 81 score -166.9 avg_score-157.2
+episode 82 score -181.4 avg_score-165.7
+episode 83 score -134.7 avg_score-155.5
+episode 84 score -164.6 avg_score-162.9
+episode 85 score -170.1 avg_score-163.6
+episode 86 score -190.9 avg_score-168.3
+episode 87 score -175.1 avg_score-167.1
+episode 88 score -188.9 avg_score-177.9
+episode 89 score -131.2 avg_score-171.2
+episode 90 score -59.8 avg_score-149.2
+episode 91 score -161.0 avg_score-143.2
+episode 92 score -173.7 avg_score-142.9
+episode 93 score -190.7 avg_score-143.3
+episode 94 score -170.8 avg_score-151.2
+episode 95 score -156.9 avg_score-170.6
+episode 96 score -177.9 avg_score-174.0
+episode 97 score -155.1 avg_score-170.3
+episode 98 score -172.9 avg_score-166.7
+episode 99 score -143.2 avg_score-161.2
+episode 100 score -146.6 avg_score-159.1
+------laoding models-----
+mean_return -0.0

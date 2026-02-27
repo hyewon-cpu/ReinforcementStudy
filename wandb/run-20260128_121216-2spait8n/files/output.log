@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 58, in <module>
+    model = DQN("MlpPolicy", env, learning_rate = learning_rate , buffer_size=buffer_size, learning_starts = learning_starts, batch_size = batch_size, tau = tau,
+TypeError: DQN.__init__() got an unexpected keyword argument 'exploration_fraciton'
+Traceback (most recent call last):
+  File "/home/hyewon/RL/LunarLander_stable-baseline3.py", line 58, in <module>
+    model = DQN("MlpPolicy", env, learning_rate = learning_rate , buffer_size=buffer_size, learning_starts = learning_starts, batch_size = batch_size, tau = tau,
+TypeError: DQN.__init__() got an unexpected keyword argument 'exploration_fraciton'

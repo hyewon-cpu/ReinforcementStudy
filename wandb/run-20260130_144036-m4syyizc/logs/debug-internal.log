@@ -1,0 +1,64 @@
+{"time":"2026-01-30T14:40:37.124925974+09:00","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-01-30T14:40:37.628168785+09:00","level":"INFO","msg":"stream: created new stream","id":"m4syyizc"}
+{"time":"2026-01-30T14:40:37.628461304+09:00","level":"INFO","msg":"handler: started","stream_id":"m4syyizc"}
+{"time":"2026-01-30T14:40:37.629216858+09:00","level":"INFO","msg":"stream: started","id":"m4syyizc"}
+{"time":"2026-01-30T14:40:37.629326755+09:00","level":"INFO","msg":"writer: started","stream_id":"m4syyizc"}
+{"time":"2026-01-30T14:40:37.629369366+09:00","level":"INFO","msg":"sender: started","stream_id":"m4syyizc"}
+{"time":"2026-01-30T14:40:49.294298154+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":3,"current":2048}
+{"time":"2026-01-30T14:40:50.722751065+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":4,"current":2048}
+{"time":"2026-01-30T14:40:58.361807253+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":5,"current":4096}
+{"time":"2026-01-30T14:40:59.7608885+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":6,"current":4096}
+{"time":"2026-01-30T14:41:07.256063294+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":7,"current":6144}
+{"time":"2026-01-30T14:41:08.63892937+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":8,"current":6144}
+{"time":"2026-01-30T14:41:16.103405225+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":9,"current":8192}
+{"time":"2026-01-30T14:41:17.404360074+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":8192}
+{"time":"2026-01-30T14:41:24.877556673+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":11,"current":10240}
+{"time":"2026-01-30T14:41:26.119225881+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":12,"current":10240}
+{"time":"2026-01-30T14:41:33.643315202+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":13,"current":12288}
+{"time":"2026-01-30T14:41:34.876463318+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":14,"current":12288}
+{"time":"2026-01-30T14:41:42.316481366+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":15,"current":14336}
+{"time":"2026-01-30T14:41:43.589158535+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":16,"current":14336}
+{"time":"2026-01-30T14:41:50.938343848+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":17,"current":16384}
+{"time":"2026-01-30T14:41:52.20478789+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":18,"current":16384}
+{"time":"2026-01-30T14:41:59.653002748+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":19,"current":18432}
+{"time":"2026-01-30T14:42:00.936040265+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":20,"current":18432}
+{"time":"2026-01-30T14:42:08.690641515+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":21,"current":20480}
+{"time":"2026-01-30T14:42:09.938066231+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":22,"current":20480}
+{"time":"2026-01-30T14:42:17.628262693+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":23,"current":22528}
+{"time":"2026-01-30T14:42:19.052267549+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":24,"current":22528}
+{"time":"2026-01-30T14:42:26.569008658+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":25,"current":24576}
+{"time":"2026-01-30T14:42:27.807673213+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":26,"current":24576}
+{"time":"2026-01-30T14:42:35.630816107+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":27,"current":26624}
+{"time":"2026-01-30T14:42:36.912484345+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":28,"current":26624}
+{"time":"2026-01-30T14:42:44.426710542+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":29,"current":28672}
+{"time":"2026-01-30T14:42:45.694013533+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":30,"current":28672}
+{"time":"2026-01-30T14:42:53.202745356+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":31,"current":30720}
+{"time":"2026-01-30T14:42:54.471960837+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":32,"current":30720}
+{"time":"2026-01-30T14:43:01.940269872+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":33,"current":32768}
+{"time":"2026-01-30T14:43:03.201676581+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":34,"current":32768}
+{"time":"2026-01-30T14:43:10.738653983+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":35,"current":34816}
+{"time":"2026-01-30T14:43:12.113074251+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":36,"current":34816}
+{"time":"2026-01-30T14:43:19.617217167+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":37,"current":36864}
+{"time":"2026-01-30T14:43:21.289992214+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":38,"current":36864}
+{"time":"2026-01-30T14:43:29.06138715+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":39,"current":38912}
+{"time":"2026-01-30T14:43:30.439561424+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":40,"current":38912}
+{"time":"2026-01-30T14:43:38.502304884+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":41,"current":40960}
+{"time":"2026-01-30T14:43:39.898343638+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":42,"current":40960}
+{"time":"2026-01-30T14:43:41.321364926+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":43,"current":40960}
+{"time":"2026-01-30T14:43:49.574205156+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":44,"current":43008}
+{"time":"2026-01-30T14:43:51.364143603+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":45,"current":43008}
+{"time":"2026-01-30T14:43:59.79149395+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":46,"current":45056}
+{"time":"2026-01-30T14:44:01.543521384+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":47,"current":45056}
+{"time":"2026-01-30T14:44:09.919310438+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":48,"current":47104}
+{"time":"2026-01-30T14:44:11.267917182+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":49,"current":47104}
+{"time":"2026-01-30T14:44:19.593221545+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":50,"current":49152}
+{"time":"2026-01-30T14:44:21.658064033+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":51,"current":49152}
+{"time":"2026-01-30T14:44:29.883250859+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":52,"current":51200}
+{"time":"2026-01-30T14:44:31.496412694+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":53,"current":51200}
+{"time":"2026-01-30T14:44:39.641775546+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":54,"current":53248}
+{"time":"2026-01-30T14:44:41.443974859+09:00","level":"WARN","msg":"handler: ignoring partial history record","step":55,"current":53248}
+{"time":"2026-01-30T14:44:42.751457433+09:00","level":"INFO","msg":"stream: closing","id":"m4syyizc"}
+{"time":"2026-01-30T14:44:43.468617806+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-30T14:44:43.728321728+09:00","level":"INFO","msg":"handler: closed","stream_id":"m4syyizc"}
+{"time":"2026-01-30T14:44:43.728397517+09:00","level":"INFO","msg":"sender: closed","stream_id":"m4syyizc"}
+{"time":"2026-01-30T14:44:43.728404045+09:00","level":"INFO","msg":"stream: closed","id":"m4syyizc"}
